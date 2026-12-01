@@ -119,7 +119,7 @@ input{font:inherit;padding:10px 12px;border-radius:5px;border:1px solid var(--li
       <h2>Próximo passo</h2>
       <p>Preparamos uma proposta para colocar o blog em dia e publicar, todo mês, sobre os temas que os candidatos procuram.</p>
       <!-- Funil: auditoria → proposta → WhatsApp -->
-      <a class="btn" id="cta" href="/propostas/fauth-freitas-01-12-2026-aa9c6a.html">Consultar proposta</a>
+      <a class="btn" id="cta" href="/propostas/fauth-freitas-01-12-2026-de99d3.html">Consultar proposta</a>
       <p class="lead">Off Digital · Inova SEO</p>
     </section>
   </main>
@@ -160,7 +160,7 @@ document.getElementById("gate").addEventListener("submit",async e=>{
 /* Aceita o número com ou sem parênteses, espaços, traço ou +55. */
 function normTel(t){let d=String(t).replace(/\D/g,"");if((d.length===12||d.length===13)&&d.startsWith("55"))d=d.slice(2);return d;}
 /* Ao ir para a proposta, deixa a senha dela na sessão desta aba: a proposta abre sozinha, sem pedir senha. */
-const PROPOSTA_SLUG = "fauth-freitas-01-12-2026-aa9c6a";
+const PROPOSTA_SLUG = "fauth-freitas-01-12-2026-de99d3";
 const PROPOSTA_SENHA = "45991262509";
 document.getElementById("cta").addEventListener("click",()=>{
   try{sessionStorage.setItem("prop_"+PROPOSTA_SLUG,PROPOSTA_SENHA);}catch(e){}
