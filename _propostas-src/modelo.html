@@ -179,7 +179,7 @@ footer{text-align:center;color:var(--muted);font-size:.82rem;padding:8px 16px 40
   if(DONO){window["ga-disable-{{GA4_ID}}"]=true;}
 
   function once(chave){try{var k="av_"+CFG.slug+"_"+chave;if(sessionStorage.getItem(k))return false;sessionStorage.setItem(k,"1");return true;}catch(e){return true;}}
-  var ROTULO={aberta:"proposta VISUALIZADA",rolou50:"proposta: lendo (50%)",rolou100:"proposta: leu at\u00e9 o fim",cta:"proposta: clicou no WhatsApp"};
+  var ROTULO={aberta:"proposta VISUALIZADA",rolou50:"proposta: lendo (50%)",rolou100:"proposta: leu at\u00e9 o fim",cta:"proposta: clicou em Agendar reuni\u00e3o"};
   function dispositivo(){var u=navigator.userAgent;if(/iPad|Tablet/i.test(u)||(/Android/i.test(u)&&!/Mobile/i.test(u)))return "tablet";return /Mobi|iPhone|Android/i.test(u)?"mobile":"desktop";}
   // Mesmo Apps Script das auditorias (POST text/plain, sem CORS). O texto vai no campo "cliente".
   function avisar(evento){
@@ -297,7 +297,8 @@ footer{text-align:center;color:var(--muted);font-size:.82rem;padding:8px 16px 40
     }
   }
   form.addEventListener("submit",function(e){e.preventDefault();tentar(campo.value,null,false);});
-  try{var s=JSON.parse(sessionStorage.getItem("prop_"+CFG.slug)||"null");if(s&&s.k)tentar(null,s,true);}catch(e){}
+  // Aceita a sessão gravada pela própria proposta ({k,dono}) ou a senha em texto gravada pelo botão "Consultar proposta" da auditoria.
+  try{var raw=sessionStorage.getItem("prop_"+CFG.slug);if(raw){var s=null;try{s=JSON.parse(raw);}catch(_){}if(s&&s.k)tentar(null,s,true);else tentar(String(raw),null,true);}}catch(e){}
 })();
 </script>
 </body>
