@@ -223,7 +223,9 @@
         <div class="canal"><svg><use href="#i-rel"/></svg><div><b>Horário</b>{{ c.horario.texto }}</div></div>
       </div>
       <div class="mapa">
-        <iframe title="Mapa: {{ c.nome }}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q={{ endereco_linha | urlencode }}&output=embed"></iframe>
+        {#- Mapa: se o JSON tiver "mapa_embed" (o src do código oficial do Google Maps: Compartilhar > Incorporar um mapa), usa ele.
+            Senão, monta o embed pelo nome + endereço (mostra o marcador do perfil quando o Google encontra a empresa). -#}
+        <iframe title="Mapa: {{ c.nome }}" src="{{ c.mapa_embed or ('https://maps.google.com/maps?q=' ~ ((c.nome ~ ', ' ~ endereco_linha) | urlencode) ~ '&t=m&z=16&ie=UTF8&iwloc=&output=embed') }}" width="600" height="450" style="border:0" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
       </div>
     </div>
   </div>
