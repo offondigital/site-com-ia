@@ -22,6 +22,9 @@
 {% block head_extra %}{% endblock %}
 <style>
 {{ css }}
+{%- if c.cores %}
+:root{ {%- for k, v in c.cores.items() %}--{{ k }}:{{ v }};{% endfor -%} }
+{%- endif %}
 </style>
 </head>
 <body>
@@ -41,7 +44,7 @@
       <a href="{{ raiz }}#escritorio">{{ c.escritorio.menu }}</a>
       {% if c.equipe.pessoas %}<a href="{{ raiz }}#equipe">Equipe</a>{% endif %}
       <a href="{{ raiz }}#metodo">Como trabalhamos</a>
-      <a href="{{ raiz }}#avaliacoes">Avaliações</a>
+      {% if c.google %}<a href="{{ raiz }}#avaliacoes">Avaliações</a>{% endif %}
       <a href="{{ raiz }}#contato">Contato</a>
     </nav>
     <a class="btn btn-acc" href="{{ wa ~ (c.msg_whatsapp | urlencode) }}" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>{{ c.cta_topo }}</a>

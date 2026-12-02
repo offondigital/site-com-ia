@@ -1,0 +1,452 @@
+{
+ "slug": "spassos",
+ "publicar_no_google": false,
+ "nome": "Advocacia SpassoS",
+ "tipo_schema": "LegalService",
+ "logo": {
+  "principal": "SpassoS",
+  "sub": "Advocacia",
+  "iniciais": "SP"
+ },
+ "cores": {
+  "acc": "#d9363e",
+  "acc2": "#ff8a80",
+  "acc-tinta": "#ffffff",
+  "brilho": "rgba(217,54,62,.18)",
+  "cartao-foto": "#3a1d1f",
+  "bg": "#111111",
+  "bg2": "#181818",
+  "card": "#1e1e1e",
+  "line": "#333333",
+  "tx": "#f3f3f3",
+  "mut": "#b3b3b3"
+ },
+ "whatsapp": "5544991096907",
+ "telefone": "(44) 99109-6907",
+ "msg_whatsapp": "Olá, vim pelo site e gostaria de agendar um atendimento.",
+ "cta_topo": "Agendar atendimento",
+ "seo": {
+  "titulo": "Advocacia SpassoS | Advogados em Maringá - PR",
+  "descricao": "Advocacia SpassoS em Maringá - PR: Direito Civil, Criminal, Família, Trabalhista e Previdenciário. Atendimento presencial e on-line. Fale pelo WhatsApp (44) 99109-6907."
+ },
+ "endereco": {
+  "rua": "Rua Benjamin Alves Feitosa, 38 A",
+  "bairro": "Jardim Colina Verde",
+  "cidade": "Maringá",
+  "uf": "PR",
+  "cep": "87043-734"
+ },
+ "horario": {
+  "texto": "Atendimento com agendamento pelo WhatsApp"
+ },
+ "google": null,
+ "mapa_embed": "",
+ "hero": {
+  "eyebrow": "Sociedade de advogados · OAB/PR 3.074 · Maringá - PR",
+  "h1": "Advogados em Maringá para *defender os seus direitos* em cada fase da vida.",
+  "lead": "Direito Civil, Criminal, Família, Trabalhista e Previdenciário, com atendimento próximo e linguagem clara. Presencial no Jardim Colina Verde ou on-line.",
+  "selos": [
+   "5 áreas de atuação",
+   "Presencial e on-line"
+  ],
+  "cta": "Falar com o escritório",
+  "foto": "foto-hero.jpg",
+  "foto_alt": "Dr. Sandro Rogério Passos, advogado da Advocacia SpassoS em Maringá",
+  "numeros": [
+   {
+    "valor": "5",
+    "texto": "áreas de atuação"
+   },
+   {
+    "valor": "2",
+    "texto": "advogados inscritos na OAB/PR"
+   },
+   {
+    "valor": "100%",
+    "texto": "atendimento direto com o advogado"
+   }
+  ]
+ },
+ "esteira_titulo": "Quem já foi atendido *conta como foi.*",
+ "faixa": [
+  "Maringá · PR",
+  "Direito Civil",
+  "Direito Criminal",
+  "Direito de Família",
+  "Direito Trabalhista",
+  "Direito Previdenciário",
+  "Presencial e on-line"
+ ],
+ "areas": {
+  "titulo": "Cinco áreas, *um só escritório* para cuidar do seu caso.",
+  "lead": "Cada caso começa com uma conversa para entender o que está acontecendo. Depois, você recebe uma orientação clara sobre os caminhos possíveis.",
+  "itens": [
+   {
+    "slug": "direito-civil",
+    "titulo": "Direito Civil",
+    "sub": "Para resolver conflitos do dia a dia com segurança.",
+    "lista": [
+     "Contratos e cobranças",
+     "Indenizações",
+     "Questões de imóveis",
+     "Direito do consumidor"
+    ],
+    "seo_titulo": "Advogado de Direito Civil em Maringá - PR | Advocacia SpassoS",
+    "seo_descricao": "Direito Civil em Maringá: contratos e cobranças, indenizações, questões de imóveis e mais. Atendimento presencial no Jardim Colina Verde e on-line. Fale pelo WhatsApp.",
+    "h1": "Direito Civil em *Maringá*: orientação para resolver os conflitos do dia a dia.",
+    "intro": "Contratos descumpridos, dívidas, danos e problemas com imóveis fazem parte da vida de qualquer pessoa. A Advocacia SpassoS orienta você sobre os seus direitos e os caminhos possíveis, com linguagem clara.",
+    "situacoes": [
+     "Alguém não cumpriu um contrato com você",
+     "Sofreu um prejuízo e quer saber se tem direito a indenização",
+     "Tem uma dívida para receber ou está sendo cobrado",
+     "Tem um problema com compra, venda ou aluguel de imóvel",
+     "Teve um problema com uma empresa ou loja",
+     "Recebeu uma intimação e não sabe o que fazer"
+    ],
+    "servicos": [
+     {
+      "titulo": "Contratos e cobranças",
+      "texto": "Análise, elaboração e revisão de contratos, além da cobrança de valores devidos."
+     },
+     {
+      "titulo": "Indenizações",
+      "texto": "Orientação e ações de reparação por danos materiais e morais, conforme o caso."
+     },
+     {
+      "titulo": "Questões de imóveis",
+      "texto": "Compra e venda, aluguel, usucapião e outras situações envolvendo imóveis."
+     },
+     {
+      "titulo": "Direito do consumidor",
+      "texto": "Problemas com produtos, serviços, cobranças indevidas e negativação."
+     }
+    ],
+    "faq": [
+     {
+      "pergunta": "Quanto tempo tenho para entrar com uma ação?",
+      "resposta": "Depende do tipo de caso: a lei define prazos diferentes. Por isso vale procurar orientação o quanto antes."
+     },
+     {
+      "pergunta": "Vocês atendem fora de Maringá?",
+      "resposta": "Sim. O atendimento também pode ser on-line, com reunião por vídeo e envio de documentos digitais."
+     }
+    ]
+   },
+   {
+    "slug": "direito-criminal",
+    "titulo": "Direito Criminal",
+    "sub": "Defesa técnica em todas as fases.",
+    "lista": [
+     "Acompanhamento em delegacia",
+     "Defesa em processos criminais",
+     "Audiências e júri",
+     "Recursos"
+    ],
+    "seo_titulo": "Advogado de Direito Criminal em Maringá - PR | Advocacia SpassoS",
+    "seo_descricao": "Direito Criminal em Maringá: acompanhamento em delegacia, defesa em processos criminais, audiências e júri e mais. Atendimento presencial no Jardim Colina Verde e on-line. Fale pelo WhatsApp.",
+    "h1": "Direito Criminal em *Maringá*: defesa técnica desde o primeiro momento.",
+    "intro": "Ser investigado ou acusado é uma situação que exige orientação rápida e cuidadosa. A Advocacia SpassoS acompanha o cliente desde a fase de investigação até o fim do processo, garantindo o direito de defesa.",
+    "situacoes": [
+     "Foi intimado para depor na delegacia",
+     "Um familiar foi preso e você precisa de orientação",
+     "Está respondendo a um processo criminal",
+     "Tem uma audiência marcada",
+     "Quer recorrer de uma decisão",
+     "Foi vítima de um crime e quer saber como agir"
+    ],
+    "servicos": [
+     {
+      "titulo": "Acompanhamento em delegacia",
+      "texto": "Presença do advogado em depoimentos e atos da fase de investigação."
+     },
+     {
+      "titulo": "Defesa em processos criminais",
+      "texto": "Atuação técnica em todas as etapas do processo, do início à sentença."
+     },
+     {
+      "titulo": "Audiências e júri",
+      "texto": "Preparação e atuação em audiências e sessões do Tribunal do Júri."
+     },
+     {
+      "titulo": "Recursos",
+      "texto": "Análise da decisão e recursos aos tribunais quando cabíveis."
+     }
+    ],
+    "faq": [
+     {
+      "pergunta": "Preciso de advogado para depor na delegacia?",
+      "resposta": "Não é obrigatório, mas é recomendado: o advogado orienta sobre os seus direitos e acompanha o depoimento."
+     },
+     {
+      "pergunta": "O atendimento é sigiloso?",
+      "resposta": "Sim. Tudo o que você conta ao advogado é protegido pelo sigilo profissional."
+     }
+    ]
+   },
+   {
+    "slug": "direito-de-familia",
+    "titulo": "Direito de Família",
+    "sub": "Orientação nos momentos mais delicados.",
+    "lista": [
+     "Divórcio e união estável",
+     "Guarda e convivência",
+     "Pensão alimentícia",
+     "Inventário e partilha"
+    ],
+    "seo_titulo": "Advogado de Direito de Família em Maringá - PR | Advocacia SpassoS",
+    "seo_descricao": "Direito de Família em Maringá: divórcio e união estável, guarda e convivência, pensão alimentícia e mais. Atendimento presencial no Jardim Colina Verde e on-line. Fale pelo WhatsApp.",
+    "h1": "Direito de Família em *Maringá*: orientação e cuidado nos momentos difíceis.",
+    "intro": "Separação, guarda dos filhos, pensão e herança mexem com a vida inteira de uma família. O atendimento começa ouvindo com calma e explica cada caminho com clareza.",
+    "situacoes": [
+     "Quer se divorciar ou encerrar uma união estável",
+     "Precisa definir a guarda e a convivência com os filhos",
+     "Precisa pedir, revisar ou cobrar pensão alimentícia",
+     "Perdeu um familiar e precisa fazer o inventário",
+     "Tem dúvidas sobre a divisão dos bens",
+     "Quer formalizar uma união estável"
+    ],
+    "servicos": [
+     {
+      "titulo": "Divórcio e união estável",
+      "texto": "Consensual ou litigioso, em cartório ou na Justiça, conforme o caso."
+     },
+     {
+      "titulo": "Guarda e convivência",
+      "texto": "Definição de guarda e da rotina de convivência, pensando no bem-estar dos filhos."
+     },
+     {
+      "titulo": "Pensão alimentícia",
+      "texto": "Pedido, revisão e cobrança de pensão."
+     },
+     {
+      "titulo": "Inventário e partilha",
+      "texto": "Organização da herança e divisão dos bens, em cartório ou na Justiça."
+     }
+    ],
+    "faq": [
+     {
+      "pergunta": "O divórcio pode ser feito em cartório?",
+      "resposta": "Em alguns casos, sim, por exemplo quando há acordo entre as partes. A lei tem requisitos específicos, e explicamos se o seu caso se encaixa."
+     },
+     {
+      "pergunta": "O inventário tem prazo?",
+      "resposta": "A lei prevê prazo para abrir o inventário, e o atraso pode gerar multa no imposto. Vale procurar orientação logo."
+     }
+    ]
+   },
+   {
+    "slug": "direito-trabalhista",
+    "titulo": "Direito Trabalhista",
+    "sub": "Para quem trabalha e para quem emprega.",
+    "lista": [
+     "Verbas rescisórias",
+     "Horas extras",
+     "Acidente de trabalho",
+     "Defesa de empresas"
+    ],
+    "seo_titulo": "Advogado de Direito Trabalhista em Maringá - PR | Advocacia SpassoS",
+    "seo_descricao": "Direito Trabalhista em Maringá: verbas rescisórias, horas extras, acidente de trabalho e mais. Atendimento presencial no Jardim Colina Verde e on-line. Fale pelo WhatsApp.",
+    "h1": "Direito Trabalhista em *Maringá*: seus direitos no trabalho, com clareza.",
+    "intro": "Demissão, horas extras não pagas e acidentes de trabalho geram muitas dúvidas. A Advocacia SpassoS orienta trabalhadores e empregadores sobre direitos, deveres e os caminhos possíveis.",
+    "situacoes": [
+     "Foi demitido e não recebeu tudo o que devia",
+     "Trabalhava sem registro em carteira",
+     "Fazia horas extras que não foram pagas",
+     "Sofreu um acidente ou doença por causa do trabalho",
+     "É empregador e recebeu uma reclamação trabalhista",
+     "Quer saber se o seu acordo de demissão está correto"
+    ],
+    "servicos": [
+     {
+      "titulo": "Verbas rescisórias",
+      "texto": "Conferência dos valores da rescisão e cobrança do que não foi pago."
+     },
+     {
+      "titulo": "Horas extras",
+      "texto": "Análise da jornada e cobrança de horas extras e adicionais."
+     },
+     {
+      "titulo": "Acidente de trabalho",
+      "texto": "Orientação sobre estabilidade, indenizações e benefícios."
+     },
+     {
+      "titulo": "Defesa de empresas",
+      "texto": "Defesa de empregadores em reclamações trabalhistas e orientação preventiva."
+     }
+    ],
+    "faq": [
+     {
+      "pergunta": "Qual o prazo para entrar com uma ação trabalhista?",
+      "resposta": "Em geral, até dois anos após o fim do contrato, cobrando os últimos cinco anos. Cada caso tem particularidades, por isso vale procurar orientação."
+     },
+     {
+      "pergunta": "Preciso ter provas para entrar com a ação?",
+      "resposta": "Documentos e testemunhas ajudam muito. No primeiro contato explicamos o que separar."
+     }
+    ]
+   },
+   {
+    "slug": "direito-previdenciario",
+    "titulo": "Direito Previdenciário",
+    "sub": "Para garantir o benefício que é seu.",
+    "lista": [
+     "Aposentadorias",
+     "Auxílio por incapacidade",
+     "BPC/LOAS",
+     "Pensão por morte"
+    ],
+    "seo_titulo": "Advogado de Direito Previdenciário em Maringá - PR | Advocacia SpassoS",
+    "seo_descricao": "Direito Previdenciário em Maringá: aposentadorias, auxílio por incapacidade, bpc/loas e mais. Atendimento presencial no Jardim Colina Verde e on-line. Fale pelo WhatsApp.",
+    "h1": "Direito Previdenciário em *Maringá*: orientação para conseguir o seu benefício no INSS.",
+    "intro": "Regras de aposentadoria, perícias e negativas do INSS confundem qualquer pessoa. A Advocacia SpassoS analisa a sua situação e explica quais benefícios podem se aplicar e como pedir.",
+    "situacoes": [
+     "Quer saber quando e como pode se aposentar",
+     "Teve um benefício negado pelo INSS",
+     "Está afastado por doença ou acidente",
+     "Precisa de orientação sobre o BPC/LOAS",
+     "Perdeu um familiar e quer saber sobre pensão por morte",
+     "Quer revisar o valor de um benefício"
+    ],
+    "servicos": [
+     {
+      "titulo": "Aposentadorias",
+      "texto": "Análise do tempo de contribuição e das regras para escolher o melhor caminho."
+     },
+     {
+      "titulo": "Auxílio por incapacidade",
+      "texto": "Orientação para pedir o auxílio e acompanhar a perícia."
+     },
+     {
+      "titulo": "BPC/LOAS",
+      "texto": "Benefício assistencial para idosos e pessoas com deficiência de baixa renda."
+     },
+     {
+      "titulo": "Pensão por morte",
+      "texto": "Pedido do benefício para os dependentes de quem faleceu."
+     }
+    ],
+    "faq": [
+     {
+      "pergunta": "O INSS negou meu benefício. E agora?",
+      "resposta": "É possível recorrer administrativamente ou entrar na Justiça, dependendo do caso. Analisamos o motivo da negativa e explicamos as opções."
+     },
+     {
+      "pergunta": "Preciso ir ao escritório?",
+      "resposta": "Não necessariamente. O atendimento pode ser on-line, com envio de documentos digitais."
+     }
+    ]
+   }
+  ]
+ },
+ "escritorio": {
+  "menu": "O escritório",
+  "titulo": "Um escritório de Maringá feito para *quem precisa ser ouvido.*",
+  "lead": "A Advocacia SpassoS é um escritório de Maringá conduzido pelo Dr. Sandro Rogério Passos e pela Dra. Vânia de Cássia F. Passos. O atendimento é direto com o advogado, do primeiro contato ao fim do caso.",
+  "foto": "",
+  "foto_alt": "",
+  "pilares": [
+   {
+    "titulo": "Proximidade",
+    "texto": "Você fala diretamente com o advogado responsável pelo seu caso."
+   },
+   {
+    "titulo": "Clareza",
+    "texto": "Explicamos cada passo em linguagem simples, sem juridiquês."
+   },
+   {
+    "titulo": "Experiência",
+    "texto": "Atuação em cinco áreas do Direito, do cível ao criminal."
+   },
+   {
+    "titulo": "Compromisso",
+    "texto": "Acompanhamento do caso do início ao fim, com retorno às suas dúvidas."
+   }
+  ]
+ },
+ "equipe": {
+  "titulo": "Quem vai *cuidar do seu caso.*",
+  "lead": "Os advogados da Advocacia SpassoS.",
+  "pessoas": [
+   {
+    "nome": "Dr. Sandro Rogério Passos",
+    "iniciais": "SP",
+    "foto": "sandro.jpg",
+    "registro": "OAB/PR 31.767",
+    "bio": "Advogado. (Áreas de atuação e formação a confirmar.)",
+    "confirmar_bio": true
+   },
+   {
+    "nome": "Dra. Vânia de Cássia F. Passos",
+    "iniciais": "VP",
+    "foto": "",
+    "registro": "OAB/PR 75.365",
+    "bio": "Advogada. (Áreas de atuação e formação a confirmar.)",
+    "confirmar_bio": true
+   }
+  ]
+ },
+ "online": {
+  "titulo": "Mora longe de Maringá? *A distância não atrapalha.*",
+  "itens": [
+   {
+    "titulo": "Conversa por vídeo",
+    "texto": "A primeira reunião pode ser por chamada de vídeo ou pelo WhatsApp, no horário que for melhor para você."
+   },
+   {
+    "titulo": "Documentos digitais",
+    "texto": "Envio de documentos e assinatura eletrônica, sem precisar sair de casa."
+   },
+   {
+    "titulo": "Acompanhamento próximo",
+    "texto": "Você recebe notícias do andamento do seu caso e tem a quem perguntar sempre que precisar."
+   }
+  ]
+ },
+ "metodo": {
+  "titulo": "Quatro etapas, *sem surpresa no caminho.*",
+  "passos": [
+   {
+    "titulo": "Escuta",
+    "texto": "Você conta o que está acontecendo. Nós ouvimos com calma e fazemos as perguntas certas."
+   },
+   {
+    "titulo": "Análise",
+    "texto": "Estudamos os documentos e a situação para entender os caminhos possíveis."
+   },
+   {
+    "titulo": "Orientação",
+    "texto": "Explicamos as opções, os prazos e os honorários antes de qualquer decisão."
+   },
+   {
+    "titulo": "Acompanhamento",
+    "texto": "Seguimos com você até o fim, com retorno a cada dúvida."
+   }
+  ]
+ },
+ "depoimentos_destaque": [],
+ "faq_titulo": "O que perguntam *antes do primeiro contato.*",
+ "faq": [
+  {
+   "pergunta": "Como funciona o primeiro atendimento?",
+   "resposta": "Você chama pelo WhatsApp, conta brevemente a sua situação e combinamos uma conversa, presencial no escritório ou on-line. Nessa conversa entendemos o caso e explicamos os caminhos possíveis."
+  },
+  {
+   "pergunta": "Vocês atendem quem não mora em Maringá?",
+   "resposta": "Sim. O atendimento pode ser feito on-line, com reunião por vídeo, envio de documentos digitais e assinatura eletrônica."
+  },
+  {
+   "pergunta": "Como são definidos os honorários?",
+   "resposta": "Os honorários são apresentados e combinados com você antes do início do trabalho, de forma clara e por escrito, conforme o tipo de caso."
+  },
+  {
+   "pergunta": "Quais documentos preciso levar?",
+   "resposta": "Depende do caso. No primeiro contato pelo WhatsApp já informamos o que separar, para que a conversa seja mais produtiva."
+  }
+ ],
+ "final": {
+  "titulo": "Tem uma dúvida jurídica? *Comece por uma conversa.*",
+  "lead": "Conte a sua situação pelo WhatsApp. A gente explica os caminhos com clareza, sem compromisso de contratar."
+ },
+ "rodape": "Advocacia SpassoS, sociedade de advogados OAB/PR 3.074 em Maringá - PR. Civil, Criminal, Família, Trabalhista e Previdenciário.",
+ "avaliacoes": []
+}

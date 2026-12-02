@@ -72,7 +72,7 @@
 <section id="escritorio" class="escritorio">
   <div class="wrap esc-grid">
     <div class="esc-foto reveal">
-      {% if c.escritorio.foto %}<img src="{{ c.escritorio.foto }}" alt="{{ c.escritorio.foto_alt }}" onerror="this.replaceWith(document.createTextNode('Espaço para a foto'))">{% else %}Espaço para a foto{% endif %}
+      {% if c.escritorio.foto %}<img src="{{ c.escritorio.foto }}" alt="{{ c.escritorio.foto_alt }}" onerror="this.replaceWith(document.createTextNode('Espaço para a foto'))">{% else %}<div class="esc-marca"><b>{{ c.logo.principal }}</b><span>{{ c.logo.sub }}</span></div>{% endif %}
     </div>
     <div>
       <span class="eyebrow reveal">{{ c.escritorio.menu }}</span>
