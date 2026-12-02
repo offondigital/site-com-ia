@@ -36,7 +36,7 @@
 <section class="av-faixa" id="avaliacoes-faixa" aria-label="Avaliações de clientes no Google">
   <div class="wrap av-topo">
     <div><span class="eyebrow">Avaliações no Google</span><h2>{{ c.esteira_titulo | destaque }}</h2></div>
-    <div class="av-nota"><b>{{ c.google.nota }}</b><span><span class="estrelas">★★★★★</span><br>{{ c.google.total }} avaliações no Google</span></div>
+    {% if c.google %}<div class="av-nota"><b>{{ c.google.nota }}</b><span><span class="estrelas">★★★★★</span><br>{{ c.google.total }} avaliações no Google</span></div>{% else %}<div class="av-nota"><span class="estrelas">★★★★★</span><span>Avaliações de clientes no Google</span></div>{% endif %}
   </div>
   <div class="mA av-pausa" data-av="A"><div class="av-anim"></div></div>
 </section>
@@ -170,7 +170,7 @@
       <div class="canais">
         <a class="canal" href="{{ wa ~ (c.msg_whatsapp | urlencode) }}" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg><div><b>WhatsApp</b>{{ c.telefone }}</div></a>
         <a class="canal" href="tel:+{{ c.whatsapp }}"><svg><use href="#i-tel"/></svg><div><b>Telefone</b>{{ c.telefone }}</div></a>
-        <a class="canal" href="https://www.google.com/maps/search/?api=1&query={{ endereco_linha | urlencode }}" target="_blank" rel="noopener"><svg><use href="#i-pin"/></svg><div><b>Endereço</b>{{ c.endereco.rua }}<br>{{ c.endereco.bairro }}, {{ c.endereco.cidade }} - {{ c.endereco.uf }}, {{ c.endereco.cep }}</div></a>
+        <a class="canal" href="https://www.google.com/maps/search/?api=1&query={{ endereco_linha | urlencode }}" target="_blank" rel="noopener"><svg><use href="#i-pin"/></svg><div><b>Endereço</b>{{ c.endereco.rua }}<br>{{ c.endereco.bairro }}, {{ c.endereco.cidade }} - {{ c.endereco.uf }}{% if c.endereco.cep %}, {{ c.endereco.cep }}{% endif %}</div></a>
         <div class="canal"><svg><use href="#i-rel"/></svg><div><b>Horário</b>{{ c.horario.texto }}</div></div>
       </div>
       <div class="mapa">

@@ -1,0 +1,371 @@
+{
+ "slug": "danilo-souza",
+ "publicar_no_google": false,
+ "nome": "Advogado Danilo Souza",
+ "tipo_schema": "LegalService",
+ "logo": {
+  "principal": "Danilo Souza",
+  "sub": "Advocacia",
+  "iniciais": "DS"
+ },
+ "cores": {
+  "acc": "#c2a257",
+  "acc2": "#e3cb8f",
+  "acc-tinta": "#141210",
+  "brilho": "rgba(194,162,87,.17)",
+  "cartao-foto": "#3b3326"
+ },
+ "whatsapp": "5544984473652",
+ "telefone": "(44) 98447-3652",
+ "msg_whatsapp": "Olá, vim pelo site e gostaria de falar com o Dr. Danilo.",
+ "cta_topo": "Falar com o advogado",
+ "seo": {
+  "titulo": "Advogado Danilo Souza | Advogado em Maringá - PR",
+  "descricao": "Advogado Danilo Souza em Maringá - PR: Direito Civil, Previdenciário e Família e Sucessões. Atendimento presencial na Zona 03 e on-line. Fale pelo WhatsApp (44) 98447-3652."
+ },
+ "endereco": {
+  "rua": "Rua Néo Alves Martins, 1334, sala 14, 1º andar",
+  "bairro": "Zona 03",
+  "cidade": "Maringá",
+  "uf": "PR",
+  "cep": ""
+ },
+ "horario": {
+  "texto": "Atendimento com agendamento pelo WhatsApp"
+ },
+ "google": null,
+ "mapa_embed": "",
+ "hero": {
+  "eyebrow": "Advogado em Maringá - PR · OAB/PR 100.550",
+  "h1": "Advogado em Maringá com orientação *clara, objetiva e especializada* para o seu caso.",
+  "lead": "Direito Civil, Previdenciário e Família e Sucessões. Cada caso é estudado com cuidado antes de qualquer passo. Presencial na Zona 03 ou on-line.",
+  "selos": [
+   "*OAB/PR 100.550*",
+   "Presencial e on-line"
+  ],
+  "cta": "Falar com o Dr. Danilo",
+  "foto": "danilo.jpg",
+  "foto_alt": "Dr. Danilo de Souza Cunha no escritório em Maringá",
+  "numeros": [
+   {
+    "valor": "3",
+    "texto": "áreas de atuação"
+   },
+   {
+    "valor": "7",
+    "texto": "depoimentos de clientes no Google"
+   },
+   {
+    "valor": "PR",
+    "texto": "atuação em todo o Paraná"
+   }
+  ]
+ },
+ "esteira_titulo": "Quem já foi atendido *conta como foi.*",
+ "faixa": [
+  "Maringá · PR",
+  "Direito Civil",
+  "Direito Previdenciário",
+  "Família e Sucessões",
+  "Direito do Consumidor",
+  "Presencial e on-line"
+ ],
+ "areas": {
+  "titulo": "Três áreas, *um advogado* que estuda o seu caso de perto.",
+  "lead": "Cada caso começa com uma conversa para entender o que está acontecendo. Depois, você recebe uma orientação clara sobre os caminhos possíveis.",
+  "itens": [
+   {
+    "slug": "direito-civil",
+    "titulo": "Direito Civil",
+    "sub": "Contratos, indenizações e direito do consumidor.",
+    "lista": [
+     "Contratos",
+     "Ações indenizatórias",
+     "Direito do consumidor",
+     "Cobranças"
+    ],
+    "seo_titulo": "Advogado de Direito Civil em Maringá - PR | Advogado Danilo Souza",
+    "seo_descricao": "Direito Civil em Maringá: contratos, ações indenizatórias, direito do consumidor e mais. Atendimento presencial na Zona 03 e on-line. Fale pelo WhatsApp.",
+    "h1": "Direito Civil em *Maringá*: orientação clara para resolver o seu problema.",
+    "intro": "Contratos descumpridos, prejuízos, problemas com empresas e cobranças fazem parte da vida de qualquer pessoa. O Advogado Danilo Souza estuda o seu caso com cuidado e explica os caminhos possíveis, de forma clara e objetiva.",
+    "situacoes": [
+     "Alguém não cumpriu um contrato com você",
+     "Sofreu um prejuízo e quer saber se tem direito a indenização",
+     "Teve um problema com uma loja, banco ou empresa",
+     "Foi cobrado indevidamente ou teve o nome negativado",
+     "Vai assinar um contrato e quer entender cada cláusula",
+     "Recebeu uma intimação e não sabe o que fazer"
+    ],
+    "servicos": [
+     {
+      "titulo": "Contratos",
+      "texto": "Análise, elaboração e revisão de contratos, para você assinar sabendo o que está assinando."
+     },
+     {
+      "titulo": "Ações indenizatórias",
+      "texto": "Orientação e ações de reparação por danos materiais e morais, conforme o caso."
+     },
+     {
+      "titulo": "Direito do consumidor",
+      "texto": "Problemas com produtos, serviços, bancos, cobranças indevidas e negativação."
+     },
+     {
+      "titulo": "Cobranças",
+      "texto": "Cobrança de valores devidos, com tentativa de acordo antes do processo."
+     }
+    ],
+    "faq": [
+     {
+      "pergunta": "Quanto tempo tenho para entrar com uma ação?",
+      "resposta": "Depende do tipo de caso: a lei define prazos diferentes. Por isso vale procurar orientação o quanto antes."
+     },
+     {
+      "pergunta": "Vocês atendem fora de Maringá?",
+      "resposta": "Sim. O atendimento também pode ser on-line, com reunião por vídeo e envio de documentos digitais."
+     }
+    ]
+   },
+   {
+    "slug": "direito-previdenciario",
+    "titulo": "Direito Previdenciário",
+    "sub": "Para garantir o benefício que é seu.",
+    "lista": [
+     "Aposentadorias",
+     "Auxílio por incapacidade",
+     "BPC/LOAS",
+     "Pensão por morte"
+    ],
+    "seo_titulo": "Advogado de Direito Previdenciário em Maringá - PR | Advogado Danilo Souza",
+    "seo_descricao": "Direito Previdenciário em Maringá: aposentadorias, auxílio por incapacidade, bpc/loas e mais. Atendimento presencial na Zona 03 e on-line. Fale pelo WhatsApp.",
+    "h1": "Direito Previdenciário em *Maringá*: orientação para conseguir o seu benefício no INSS.",
+    "intro": "Regras de aposentadoria, perícias e negativas do INSS confundem qualquer pessoa. O Advogado Danilo Souza analisa a sua situação e explica quais benefícios podem se aplicar a você e aos seus dependentes, e como pedir.",
+    "situacoes": [
+     "Quer saber quando e como pode se aposentar",
+     "Teve um benefício negado pelo INSS",
+     "Está afastado por doença ou acidente",
+     "Precisa de orientação sobre o BPC/LOAS",
+     "Perdeu um familiar e quer saber sobre pensão por morte",
+     "Quer revisar o valor de um benefício"
+    ],
+    "servicos": [
+     {
+      "titulo": "Aposentadorias",
+      "texto": "Análise do tempo de contribuição e das regras para escolher o melhor caminho."
+     },
+     {
+      "titulo": "Auxílio por incapacidade",
+      "texto": "Orientação para pedir o auxílio e acompanhar a perícia."
+     },
+     {
+      "titulo": "BPC/LOAS",
+      "texto": "Benefício assistencial para idosos e pessoas com deficiência de baixa renda."
+     },
+     {
+      "titulo": "Pensão por morte",
+      "texto": "Pedido do benefício para os dependentes de quem faleceu."
+     }
+    ],
+    "faq": [
+     {
+      "pergunta": "O INSS negou meu benefício. E agora?",
+      "resposta": "É possível recorrer administrativamente ou entrar na Justiça, dependendo do caso. Analisamos o motivo da negativa e explicamos as opções."
+     },
+     {
+      "pergunta": "Preciso ir ao escritório?",
+      "resposta": "Não necessariamente. O atendimento pode ser on-line, com envio de documentos digitais."
+     }
+    ]
+   },
+   {
+    "slug": "familia-e-sucessoes",
+    "titulo": "Família e Sucessões",
+    "sub": "Orientação nos momentos mais delicados.",
+    "lista": [
+     "Divórcio e união estável",
+     "Guarda e pensão alimentícia",
+     "Inventário",
+     "Partilha de herança"
+    ],
+    "seo_titulo": "Advogado de Família e Sucessões em Maringá - PR | Advogado Danilo Souza",
+    "seo_descricao": "Família e Sucessões em Maringá: divórcio e união estável, guarda e pensão alimentícia, inventário e mais. Atendimento presencial na Zona 03 e on-line. Fale pelo WhatsApp.",
+    "h1": "Família e Sucessões em *Maringá*: cuidado e clareza nos momentos difíceis.",
+    "intro": "Divórcio, guarda dos filhos, pensão, inventário e herança mexem com a vida inteira de uma família. O atendimento começa ouvindo com calma e explica cada caminho com clareza.",
+    "situacoes": [
+     "Quer se divorciar ou encerrar uma união estável",
+     "Precisa definir a guarda e a convivência com os filhos",
+     "Precisa pedir, revisar ou cobrar pensão alimentícia",
+     "Perdeu um familiar e precisa fazer o inventário",
+     "Tem dúvidas sobre a divisão da herança",
+     "Quer formalizar uma união estável"
+    ],
+    "servicos": [
+     {
+      "titulo": "Divórcio e união estável",
+      "texto": "Consensual ou litigioso, em cartório ou na Justiça, conforme o caso."
+     },
+     {
+      "titulo": "Guarda e pensão alimentícia",
+      "texto": "Definição de guarda e convivência, e pedido, revisão ou cobrança de pensão."
+     },
+     {
+      "titulo": "Inventário",
+      "texto": "Abertura e condução do inventário, em cartório ou na Justiça."
+     },
+     {
+      "titulo": "Partilha de herança",
+      "texto": "Organização e divisão dos bens entre os herdeiros."
+     }
+    ],
+    "faq": [
+     {
+      "pergunta": "O divórcio pode ser feito em cartório?",
+      "resposta": "Em alguns casos, sim, por exemplo quando há acordo entre as partes. A lei tem requisitos específicos, e explicamos se o seu caso se encaixa."
+     },
+     {
+      "pergunta": "O inventário tem prazo?",
+      "resposta": "A lei prevê prazo para abrir o inventário, e o atraso pode gerar multa no imposto. Vale procurar orientação logo."
+     }
+    ]
+   }
+  ]
+ },
+ "escritorio": {
+  "menu": "O escritório",
+  "titulo": "Uma equipe *disposta a te ajudar.*",
+  "lead": "O escritório do Advogado Danilo Souza fica na Rua Néo Alves Martins, na Zona 03 de Maringá. O atendimento é feito de forma clara, objetiva e especializada, com o estudo detalhado de cada caso antes de qualquer decisão.",
+  "foto": "equipe.jpg",
+  "foto_alt": "Equipe do escritório do Advogado Danilo Souza em Maringá",
+  "pilares": [
+   {
+    "titulo": "Clareza",
+    "texto": "Explicamos cada passo em linguagem simples, sem juridiquês."
+   },
+   {
+    "titulo": "Estudo do caso",
+    "texto": "Cada caso é analisado em detalhe antes de qualquer passo."
+   },
+   {
+    "titulo": "Proximidade",
+    "texto": "Você fala diretamente com o advogado responsável."
+   },
+   {
+    "titulo": "Compromisso",
+    "texto": "Acompanhamento do início ao fim, com retorno às suas dúvidas."
+   }
+  ]
+ },
+ "equipe": {
+  "titulo": "Quem vai *cuidar do seu caso.*",
+  "lead": "O advogado responsável pelo escritório.",
+  "pessoas": [
+   {
+    "nome": "Dr. Danilo de Souza Cunha",
+    "iniciais": "DS",
+    "foto": "danilo.jpg",
+    "registro": "OAB/PR 100.550",
+    "bio": "Advogado em Maringá, com atuação em Direito Civil, Previdenciário e Família e Sucessões. (Formação e especializações a confirmar.)",
+    "confirmar_bio": true
+   }
+  ]
+ },
+ "online": {
+  "titulo": "Mora longe de Maringá? *A distância não atrapalha.*",
+  "itens": [
+   {
+    "titulo": "Conversa por vídeo",
+    "texto": "A primeira reunião pode ser por chamada de vídeo ou pelo WhatsApp, no horário que for melhor para você."
+   },
+   {
+    "titulo": "Documentos digitais",
+    "texto": "Envio de documentos e assinatura eletrônica, sem precisar sair de casa."
+   },
+   {
+    "titulo": "Acompanhamento próximo",
+    "texto": "Você recebe notícias do andamento do seu caso e tem a quem perguntar sempre que precisar."
+   }
+  ]
+ },
+ "metodo": {
+  "titulo": "Quatro etapas, *sem surpresa no caminho.*",
+  "passos": [
+   {
+    "titulo": "Escuta",
+    "texto": "Você conta o que está acontecendo. Nós ouvimos com calma e fazemos as perguntas certas."
+   },
+   {
+    "titulo": "Estudo",
+    "texto": "Analisamos os documentos e a situação em detalhe para entender os caminhos possíveis."
+   },
+   {
+    "titulo": "Orientação",
+    "texto": "Explicamos as opções, os prazos e os honorários antes de qualquer decisão."
+   },
+   {
+    "titulo": "Acompanhamento",
+    "texto": "Seguimos com você até o fim, com retorno a cada dúvida."
+   }
+  ]
+ },
+ "depoimentos_destaque": [],
+ "faq_titulo": "O que perguntam *antes do primeiro contato.*",
+ "faq": [
+  {
+   "pergunta": "Como funciona o primeiro atendimento?",
+   "resposta": "Você chama pelo WhatsApp, conta brevemente a sua situação e combinamos uma conversa, presencial no escritório ou on-line. Nessa conversa entendemos o caso e explicamos os caminhos possíveis."
+  },
+  {
+   "pergunta": "Vocês atendem quem não mora em Maringá?",
+   "resposta": "Sim. O atendimento pode ser feito on-line, com reunião por vídeo, envio de documentos digitais e assinatura eletrônica."
+  },
+  {
+   "pergunta": "Como são definidos os honorários?",
+   "resposta": "Os honorários são apresentados e combinados com você antes do início do trabalho, de forma clara e por escrito, conforme o tipo de caso."
+  },
+  {
+   "pergunta": "Quais documentos preciso levar?",
+   "resposta": "Depende do caso. No primeiro contato pelo WhatsApp já informamos o que separar, para que a conversa seja mais produtiva."
+  }
+ ],
+ "final": {
+  "titulo": "Tem uma dúvida jurídica? *Comece por uma conversa.*",
+  "lead": "Conte a sua situação pelo WhatsApp. A gente explica os caminhos com clareza, sem compromisso de contratar."
+ },
+ "rodape": "Advogado Danilo Souza (Danilo de Souza Cunha, OAB/PR 100.550), em Maringá - PR. Direito Civil, Previdenciário e Família e Sucessões.",
+ "avaliacoes": [
+  {
+   "n": "Daniela Q.",
+   "q": "Google",
+   "t": "O Dr. Danilo Souza é um excelente profissional, dedicado ao seu trabalho pra atender com a máxima eficiência, tem a humanidade, visando sempre o melhor pra seus clientes 👏👏👏. Se mil estrelas tivesse daria todas...super recomendo! Algum problema busquem sua ajuda e terá um retorno favorável!!!"
+  },
+  {
+   "n": "Natalia S.",
+   "q": "Google",
+   "t": "Excelente pessoa e profissional , foi muito bom ser orientada por ele ,somente agradecer pela atenção que deu pra mim e por me esclarecer tudo que eu precisava em poucas palavras e sendo tão simples .Super indico"
+  },
+  {
+   "n": "Carla B.",
+   "q": "Google",
+   "t": "A qualidade do atendimento, excepcional. Agradeço a excelência dedicação no atendimento com profissionalismo e carinho estou grata por ter excelente profissional."
+  },
+  {
+   "n": "Camila G.",
+   "q": "Google",
+   "t": "Excelente profissional!! Ótimo atendimento, recomendo com certeza."
+  },
+  {
+   "n": "Luciene I.",
+   "q": "Google",
+   "t": "Ótimo profissional, humildade e muito respeito com seu cliente!"
+  },
+  {
+   "n": "Luiza T.",
+   "q": "Google",
+   "t": "Minha experiência foi a melhor possível. Profissional sério e competente, atendimento de excelência e transparência. Dr. Danilo Souza, super prestativo. Obrigado pelo comprometimento."
+  },
+  {
+   "n": "Junior O.",
+   "q": "Google",
+   "t": "Ótimo profissional, prestativo, atencioso, de boa comunicação, super recomendo!"
+  }
+ ]
+}

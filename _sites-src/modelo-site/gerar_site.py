@@ -50,7 +50,7 @@ def main():
         sys.exit("slug deve ter só letras minúsculas, números e hífen")
 
     e = c["endereco"]
-    endereco_linha = f'{e["rua"]} - {e["bairro"]}, {e["cidade"]} - {e["uf"]}, {e["cep"]}'
+    endereco_linha = f'{e["rua"]} - {e["bairro"]}, {e["cidade"]} - {e["uf"]}' + (f', {e["cep"]}' if e.get("cep") else "")
     schema = {
         "@context": "https://schema.org",
         "@type": c.get("tipo_schema", "LocalBusiness"),
@@ -61,7 +61,7 @@ def main():
             "streetAddress": f'{e["rua"]} - {e["bairro"]}',
             "addressLocality": e["cidade"],
             "addressRegion": e["uf"],
-            "postalCode": e["cep"],
+            "postalCode": e.get("cep", ""),
             "addressCountry": "BR",
         },
         "areaServed": f'{e["cidade"]} - {e["uf"]}',
