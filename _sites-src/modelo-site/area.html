@@ -80,6 +80,7 @@
       <p class="erro" id="form-erro" role="alert"></p>
       <button type="submit" class="btn btn-acc"><svg><use href="#i-wa"/></svg>Enviar pelo WhatsApp</button>
       <p class="nota-form">Ao enviar, o WhatsApp abre com a mensagem pronta. É só tocar em enviar.</p>
+      <a class="btn btn-out" id="form-wa" hidden target="_blank" rel="noopener" style="justify-content:center"><svg><use href="#i-wa"/></svg>Se o WhatsApp não abriu, toque aqui</a>
     </form>
   </div>
 </section>
@@ -151,7 +152,9 @@
       "*Atendimento:* "+v("atendimento")+"\n\n"+
       "*Situação:*\n"+v("mensagem");
     try{window.dataLayer=window.dataLayer||[];dataLayer.push({event:"formulario_area_enviado",area:AREA,assunto:v("assunto")})}catch(_){}
-    window.location.href="https://wa.me/"+NUM+"?text="+encodeURIComponent(msg);
+    var url="https://wa.me/"+NUM+"?text="+encodeURIComponent(msg),l=document.getElementById("form-wa");
+    l.href=url;l.hidden=false;
+    if(!window.SEM_REDIRECT)window.location.href=url;
   });
 })();
 </script>

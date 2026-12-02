@@ -10,11 +10,11 @@
  },
  "whatsapp": "5544998226607",
  "telefone": "(44) 99822-6607",
- "msg_whatsapp": "Olá, vim pelo site e gostaria de agendar um atendimento.",
+ "msg_whatsapp": "Olá, vim pelo site e gostaria de agendar um atendimento para a minha empresa.",
  "cta_topo": "Agendar atendimento",
  "seo": {
-  "titulo": "Ramos Ribeiro Advocacia | Advocacia em Maringá - PR",
-  "descricao": "Ramos Ribeiro Advocacia, escritório em Maringá - PR. Direito Empresarial e Direito de Família, atendimento presencial e on-line, 24 horas. Fale pelo WhatsApp (44) 99822-6607."
+  "titulo": "Ramos Ribeiro Advocacia | Advocacia Empresarial em Maringá - PR",
+  "descricao": "Advocacia empresarial em Maringá - PR: contratos, direito societário e cobrança. Atendimento presencial e on-line, 24 horas. Fale pelo WhatsApp (44) 99822-6607."
  },
  "endereco": {
   "rua": "R. Pastor Anísio Francisco da Silva, 335",
@@ -33,9 +33,9 @@
   "link": "https://www.google.com/maps/search/?api=1&query=Ramos+Ribeiro+Advocacia+Maring%C3%A1"
  },
  "hero": {
-  "eyebrow": "Escritório de advocacia · Maringá - PR",
-  "h1": "Advocacia em Maringá que *explica, acolhe e acompanha* do primeiro contato ao fim do processo.",
-  "lead": "Direito Empresarial e Direito de Família, com linguagem simples e atendimento próximo. Presencial no Jardim Alvorada ou on-line, de onde você estiver.",
+  "eyebrow": "Advocacia empresarial · Maringá - PR",
+  "h1": "Advocacia empresarial em Maringá que *explica, protege e acompanha* a sua empresa.",
+  "lead": "Contratos, sociedade e cobrança, com linguagem simples e atendimento próximo. Presencial no Jardim Alvorada ou on-line, de onde a sua empresa estiver.",
   "selos": [
    "*Atendimento 24 horas*",
    "Presencial e on-line"
@@ -61,54 +61,55 @@
  "esteira_titulo": "Quem já foi atendido *conta como foi.*",
  "faixa": [
   "Maringá · PR",
-  "Direito Empresarial",
-  "Direito de Família",
+  "Advocacia Empresarial",
+  "Contratos",
+  "Direito Societário",
+  "Cobrança",
   "Atendimento 24 horas",
-  "Presencial e on-line",
-  "Linguagem simples"
+  "Presencial e on-line"
  ],
  "areas": {
-  "titulo": "Do contrato da empresa às *decisões de família*: orientação para cada fase.",
-  "lead": "Cada caso começa com uma conversa para entender o que está em jogo. Depois, você recebe uma orientação clara sobre os caminhos possíveis.",
+  "titulo": "Do contrato à *cobrança*: o jurídico da sua empresa em um só lugar.",
+  "lead": "Cada caso começa com uma conversa para entender o negócio e o que está em jogo. Depois, você recebe uma orientação clara sobre os caminhos possíveis.",
   "itens": [
    {
-    "titulo": "Direito Empresarial",
-    "sub": "Para quem empreende e quer decidir com segurança jurídica.",
+    "slug": "contratos-empresariais",
+    "titulo": "Contratos Empresariais",
+    "sub": "Para fechar negócios com segurança e sem brechas.",
     "lista": [
-     "Elaboração e revisão de contratos",
-     "Constituição e alteração de sociedades",
-     "Consultoria jurídica preventiva",
-     "Negociação e cobrança"
+     "Elaboração de contratos",
+     "Revisão antes de assinar",
+     "Contratos com clientes e fornecedores",
+     "Notificações e distratos"
     ],
-    "slug": "direito-empresarial",
-    "seo_titulo": "Advogada de Direito Empresarial em Maringá - PR | Ramos Ribeiro Advocacia",
-    "seo_descricao": "Direito Empresarial em Maringá: contratos, sociedades, consultoria preventiva e cobrança. Atendimento presencial e on-line. Fale pelo WhatsApp.",
-    "h1": "Direito Empresarial em *Maringá*: segurança jurídica para decidir e crescer.",
-    "intro": "Contratos bem feitos, sócios alinhados e decisões tomadas com orientação jurídica evitam a maior parte dos problemas de uma empresa. A Ramos Ribeiro Advocacia orienta empresários de Maringá e região com linguagem simples, antes e depois que o problema aparece.",
+    "seo_titulo": "Advogada de Contratos Empresariais em Maringá - PR | Ramos Ribeiro Advocacia",
+    "seo_descricao": "Elaboração e revisão de contratos empresariais em Maringá: prestação de serviço, fornecimento, parceria e distratos. Atendimento presencial e on-line.",
+    "h1": "Contratos empresariais em *Maringá*: feche negócios sabendo o que está assinando.",
+    "intro": "Boa parte dos problemas de uma empresa começa num contrato mal escrito ou assinado sem leitura atenta. A Ramos Ribeiro Advocacia elabora e revisa contratos com linguagem clara, para proteger o seu negócio antes que o problema apareça.",
     "situacoes": [
      "Vai assinar um contrato importante e quer entender cada cláusula",
-     "Está abrindo uma empresa ou mudando a sociedade",
-     "Tem clientes inadimplentes e precisa cobrar",
-     "Surgiu um desentendimento entre sócios",
-     "Quer prevenir riscos antes de tomar uma decisão",
-     "Recebeu uma notificação ou um processo contra a empresa"
+     "Precisa de um contrato padrão para os seus clientes",
+     "Vai fechar parceria ou fornecimento com outra empresa",
+     "Quer encerrar um contrato sem criar um problema maior",
+     "Recebeu uma notificação sobre um contrato",
+     "Usa contratos copiados da internet e quer revisar"
     ],
     "servicos": [
      {
-      "titulo": "Elaboração e revisão de contratos",
-      "texto": "Contratos de prestação de serviço, fornecimento, parceria e outros, escritos para proteger a sua empresa e evitar brechas."
+      "titulo": "Elaboração de contratos",
+      "texto": "Contratos de prestação de serviço, fornecimento, parceria e outros, escritos sob medida para a realidade do seu negócio."
      },
      {
-      "titulo": "Constituição e alteração de sociedades",
-      "texto": "Abertura de empresa, contrato social, entrada e saída de sócios e regras claras para a convivência entre eles."
+      "titulo": "Revisão antes de assinar",
+      "texto": "Leitura completa do contrato com os pontos de risco explicados em linguagem simples, para você negociar ou assinar com segurança."
      },
      {
-      "titulo": "Consultoria jurídica preventiva",
-      "texto": "Orientação contínua para decisões do dia a dia, para que a empresa evite problemas em vez de remediá-los."
+      "titulo": "Contratos com clientes e fornecedores",
+      "texto": "Modelos padronizados para o dia a dia da empresa, com regras claras de prazo, pagamento e responsabilidade."
      },
      {
-      "titulo": "Negociação e cobrança",
-      "texto": "Tentativa de acordo e, quando necessário, as medidas judiciais para receber o que é devido à empresa."
+      "titulo": "Notificações e distratos",
+      "texto": "Encerramento de contratos e notificações formais, buscando resolver sem chegar à Justiça sempre que possível."
      }
     ],
     "faq": [
@@ -118,117 +119,113 @@
      },
      {
       "pergunta": "Vocês atendem empresas de fora de Maringá?",
-      "resposta": "Sim. O atendimento pode ser on-line, com reuniões por vídeo e documentos digitais."
+      "resposta": "Sim. O atendimento pode ser on-line, com reuniões por vídeo, documentos digitais e assinatura eletrônica."
      },
      {
-      "pergunta": "Como funciona a consultoria preventiva?",
-      "resposta": "O escritório acompanha a empresa e orienta as decisões conforme elas aparecem. O formato e os honorários são combinados por escrito antes de começar."
+      "pergunta": "Quanto tempo leva para revisar um contrato?",
+      "resposta": "Depende do tamanho e da complexidade do contrato. No primeiro contato informamos o prazo para o seu caso."
      }
     ]
    },
    {
-    "titulo": "Direito de Família",
-    "sub": "Acolhimento e orientação nos momentos mais delicados.",
+    "slug": "direito-societario",
+    "titulo": "Direito Societário",
+    "sub": "Para abrir, organizar e proteger a sociedade.",
     "lista": [
-     "Divórcio e dissolução de união estável",
-     "Guarda e convivência dos filhos",
-     "Pensão alimentícia",
-     "Partilha de bens"
+     "Abertura de empresa e contrato social",
+     "Entrada e saída de sócios",
+     "Acordo de sócios",
+     "Conflitos entre sócios"
     ],
-    "slug": "direito-de-familia",
-    "seo_titulo": "Advogada de Direito de Família em Maringá - PR | Ramos Ribeiro Advocacia",
-    "seo_descricao": "Direito de Família em Maringá: divórcio, união estável, guarda, convivência, pensão alimentícia e partilha de bens. Atendimento acolhedor, presencial e on-line.",
-    "h1": "Direito de Família em *Maringá*: orientação e acolhimento nos momentos difíceis.",
-    "intro": "Separação, guarda dos filhos e pensão mexem com a vida inteira de uma família. Por isso o atendimento começa ouvindo com calma, explica cada caminho com clareza e acompanha você do início ao fim.",
+    "seo_titulo": "Advogada de Direito Societário em Maringá - PR | Ramos Ribeiro Advocacia",
+    "seo_descricao": "Direito societário em Maringá: abertura de empresa, contrato social, entrada e saída de sócios, acordo de sócios e conflitos societários. Presencial e on-line.",
+    "h1": "Direito societário em *Maringá*: sócios alinhados, empresa protegida.",
+    "intro": "Uma sociedade bem organizada evita brigas, travas nas decisões e prejuízos na hora em que um sócio quer sair. O escritório orienta desde a abertura da empresa até a resolução de conflitos entre sócios.",
     "situacoes": [
-     "Quer se divorciar ou encerrar uma união estável",
-     "Precisa definir a guarda e a convivência com os filhos",
-     "Precisa pedir, revisar ou cobrar pensão alimentícia",
-     "Tem dúvidas sobre a divisão dos bens",
-     "Quer formalizar uma união estável",
-     "Não sabe por onde começar e precisa de orientação"
+     "Vai abrir uma empresa com um ou mais sócios",
+     "Um sócio quer sair ou um novo quer entrar",
+     "O contrato social está desatualizado",
+     "Os sócios discordam sobre decisões da empresa",
+     "Quer definir regras para lucro, saída e sucessão",
+     "Quer proteger o patrimônio pessoal dos riscos do negócio"
     ],
     "servicos": [
      {
-      "titulo": "Divórcio e dissolução de união estável",
-      "texto": "Consensual ou litigioso, no cartório ou na Justiça, conforme o caso. Explicamos qual caminho se aplica a você."
+      "titulo": "Abertura de empresa e contrato social",
+      "texto": "Escolha do tipo de sociedade e redação do contrato social com regras claras desde o início."
      },
      {
-      "titulo": "Guarda e convivência dos filhos",
-      "texto": "Definição de guarda, rotina de convivência e ajustes quando a realidade da família muda, sempre pensando no bem-estar das crianças."
+      "titulo": "Entrada e saída de sócios",
+      "texto": "Alterações contratuais, apuração de haveres e organização da mudança no quadro societário."
      },
      {
-      "titulo": "Pensão alimentícia",
-      "texto": "Pedido, revisão e cobrança de pensão, com orientação sobre o que é considerado no valor."
+      "titulo": "Acordo de sócios",
+      "texto": "Regras sobre decisões, distribuição de lucros, saída e sucessão, combinadas antes que o conflito apareça."
      },
      {
-      "titulo": "Partilha de bens",
-      "texto": "Levantamento e divisão do patrimônio de forma organizada, conforme o regime de bens do casal."
+      "titulo": "Conflitos entre sócios",
+      "texto": "Negociação e, quando necessário, as medidas judiciais para resolver impasses na sociedade."
      }
     ],
     "faq": [
      {
-      "pergunta": "O divórcio pode ser feito em cartório?",
-      "resposta": "Em alguns casos, sim, por exemplo quando há acordo entre as partes. A lei tem requisitos específicos, e na primeira conversa explicamos se o seu caso se encaixa."
+      "pergunta": "Preciso de acordo de sócios se já tenho contrato social?",
+      "resposta": "O contrato social é obrigatório e público. O acordo de sócios é opcional e trata de temas mais detalhados, como saída, sucessão e decisões. Na conversa explicamos se ele faz sentido para a sua empresa."
      },
      {
-      "pergunta": "Quanto tempo demora um processo de família?",
-      "resposta": "Depende de haver acordo e da situação de cada família. Casos consensuais costumam ser mais rápidos. Na conversa inicial explicamos o que esperar no seu caso."
-     },
-     {
-      "pergunta": "O atendimento é sigiloso?",
-      "resposta": "Sim. Tudo o que você conta ao escritório é protegido pelo sigilo profissional da advocacia."
+      "pergunta": "O que acontece quando um sócio quer sair?",
+      "resposta": "Depende do que está previsto no contrato social e na lei. Em geral, é preciso apurar o valor da participação dele e formalizar a saída. Orientamos cada etapa."
      }
     ]
    },
    {
-    "titulo": "Consultoria Jurídica",
-    "sub": "Para tirar dúvidas antes de assinar, decidir ou agir.",
+    "slug": "cobranca-empresarial",
+    "titulo": "Cobrança Empresarial",
+    "sub": "Para receber o que é devido à sua empresa.",
     "lista": [
-     "Análise de documentos",
-     "Orientação para pessoas e empresas",
-     "Atendimento on-line em todo o Brasil",
-     "Acompanhamento de processos"
+     "Negociação com inadimplentes",
+     "Notificação extrajudicial",
+     "Cobrança judicial e execução",
+     "Consultoria preventiva de crédito"
     ],
-    "slug": "consultoria-juridica",
-    "seo_titulo": "Consultoria Jurídica em Maringá - PR | Ramos Ribeiro Advocacia",
-    "seo_descricao": "Consultoria jurídica em Maringá para pessoas e empresas: análise de documentos, orientação antes de decidir e acompanhamento de processos. Atendimento on-line em todo o Brasil.",
-    "h1": "Consultoria Jurídica em *Maringá*: tire a dúvida antes de decidir.",
-    "intro": "Muitos problemas jurídicos começam com uma assinatura sem orientação ou uma decisão tomada no escuro. Uma conversa com o escritório ajuda você a entender os riscos e os caminhos antes de agir.",
+    "seo_titulo": "Advogada de Cobrança Empresarial em Maringá - PR | Ramos Ribeiro Advocacia",
+    "seo_descricao": "Cobrança empresarial em Maringá: negociação com inadimplentes, notificação extrajudicial, cobrança judicial e prevenção de inadimplência. Presencial e on-line.",
+    "h1": "Cobrança empresarial em *Maringá*: recupere o que é da sua empresa.",
+    "intro": "Inadimplência tira o caixa da empresa e o tempo do empresário. O escritório organiza a cobrança, busca o acordo primeiro e, quando necessário, leva o caso à Justiça, sempre explicando cada passo.",
     "situacoes": [
-     "Recebeu um documento e não entendeu o que ele significa",
-     "Vai fazer uma compra, venda ou acordo importante",
-     "Quer saber se tem direito a algo antes de agir",
-     "Tem um processo em andamento e quer acompanhamento",
-     "Mora longe e precisa de orientação on-line",
-     "Quer uma segunda opinião sobre o seu caso"
+     "Tem clientes que não pagam e já cansou de cobrar",
+     "Recebeu cheque sem fundo ou boleto não pago",
+     "Quer tentar um acordo antes de entrar na Justiça",
+     "Tem uma dívida com contrato ou documento assinado",
+     "Quer reduzir a inadimplência dos próximos clientes",
+     "Precisa saber se ainda dá tempo de cobrar"
     ],
     "servicos": [
      {
-      "titulo": "Análise de documentos",
-      "texto": "Leitura e explicação de contratos, notificações e outros documentos, com os pontos de atenção destacados."
+      "titulo": "Negociação com inadimplentes",
+      "texto": "Contato e proposta de acordo com o devedor, buscando receber sem o custo e o tempo de um processo."
      },
      {
-      "titulo": "Orientação para pessoas e empresas",
-      "texto": "Uma conversa para entender a situação e explicar os caminhos possíveis, com linguagem simples."
+      "titulo": "Notificação extrajudicial",
+      "texto": "Comunicação formal da dívida, que muitas vezes resolve o caso e serve de prova se for preciso ir à Justiça."
      },
      {
-      "titulo": "Atendimento on-line em todo o Brasil",
-      "texto": "Reunião por vídeo, envio de documentos digitais e assinatura eletrônica, sem precisar sair de casa."
+      "titulo": "Cobrança judicial e execução",
+      "texto": "Ação de cobrança, monitória ou execução, conforme os documentos que a empresa tem."
      },
      {
-      "titulo": "Acompanhamento de processos",
-      "texto": "Você recebe notícias do andamento e tem a quem perguntar sempre que surgir uma dúvida."
+      "titulo": "Consultoria preventiva de crédito",
+      "texto": "Ajustes em contratos, garantias e rotinas de venda para reduzir a inadimplência dos próximos clientes."
      }
     ],
     "faq": [
      {
-      "pergunta": "A consulta precisa ser presencial?",
-      "resposta": "Não. Pode ser presencial, no Jardim Alvorada, ou on-line, por chamada de vídeo."
+      "pergunta": "Existe prazo para cobrar uma dívida?",
+      "resposta": "Sim. A lei define prazos que variam conforme o tipo de dívida e de documento. Por isso vale procurar orientação logo, antes que o prazo acabe."
      },
      {
-      "pergunta": "Como são cobrados os honorários da consultoria?",
-      "resposta": "Os honorários são apresentados e combinados por escrito antes do início do trabalho, conforme o tipo de orientação."
+      "pergunta": "Vale a pena tentar acordo antes do processo?",
+      "resposta": "Na maioria dos casos, sim: é mais rápido e mais barato. Quando o acordo não sai, a notificação feita antes ajuda no processo."
      }
     ]
    }
@@ -236,8 +233,8 @@
  },
  "escritorio": {
   "menu": "O escritório",
-  "titulo": "Um escritório de empreendedoras, feito para *quem precisa ser ouvido.*",
-  "lead": "A Ramos Ribeiro Advocacia nasceu em Maringá com uma ideia simples: o cliente precisa entender o próprio caso. Por isso cada etapa é explicada sem juridiquês, e as dúvidas são respondidas com atenção.",
+  "titulo": "Um escritório de empreendedoras, feito para *quem empreende.*",
+  "lead": "A Ramos Ribeiro Advocacia nasceu em Maringá com uma ideia simples: o empresário precisa entender o próprio caso para decidir bem. Por isso cada etapa é explicada sem juridiquês, e as dúvidas são respondidas com atenção.",
   "foto": "foto-escritorio.jpg",
   "foto_alt": "Escritório da Ramos Ribeiro Advocacia no Jardim Alvorada, Maringá",
   "pilares": [
@@ -268,7 +265,7 @@
     "iniciais": "JR",
     "foto": "",
     "registro": "OAB/PR nº a confirmar",
-    "bio": "Advogada fundadora. Atua em Direito Empresarial e Direito de Família. (Formação e especializações a confirmar.)",
+    "bio": "Advogada fundadora, dedicada à advocacia empresarial. (Formação e especializações a confirmar.)",
     "confirmar_registro": true,
     "confirmar_bio": true
    },
@@ -332,29 +329,12 @@
    }
   ]
  },
- "depoimentos_destaque": [
-  {
-   "nome": "Marcelo L.",
-   "texto": "Me orientaram de maneira fácil entendimento, sempre se colocando a disposição de qualquer dúvida que eu tinha."
-  },
-  {
-   "nome": "Silvia B.",
-   "texto": "Muito esclarecedor pois usam uma linguagem simples, não fiquei com dúvidas."
-  },
-  {
-   "nome": "Eliane S.",
-   "texto": "Profissionalismo, agilidade no retorno de dúvidas e providências. Ótima experiência!"
-  },
-  {
-   "nome": "Célia R.",
-   "texto": "Mesmo online super atenciosa e competente, mesmo de longe posso sempre contar com ela."
-  }
- ],
+ "depoimentos_destaque": [],
  "faq_titulo": "O que perguntam *antes do primeiro contato.*",
  "faq": [
   {
    "pergunta": "Como funciona o primeiro atendimento?",
-   "resposta": "Você chama pelo WhatsApp, conta brevemente a sua situação e combinamos uma conversa, presencial no escritório ou on-line. Nessa conversa entendemos o caso e explicamos os caminhos possíveis."
+   "resposta": "Você chama pelo WhatsApp, conta brevemente a situação da empresa e combinamos uma conversa, presencial no escritório ou on-line. Nessa conversa entendemos o caso e explicamos os caminhos possíveis."
   },
   {
    "pergunta": "Vocês atendem quem não mora em Maringá?",
@@ -374,16 +354,11 @@
   }
  ],
  "final": {
-  "titulo": "Tem uma dúvida jurídica? *Comece por uma conversa.*",
-  "lead": "Conte a sua situação pelo WhatsApp. A gente explica os caminhos com clareza, sem compromisso de contratar."
+  "titulo": "Tem uma dúvida jurídica na empresa? *Comece por uma conversa.*",
+  "lead": "Conte a situação pelo WhatsApp. A gente explica os caminhos com clareza, sem compromisso de contratar."
  },
- "rodape": "Escritório de advocacia em Maringá - PR. Direito Empresarial e Direito de Família, presencial e on-line.",
+ "rodape": "Escritório de advocacia empresarial em Maringá - PR. Contratos, direito societário e cobrança, presencial e on-line.",
  "avaliacoes": [
-  {
-   "n": "Amanda M.",
-   "q": "11 meses atrás",
-   "t": "Há um ano atrás estava perdida em meio a separação de um narcisista, com 3 crianças e encontrei a Dr  no Instagram, vir um vídeo onde ela falava sua história e resolvi mandar mensagem, fui acolhida, bem orientada, hoje o processo segui, e eu consegui recumpera minha dignidade, e a paz  no meu lar ."
-  },
   {
    "n": "Marcelo L.",
    "q": "um ano atrás",
