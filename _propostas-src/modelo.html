@@ -254,6 +254,13 @@ footer{text-align:center;color:var(--muted);font-size:.82rem;padding:8px 16px 40
   }
   // Prazos: elementos com data-prazo ganham contagem regressiva em [data-relogio].
   function prazos(){
+    // Prazo por visitante (data-prazo-min="30"): conta a partir da 1ª abertura neste navegador e não reinicia ao recarregar.
+    document.querySelectorAll("#proposta [data-prazo-min]").forEach(function(el){
+      var min=parseFloat(el.getAttribute("data-prazo-min"))||30,k="prazo_"+CFG.slug,ini=null;
+      try{ini=parseInt(localStorage.getItem(k),10);}catch(e){}
+      if(!ini){ini=Date.now();try{localStorage.setItem(k,String(ini));}catch(e){}}
+      el.setAttribute("data-prazo",new Date(ini+min*60000).toISOString());
+    });
     var els=document.querySelectorAll("#proposta [data-prazo]");if(!els.length)return;
     function p2(n){return (n<10?"0":"")+n;}
     function tick(){
