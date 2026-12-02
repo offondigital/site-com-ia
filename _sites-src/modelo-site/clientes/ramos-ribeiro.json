@@ -1,0 +1,552 @@
+{
+ "slug": "ramos-ribeiro",
+ "publicar_no_google": false,
+ "nome": "Ramos Ribeiro Advocacia",
+ "tipo_schema": "LegalService",
+ "logo": {
+  "principal": "Ramos Ribeiro",
+  "sub": "Advocacia",
+  "iniciais": "RR"
+ },
+ "whatsapp": "5544998226607",
+ "telefone": "(44) 99822-6607",
+ "msg_whatsapp": "Olá, vim pelo site e gostaria de agendar um atendimento.",
+ "cta_topo": "Agendar atendimento",
+ "seo": {
+  "titulo": "Ramos Ribeiro Advocacia | Advocacia em Maringá - PR",
+  "descricao": "Ramos Ribeiro Advocacia, escritório em Maringá - PR. Direito Empresarial e Direito de Família, atendimento presencial e on-line, 24 horas. Fale pelo WhatsApp (44) 99822-6607."
+ },
+ "endereco": {
+  "rua": "R. Pastor Anísio Francisco da Silva, 335",
+  "bairro": "Jardim Alvorada",
+  "cidade": "Maringá",
+  "uf": "PR",
+  "cep": "87033-100"
+ },
+ "horario": {
+  "texto": "Atendimento 24 horas, todos os dias",
+  "24h": true
+ },
+ "google": {
+  "nota": "5,0",
+  "total": 96,
+  "link": "https://www.google.com/maps/search/?api=1&query=Ramos+Ribeiro+Advocacia+Maring%C3%A1"
+ },
+ "hero": {
+  "eyebrow": "Escritório de advocacia · Maringá - PR",
+  "h1": "Advocacia em Maringá que *explica, acolhe e acompanha* do primeiro contato ao fim do processo.",
+  "lead": "Direito Empresarial e Direito de Família, com linguagem simples e atendimento próximo. Presencial no Jardim Alvorada ou on-line, de onde você estiver.",
+  "selos": [
+   "*Atendimento 24 horas*",
+   "Presencial e on-line"
+  ],
+  "cta": "Falar com o escritório",
+  "foto": "foto-hero.jpg",
+  "foto_alt": "Advogada da Ramos Ribeiro Advocacia em Maringá",
+  "numeros": [
+   {
+    "valor": "5,0",
+    "texto": "nota média no Google"
+   },
+   {
+    "valor": "96",
+    "texto": "avaliações de clientes"
+   },
+   {
+    "valor": "24h",
+    "texto": "para receber o seu contato"
+   }
+  ]
+ },
+ "esteira_titulo": "Quem já foi atendido *conta como foi.*",
+ "faixa": [
+  "Maringá · PR",
+  "Direito Empresarial",
+  "Direito de Família",
+  "Atendimento 24 horas",
+  "Presencial e on-line",
+  "Linguagem simples"
+ ],
+ "areas": {
+  "titulo": "Do contrato da empresa às *decisões de família*: orientação para cada fase.",
+  "lead": "Cada caso começa com uma conversa para entender o que está em jogo. Depois, você recebe uma orientação clara sobre os caminhos possíveis.",
+  "itens": [
+   {
+    "titulo": "Direito Empresarial",
+    "sub": "Para quem empreende e quer decidir com segurança jurídica.",
+    "lista": [
+     "Elaboração e revisão de contratos",
+     "Constituição e alteração de sociedades",
+     "Consultoria jurídica preventiva",
+     "Negociação e cobrança"
+    ]
+   },
+   {
+    "titulo": "Direito de Família",
+    "sub": "Acolhimento e orientação nos momentos mais delicados.",
+    "lista": [
+     "Divórcio e dissolução de união estável",
+     "Guarda e convivência dos filhos",
+     "Pensão alimentícia",
+     "Partilha de bens"
+    ]
+   },
+   {
+    "titulo": "Consultoria Jurídica",
+    "sub": "Para tirar dúvidas antes de assinar, decidir ou agir.",
+    "lista": [
+     "Análise de documentos",
+     "Orientação para pessoas e empresas",
+     "Atendimento on-line em todo o Brasil",
+     "Acompanhamento de processos"
+    ]
+   }
+  ]
+ },
+ "escritorio": {
+  "menu": "O escritório",
+  "titulo": "Um escritório de empreendedoras, feito para *quem precisa ser ouvido.*",
+  "lead": "A Ramos Ribeiro Advocacia nasceu em Maringá com uma ideia simples: o cliente precisa entender o próprio caso. Por isso cada etapa é explicada sem juridiquês, e as dúvidas são respondidas com atenção.",
+  "foto": "foto-escritorio.jpg",
+  "foto_alt": "Escritório da Ramos Ribeiro Advocacia no Jardim Alvorada, Maringá",
+  "pilares": [
+   {
+    "titulo": "Clareza",
+    "texto": "Explicamos cada passo em linguagem simples, para você decidir sabendo o que está fazendo."
+   },
+   {
+    "titulo": "Atenção",
+    "texto": "Cada cliente é ouvido com calma. Nenhuma dúvida fica sem resposta."
+   },
+   {
+    "titulo": "Agilidade",
+    "texto": "Retorno rápido, inclusive fora do horário comercial: o atendimento funciona 24 horas."
+   },
+   {
+    "titulo": "Acolhimento",
+    "texto": "Um espaço respeitoso para todas as pessoas, inclusive a comunidade LGBTQ+."
+   }
+  ]
+ },
+ "equipe": {
+  "titulo": "Quem vai *cuidar do seu caso.*",
+  "lead": "Uma equipe de advogados que trabalha junta, para que o seu caso nunca dependa de uma só pessoa.",
+  "pessoas": [
+   {
+    "nome": "Dra. Jenyffer Ribeiro",
+    "iniciais": "JR",
+    "foto": "",
+    "registro": "OAB/PR nº a confirmar",
+    "bio": "Advogada fundadora. Atua em Direito Empresarial e Direito de Família. (Formação e especializações a confirmar.)",
+    "confirmar_registro": true,
+    "confirmar_bio": true
+   },
+   {
+    "nome": "Nome do(a) advogado(a)",
+    "iniciais": "RR",
+    "foto": "",
+    "registro": "OAB/PR nº a confirmar",
+    "bio": "Área de atuação e formação a confirmar.",
+    "confirmar_nome": true,
+    "confirmar_registro": true,
+    "confirmar_bio": true
+   },
+   {
+    "nome": "Nome do(a) advogado(a)",
+    "iniciais": "RR",
+    "foto": "",
+    "registro": "OAB/PR nº a confirmar",
+    "bio": "Área de atuação e formação a confirmar.",
+    "confirmar_nome": true,
+    "confirmar_registro": true,
+    "confirmar_bio": true
+   }
+  ]
+ },
+ "online": {
+  "titulo": "Mora longe de Maringá? *A distância não atrapalha.*",
+  "itens": [
+   {
+    "titulo": "Conversa por vídeo",
+    "texto": "A primeira reunião pode ser por chamada de vídeo ou pelo WhatsApp, no horário que for melhor para você."
+   },
+   {
+    "titulo": "Documentos digitais",
+    "texto": "Envio de documentos e assinatura eletrônica, sem precisar sair de casa."
+   },
+   {
+    "titulo": "Acompanhamento próximo",
+    "texto": "Você recebe notícias do andamento do seu caso e tem a quem perguntar sempre que precisar."
+   }
+  ]
+ },
+ "metodo": {
+  "titulo": "Quatro etapas, *sem surpresa no caminho.*",
+  "passos": [
+   {
+    "titulo": "Escuta",
+    "texto": "Você conta o que está acontecendo. Nós ouvimos com calma e fazemos as perguntas certas."
+   },
+   {
+    "titulo": "Análise",
+    "texto": "Estudamos os documentos e a situação para entender os caminhos possíveis."
+   },
+   {
+    "titulo": "Orientação",
+    "texto": "Explicamos as opções, os prazos e os honorários antes de qualquer decisão."
+   },
+   {
+    "titulo": "Acompanhamento",
+    "texto": "Seguimos com você até o fim, com retorno rápido a cada dúvida."
+   }
+  ]
+ },
+ "depoimentos_destaque": [
+  {
+   "nome": "Marcelo L.",
+   "texto": "Me orientaram de maneira fácil entendimento, sempre se colocando a disposição de qualquer dúvida que eu tinha."
+  },
+  {
+   "nome": "Silvia B.",
+   "texto": "Muito esclarecedor pois usam uma linguagem simples, não fiquei com dúvidas."
+  },
+  {
+   "nome": "Eliane S.",
+   "texto": "Profissionalismo, agilidade no retorno de dúvidas e providências. Ótima experiência!"
+  },
+  {
+   "nome": "Célia R.",
+   "texto": "Mesmo online super atenciosa e competente, mesmo de longe posso sempre contar com ela."
+  }
+ ],
+ "faq_titulo": "O que perguntam *antes do primeiro contato.*",
+ "faq": [
+  {
+   "pergunta": "Como funciona o primeiro atendimento?",
+   "resposta": "Você chama pelo WhatsApp, conta brevemente a sua situação e combinamos uma conversa, presencial no escritório ou on-line. Nessa conversa entendemos o caso e explicamos os caminhos possíveis."
+  },
+  {
+   "pergunta": "Vocês atendem quem não mora em Maringá?",
+   "resposta": "Sim. O atendimento pode ser feito on-line, com reunião por vídeo, envio de documentos digitais e assinatura eletrônica."
+  },
+  {
+   "pergunta": "O escritório atende fora do horário comercial?",
+   "resposta": "Sim. O atendimento funciona 24 horas: você pode mandar mensagem a qualquer momento, e o retorno vem o quanto antes."
+  },
+  {
+   "pergunta": "Como são definidos os honorários?",
+   "resposta": "Os honorários são apresentados e combinados com você antes do início do trabalho, de forma clara e por escrito, conforme o tipo de caso."
+  },
+  {
+   "pergunta": "Quais documentos preciso levar?",
+   "resposta": "Depende do caso. No primeiro contato pelo WhatsApp já informamos o que separar, para que a conversa seja mais produtiva."
+  }
+ ],
+ "final": {
+  "titulo": "Tem uma dúvida jurídica? *Comece por uma conversa.*",
+  "lead": "Conte a sua situação pelo WhatsApp. A gente explica os caminhos com clareza, sem compromisso de contratar."
+ },
+ "rodape": "Escritório de advocacia em Maringá - PR. Direito Empresarial e Direito de Família, presencial e on-line.",
+ "avaliacoes": [
+  {
+   "n": "Amanda M.",
+   "q": "11 meses atrás",
+   "t": "Há um ano atrás estava perdida em meio a separação de um narcisista, com 3 crianças e encontrei a Dr  no Instagram, vir um vídeo onde ela falava sua história e resolvi mandar mensagem, fui acolhida, bem orientada, hoje o processo segui, e eu consegui recumpera minha dignidade, e a paz  no meu lar ."
+  },
+  {
+   "n": "Marcelo L.",
+   "q": "um ano atrás",
+   "t": "Foram muito prestativos, me orientaram de maneira fácil entendimento, sempre se colocando a disposição de qualquer dúvida que eu tinha, super recomendo e indico."
+  },
+  {
+   "n": "João F.",
+   "q": "um ano atrás",
+   "t": "Muito bom ótimo atendimento respeito pelo cliente atenção e apoio muito obrigado Doutora Jeniffer pela atenção e carinho parabéns pra todos da sua equipe"
+  },
+  {
+   "n": "Miryan V.",
+   "q": "um ano atrás",
+   "t": "Podem contratar sem medo ! Pessoas de confiança, honestas . Sem falar na agilidade A atenção, dedicação, sem igual ! Dr. Gustavo Rezende excelente profissional."
+  },
+  {
+   "n": "Viviane S.",
+   "q": "um ano atrás",
+   "t": "Ótimo atendimento ao público, me tiraram todas as minhas dúvidas. Excelente profissional."
+  },
+  {
+   "n": "Luna S.",
+   "q": "um ano atrás",
+   "t": "Me atenderam super rápido e esclareceram todas às minhas dúvidas. Atendimento excelente. Indico com certeza."
+  },
+  {
+   "n": "Silvia B.",
+   "q": "um ano atrás",
+   "t": "Muito esclarecedor pois usam uma linguagem simples não fiquei com dúvidas muito obrigado pela atenção tudibom vou priorizar o atendimento de vocês sim ok parabéns e sucesso sempre."
+  },
+  {
+   "n": "Jaymili R.",
+   "q": "um ano atrás",
+   "t": "Adoro o serviço, Drta Maciely sempre atenciosa e parceira, já vai pra quase um ano que temos uma parceria adoro de vdd"
+  },
+  {
+   "n": "Marcelo F.",
+   "q": "2 anos atrás",
+   "t": "Atendimento excelente, profissionais capacitados, Dr. Raul e Dra. Jenyffer muito atenciosos e resolveram meus problemas em empresas bem como pessoais."
+  },
+  {
+   "n": "Kelly G.",
+   "q": "um ano atrás",
+   "t": "Trabalho excelente, esclarece todas as dúvidas, e trata com muita atenção e carinho ❤️"
+  },
+  {
+   "n": "Janaina R.",
+   "q": "2 anos atrás",
+   "t": "Me chamo Janaina Gostaria de deixar minha opinião sobre a Dr Jheniffer e os demais advogados, eles todos sem exceção são super atenciosos, e fazem o trabalho com suma excelência, já indiquei eles para várias pessoas e sempre que possível indicarei novamente!"
+  },
+  {
+   "n": "Lucivania S.",
+   "q": "um ano atrás",
+   "t": "Muito bom fui atendida com muita atenção muita clareza um ótimo atendimento tirou dúvidas me orientou como devo agir um ótimo atendimento"
+  },
+  {
+   "n": "Stefany L.",
+   "q": "um ano atrás",
+   "t": "Um excelente atendimento, uma equipe extremamente profissional. Super recomendo"
+  },
+  {
+   "n": "Thais L.",
+   "q": "um ano atrás",
+   "t": "Eu fui atendida pelo Guilherme, muito atencioso, esclareu todas as minhas dúvidas, super recomendo o atendimento deles"
+  },
+  {
+   "n": "Mariana A.",
+   "q": "um ano atrás",
+   "t": "Maravilhosa! Profissionais competentes. Prontos a nos ouvir e paciência em responder qualquer dúvida"
+  },
+  {
+   "n": "Allan C.",
+   "q": "um ano atrás",
+   "t": "Excelentes profissionais. Tive minha causa ganha e tudo efetuado da melhor maneira."
+  },
+  {
+   "n": "Beatriz D.",
+   "q": "2 anos atrás",
+   "t": "Olha eu n tenho palavras para dizer o quão profissional eles são, super recomendo vcs a contratar a Dra jenyffer umas das melhores advogadas que eu ja conheci."
+  },
+  {
+   "n": "Amanda R.",
+   "q": "um ano atrás",
+   "t": "Ótima. Atendimento excelente, foi mais rápido q esperava. Excelente super recomendo."
+  },
+  {
+   "n": "Maicon H.",
+   "q": "3 anos atrás",
+   "t": "Trabalho impecável!! Recebi muita atenção e suporte do começo ao fim do meu processo, resolveu tudo com muita empatia e profissionalismo de verdade."
+  },
+  {
+   "n": "Renato M.",
+   "q": "2 anos atrás",
+   "t": "Achei ótimo...Foram muito solícitos e atenciosos... Estão de parabéns pelo atendimento"
+  },
+  {
+   "n": "Taina S.",
+   "q": "um ano atrás",
+   "t": "Muito obrigado ao advogado Raul que ganho minha causa , se empenho e me ajudo só tenho agradecer oque tava perdido ele me ajudou a recuperar Eternamente grata ❤️🧡💛💚"
+  },
+  {
+   "n": "Natiellen F.",
+   "q": "um ano atrás",
+   "t": "Dr Jenyffer um ótima profissional, me ajudou do início ao fim 🙏"
+  },
+  {
+   "n": "Roseli F.",
+   "q": "2 anos atrás",
+   "t": "Tive que acionar o escritório da Dr jhenifer em duas ocasiões e nas duas fui super bem atendida profissionalismo e conhecimento legislativo fora do comum!super recomendo!"
+  },
+  {
+   "n": "Priscila G.",
+   "q": "um ano atrás",
+   "t": "Excelente trabalho .ótimos advogados todos atenciosos e competênte.suoer recomendo."
+  },
+  {
+   "n": "William A.",
+   "q": "2 anos atrás",
+   "t": "Muito atencioso estão de parabéns pelo trabalho muito obrigado recomendo!!!"
+  },
+  {
+   "n": "Barbara G.",
+   "q": "2 anos atrás",
+   "t": "Excelentes profissionais! Super Indico os serviços deles ."
+  },
+  {
+   "n": "Eliane S.",
+   "q": "um ano atrás",
+   "t": "Profissionalismo, agilidade no retorno de dúvidas e providências. Ótima experiência!"
+  },
+  {
+   "n": "Beh G.",
+   "q": "2 anos atrás",
+   "t": "Doutora Jenyffer é uma excelente Doutora, te auxilia no processo do começo até o fim te orientando super bem🥰🙏🏻"
+  },
+  {
+   "n": "Willian C.",
+   "q": "3 anos atrás",
+   "t": "Uma profissional sem igual! extremamente correta e super competente,super recomendo!"
+  },
+  {
+   "n": "Marinice F.",
+   "q": "2 anos atrás",
+   "t": "Foi muito bem atendida .Tirei minha dúvida ."
+  },
+  {
+   "n": "Gabriele G.",
+   "q": "2 anos atrás",
+   "t": "Muito bomm,recomendo muito, é rápido e eles resolvem ❤️"
+  },
+  {
+   "n": "Neuci M.",
+   "q": "um ano atrás",
+   "t": "Muito bem atendida e sempre educados gostei"
+  },
+  {
+   "n": "Célia R.",
+   "q": "4 anos atrás",
+   "t": "Maravilhosa essa advogada, mesmo online super atenciosa e competente, mesmo de longe posso sempre contar com ela. Recomendo muito."
+  },
+  {
+   "n": "Fernanda A.",
+   "q": "2 anos atrás",
+   "t": "Gostei muito do atendimento excelente explicação! 👏🏼"
+  },
+  {
+   "n": "Sonia M.",
+   "q": "um ano atrás",
+   "t": "Fui muito bem atendida nota 10"
+  },
+  {
+   "n": "Marcos P.",
+   "q": "um ano atrás",
+   "t": "Ótimo serviço santisfeito com o resultado."
+  },
+  {
+   "n": "Amarilda M.",
+   "q": "2 anos atrás",
+   "t": "Um atendimento rápido e ótimo agradeço muito 🙏"
+  },
+  {
+   "n": "Talita B.",
+   "q": "um ano atrás",
+   "t": "Otma atenção resposta imediata e muita dedicação ❤️"
+  },
+  {
+   "n": "Diego G.",
+   "q": "2 anos atrás",
+   "t": "Um excelente advogada Excelente atendimento Resolveu meu rápido Nota 10"
+  },
+  {
+   "n": "Luana R.",
+   "q": "um ano atrás",
+   "t": "sempre atenciosos prestativo otimos advogado"
+  },
+  {
+   "n": "Elaine V.",
+   "q": "2 anos atrás",
+   "t": "Melhor advogada que conheci profissional excelente somente agradecer a ela 👏👏👏"
+  },
+  {
+   "n": "Ariana F.",
+   "q": "2 anos atrás",
+   "t": "Profissionais atenciosos e solícitos l."
+  },
+  {
+   "n": "Thiago O.",
+   "q": "4 anos atrás",
+   "t": "Excelente assessoria prestada. Garanto e indico"
+  },
+  {
+   "n": "Emerson",
+   "q": "um ano atrás",
+   "t": "Excelente profissionais"
+  },
+  {
+   "n": "Cicerotiagononatodasilva T.",
+   "q": "um ano atrás",
+   "t": "Muito boa obrigado por a atenção"
+  },
+  {
+   "n": "Fabricio Z.",
+   "q": "4 anos atrás",
+   "t": "ótima profissional, super rápida e pratica, recomendo."
+  },
+  {
+   "n": "Amanda B.",
+   "q": "4 anos atrás",
+   "t": "Ótima Advogada, competente. Recomendo, me ajudou muito e sempre muito atenciosa."
+  },
+  {
+   "n": "Raul M.",
+   "q": "2 anos atrás",
+   "t": "Profissionais muito competentes e diligentes."
+  },
+  {
+   "n": "Santos H.",
+   "q": "um ano atrás",
+   "t": "Excelente muito bom"
+  },
+  {
+   "n": "Larissa V.",
+   "q": "um ano atrás",
+   "t": "Ótimo atendimento"
+  },
+  {
+   "n": "Daiane P.",
+   "q": "um ano atrás",
+   "t": "Excelente atendimento"
+  },
+  {
+   "n": "Roziemi B.",
+   "q": "2 anos atrás",
+   "t": "A o momento excelente nas informações."
+  },
+  {
+   "n": "Jessica M.",
+   "q": "um ano atrás",
+   "t": "Adorei muito prestativo"
+  },
+  {
+   "n": "Fernando R.",
+   "q": "4 anos atrás",
+   "t": "Melhor advogada de Maringá.  Recomendo a todos!"
+  },
+  {
+   "n": "Jaqueline A.",
+   "q": "um ano atrás",
+   "t": "Trabalho de excelência"
+  },
+  {
+   "n": "Rayssa O.",
+   "q": "um ano atrás",
+   "t": "Ótimo"
+  },
+  {
+   "n": "Patricia T.",
+   "q": "um ano atrás",
+   "t": "Excelente"
+  },
+  {
+   "n": "Fran T.",
+   "q": "um ano atrás",
+   "t": "Hiper atenciosos"
+  },
+  {
+   "n": "Monique E.",
+   "q": "2 anos atrás",
+   "t": "Excelente"
+  },
+  {
+   "n": "Amanda V.",
+   "q": "um ano atrás",
+   "t": "Excelente"
+  }
+ ]
+}

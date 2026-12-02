@@ -1,0 +1,291 @@
+{#- MODELO DE SITE (Inova SEO). Não editar textos aqui: os textos vêm de clientes/<slug>.json.
+    Destaque em itálico dourado: escreva *assim* no JSON. Gerar: python3 _sites-src/modelo-site/gerar_site.py clientes/<slug>.json -#}
+{%- set wa = "https://wa.me/" ~ c.whatsapp ~ "?text=" -%}
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="{{ 'index, follow' if c.publicar_no_google else 'noindex, nofollow' }}">
+<title>{{ c.seo.titulo }}</title>
+<meta name="description" content="{{ c.seo.descricao }}">
+<meta name="theme-color" content="#141210">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{ c.seo.titulo }}">
+<meta property="og:description" content="{{ c.seo.descricao }}">
+<meta property="og:locale" content="pt_BR">
+<meta name="geo.region" content="BR-{{ c.endereco.uf }}">
+<meta name="geo.placename" content="{{ c.endereco.cidade }}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">{{ schema | tojson }}</script>
+<style>
+{{ css }}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.79-1.47-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.6-.91-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.75-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.04 21.5h-.01a9.45 9.45 0 0 1-4.82-1.32l-.35-.2-3.58.94.96-3.49-.23-.36a9.43 9.43 0 0 1-1.45-5.03c0-5.22 4.25-9.47 9.48-9.47a9.4 9.4 0 0 1 6.7 2.78 9.4 9.4 0 0 1 2.77 6.7c0 5.23-4.25 9.45-9.47 9.45zm8.06-17.52A11.32 11.32 0 0 0 12.04.65C5.76.65.65 5.75.65 12.04c0 2 .53 3.96 1.52 5.69L.55 23.35l5.75-1.5a11.37 11.37 0 0 0 5.73 1.46h.01c6.28 0 11.39-5.11 11.39-11.39 0-3.04-1.18-5.9-3.33-8.05z"/></symbol>
+  <symbol id="i-tel" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+  <symbol id="i-rel" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path fill="none" stroke="currentColor" stroke-width="1.6" d="M12 7v5l3 2"/></symbol>
+</svg>
+
+<header id="topo">
+  <div class="wrap nav">
+    <a href="#" class="logo" aria-label="{{ c.nome }}, início"><b>{{ c.logo.principal }}</b><span>{{ c.logo.sub }}</span></a>
+    <nav class="menu" id="menu">
+      <a href="#areas">Áreas</a>
+      <a href="#escritorio">{{ c.escritorio.menu }}</a>
+      {% if c.equipe.pessoas %}<a href="#equipe">Equipe</a>{% endif %}
+      <a href="#metodo">Como trabalhamos</a>
+      <a href="#avaliacoes">Avaliações</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a class="btn btn-acc" href="{{ wa ~ (c.msg_whatsapp | urlencode) }}" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>{{ c.cta_topo }}</a>
+    <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false"><svg width="28" height="28" viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="1.8" d="M3 7h18M3 12h18M3 17h18"/></svg></button>
+  </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <span class="eyebrow">{{ c.hero.eyebrow }}</span>
+        <h1>{{ c.hero.h1 | destaque }}</h1>
+        <p class="lead">{{ c.hero.lead }}</p>
+        <div class="selos">
+          {% if c.google %}<span class="selo"><span class="estrelas">★★★★★</span> <b>{{ c.google.nota }}</b> no Google · {{ c.google.total }} avaliações</span>{% endif %}
+          {% for s in c.hero.selos %}<span class="selo">{{ s | destaque_b }}</span>{% endfor %}
+        </div>
+        <div class="ctas">
+          <a class="btn btn-acc" href="{{ wa ~ (c.msg_whatsapp | urlencode) }}" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>{{ c.hero.cta }}</a>
+          <a class="btn btn-out" href="#areas">Conhecer as áreas</a>
+        </div>
+      </div>
+      <div class="hero-foto">
+        <div class="ph"><div><i>{{ c.logo.iniciais }}</i>Espaço para a foto</div></div>
+        {% if c.hero.foto %}<img src="{{ c.hero.foto }}" alt="{{ c.hero.foto_alt }}" onerror="this.remove()">{% endif %}
+        <div class="tag-foto"><b>{{ c.nome }}</b>{{ c.endereco.bairro }} · {{ c.endereco.cidade }} - {{ c.endereco.uf }}</div>
+      </div>
+    </div>
+    <div class="numeros">
+      {% for n in c.hero.numeros %}<div><b>{{ n.valor }}</b><span>{{ n.texto }}</span></div>{% endfor %}
+    </div>
+  </div>
+</section>
+
+{% if c.avaliacoes %}
+<!-- ESTEIRA DE AVALIAÇÕES (Modelo A) -->
+<section class="av-faixa" id="avaliacoes-faixa" aria-label="Avaliações de clientes no Google">
+  <div class="wrap av-topo">
+    <div><span class="eyebrow">Avaliações no Google</span><h2>{{ c.esteira_titulo | destaque }}</h2></div>
+    <div class="av-nota"><b>{{ c.google.nota }}</b><span><span class="estrelas">★★★★★</span><br>{{ c.google.total }} avaliações no Google</span></div>
+  </div>
+  <div class="mA av-pausa" data-av="A"><div class="av-anim"></div></div>
+</section>
+{% endif %}
+
+<div class="faixa" aria-hidden="true">
+  <div class="faixa-trilho">
+    {% for _ in range(2) %}{% for f in c.faixa %}<span>{{ f }}</span>{% endfor %}{% endfor %}
+  </div>
+</div>
+
+<!-- ÁREAS -->
+<section id="areas">
+  <div class="wrap">
+    <span class="eyebrow reveal">Áreas de atuação</span>
+    <h2 class="reveal">{{ c.areas.titulo | destaque }}</h2>
+    <p class="lead reveal">{{ c.areas.lead }}</p>
+    <div class="areas-grid">
+      {% for a in c.areas.itens %}
+      <article class="area reveal">
+        <span class="n">{{ "%02d" | format(loop.index) }}</span>
+        <h3>{{ a.titulo }}</h3>
+        <p>{{ a.sub }}</p>
+        <ul>{% for l in a.lista %}<li>{{ l }}</li>{% endfor %}</ul>
+        <a class="btn btn-out" href="{{ wa ~ (('Olá, gostaria de falar sobre ' ~ a.titulo ~ '.') | urlencode) }}" target="_blank" rel="noopener">Conversar sobre o caso</a>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- ESCRITÓRIO -->
+<section id="escritorio" class="escritorio">
+  <div class="wrap esc-grid">
+    <div class="esc-foto reveal">
+      {% if c.escritorio.foto %}<img src="{{ c.escritorio.foto }}" alt="{{ c.escritorio.foto_alt }}" onerror="this.replaceWith(document.createTextNode('Espaço para a foto'))">{% else %}Espaço para a foto{% endif %}
+    </div>
+    <div>
+      <span class="eyebrow reveal">{{ c.escritorio.menu }}</span>
+      <h2 class="reveal">{{ c.escritorio.titulo | destaque }}</h2>
+      <p class="lead reveal">{{ c.escritorio.lead }}</p>
+      <div class="pilares">
+        {% for p in c.escritorio.pilares %}<div class="pilar reveal"><b>{{ p.titulo }}</b><p>{{ p.texto }}</p></div>{% endfor %}
+      </div>
+    </div>
+  </div>
+</section>
+
+{% if c.equipe.pessoas %}
+<!-- EQUIPE -->
+<section id="equipe">
+  <div class="wrap">
+    <span class="eyebrow reveal">Equipe</span>
+    <h2 class="reveal">{{ c.equipe.titulo | destaque }}</h2>
+    <p class="lead reveal">{{ c.equipe.lead }}</p>
+    <div class="equipe-grid">
+      {% for p in c.equipe.pessoas %}
+      <article class="pessoa reveal">
+        <div class="foto">{% if p.foto %}<img src="{{ p.foto }}" alt="{{ p.nome }}">{% else %}{{ p.iniciais }}{% endif %}</div>
+        <div class="txt">
+          <h3{% if p.confirmar_nome %} class="confirmar"{% endif %}>{{ p.nome }}</h3>
+          <div class="oab{% if p.confirmar_registro %} confirmar{% endif %}">{{ p.registro }}</div>
+          <p{% if p.confirmar_bio %} class="confirmar"{% endif %}>{{ p.bio }}</p>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
+<!-- ON-LINE -->
+<section class="metodo" style="background:var(--bg)">
+  <div class="wrap">
+    <span class="eyebrow reveal">Atendimento on-line</span>
+    <h2 class="reveal">{{ c.online.titulo | destaque }}</h2>
+    <div class="online-grid">
+      {% for i in c.online.itens %}<div class="item reveal"><h3>{{ i.titulo }}</h3><p>{{ i.texto }}</p></div>{% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- MÉTODO -->
+<section id="metodo" class="metodo">
+  <div class="wrap">
+    <span class="eyebrow reveal">Como trabalhamos</span>
+    <h2 class="reveal">{{ c.metodo.titulo | destaque }}</h2>
+    <div class="passos">
+      {% for p in c.metodo.passos %}<div class="passo reveal"><h3>{{ p.titulo }}</h3><p>{{ p.texto }}</p></div>{% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- AVALIAÇÕES (nota + link) -->
+{% if c.google %}
+<section id="avaliacoes">
+  <div class="wrap">
+    <span class="eyebrow reveal">Avaliações no Google</span>
+    <h2 class="reveal">O que dizem <em>os nossos clientes.</em></h2>
+    <div class="nota reveal">
+      <span class="grande">{{ c.google.nota }}</span>
+      <div><span class="estrelas">★★★★★</span><small>Média de {{ c.google.total }} avaliações no Google</small></div>
+    </div>
+    {% if c.depoimentos_destaque %}
+    <div class="depo-grid">
+      {% for d in c.depoimentos_destaque %}<figure class="depo reveal"><blockquote>"{{ d.texto }}"</blockquote><cite>{{ d.nome }} · Google</cite></figure>{% endfor %}
+    </div>
+    {% endif %}
+    <p style="margin-top:28px"><a class="btn btn-out" href="{{ c.google.link }}" target="_blank" rel="noopener">Ver todas as avaliações no Google</a></p>
+  </div>
+</section>
+{% endif %}
+
+<!-- FAQ -->
+<section id="faq" class="metodo">
+  <div class="wrap">
+    <span class="eyebrow reveal">Perguntas frequentes</span>
+    <h2 class="reveal">{{ c.faq_titulo | destaque }}</h2>
+    <div class="faq">
+      {% for f in c.faq %}<details><summary>{{ f.pergunta }}</summary><p>{{ f.resposta }}</p></details>{% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section id="contato" class="contato">
+  <div class="wrap">
+    <span class="eyebrow reveal">Contato</span>
+    <h2 class="reveal">Ligue, mande mensagem <em>ou venha nos visitar.</em></h2>
+    <div class="cont-grid">
+      <div class="canais">
+        <a class="canal" href="{{ wa ~ (c.msg_whatsapp | urlencode) }}" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg><div><b>WhatsApp</b>{{ c.telefone }}</div></a>
+        <a class="canal" href="tel:+{{ c.whatsapp }}"><svg><use href="#i-tel"/></svg><div><b>Telefone</b>{{ c.telefone }}</div></a>
+        <a class="canal" href="https://www.google.com/maps/search/?api=1&query={{ endereco_linha | urlencode }}" target="_blank" rel="noopener"><svg><use href="#i-pin"/></svg><div><b>Endereço</b>{{ c.endereco.rua }}<br>{{ c.endereco.bairro }}, {{ c.endereco.cidade }} - {{ c.endereco.uf }}, {{ c.endereco.cep }}</div></a>
+        <div class="canal"><svg><use href="#i-rel"/></svg><div><b>Horário</b>{{ c.horario.texto }}</div></div>
+      </div>
+      <div class="mapa">
+        <iframe title="Mapa: {{ c.nome }}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q={{ endereco_linha | urlencode }}&output=embed"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="final">
+  <div class="wrap">
+    <span class="eyebrow">{{ c.nome }}</span>
+    <h2>{{ c.final.titulo | destaque }}</h2>
+    <p class="lead">{{ c.final.lead }}</p>
+    <a class="btn btn-acc" href="{{ wa ~ (c.msg_whatsapp | urlencode) }}" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Falar pelo WhatsApp</a>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="rod-grid">
+      <div>
+        <a href="#" class="logo"><b>{{ c.logo.principal }}</b><span>{{ c.logo.sub }}</span></a>
+        <p style="margin-top:14px;max-width:300px">{{ c.rodape }}</p>
+      </div>
+      <div><h4>Navegação</h4><ul><li><a href="#areas">Áreas</a></li><li><a href="#escritorio">{{ c.escritorio.menu }}</a></li>{% if c.equipe.pessoas %}<li><a href="#equipe">Equipe</a></li>{% endif %}<li><a href="#faq">Perguntas</a></li></ul></div>
+      <div><h4>Áreas</h4><ul>{% for a in c.areas.itens %}<li>{{ a.titulo }}</li>{% endfor %}</ul></div>
+      <div><h4>Contato</h4><ul><li><a href="tel:+{{ c.whatsapp }}">{{ c.telefone }}</a></li><li>{{ c.endereco.rua }}<br>{{ c.endereco.bairro }}, {{ c.endereco.cidade }} - {{ c.endereco.uf }}</li><li>{{ c.horario.texto }}</li></ul></div>
+    </div>
+    <div class="rod-base">
+      <span>© {{ ano }} {{ c.nome }}. Todos os direitos reservados.</span>
+      <span>Site desenvolvido por <a href="https://inovaseo.com.br" target="_blank" rel="noopener">Inova SEO</a></span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-flut" href="{{ wa ~ (c.msg_whatsapp | urlencode) }}" target="_blank" rel="noopener" aria-label="Falar pelo WhatsApp"><svg><use href="#i-wa"/></svg></a>
+
+<script type="application/json" id="av-dados">{{ avaliacoes_json }}</script>
+<script>
+(function(){
+  var h=document.getElementById("topo");
+  function s(){h.classList.toggle("solid",window.scrollY>20)}s();window.addEventListener("scroll",s,{passive:true});
+  var b=document.getElementById("burger"),m=document.getElementById("menu");
+  b.addEventListener("click",function(){var o=m.classList.toggle("open");b.setAttribute("aria-expanded",o)});
+  m.querySelectorAll("a").forEach(function(a){a.addEventListener("click",function(){m.classList.remove("open");b.setAttribute("aria-expanded","false")})});
+  var els=document.querySelectorAll(".reveal");
+  if("IntersectionObserver" in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("on");io.unobserve(e.target)}})},{threshold:.12});
+    els.forEach(function(e){io.observe(e)});
+  }else{els.forEach(function(e){e.classList.add("on")})}
+
+  /* Esteira de avaliações */
+  var AV=[];try{AV=JSON.parse(document.getElementById("av-dados").textContent)}catch(e){}
+  var box=document.querySelector('[data-av="A"]');if(!box||!AV.length)return;
+  var G='<svg class="av-g" viewBox="0 0 48 48" aria-label="Google"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg>';
+  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+  function card(r,dup){return '<figure class="av-card"'+(dup?' aria-hidden="true"':'')+'><span class="est">★★★★★</span><p>'+esc(r.t)+'</p><figcaption class="quem"><span class="ini">'+esc(r.n.charAt(0))+'</span><span><b>'+esc(r.n)+'</b>'+esc(r.q)+'</span>'+G+'</figcaption></figure>'}
+  var t=box.querySelector(".av-anim");
+  t.innerHTML=AV.map(function(r){return card(r)}).join("")+AV.map(function(r){return card(r,1)}).join("");
+  t.style.setProperty("--dur",(AV.length*9)+"s");
+  box.addEventListener("touchstart",function(){box.classList.toggle("parado")},{passive:true});
+})();
+</script>
+</body>
+</html>
