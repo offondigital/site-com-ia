@@ -79,6 +79,51 @@
      "Constituição e alteração de sociedades",
      "Consultoria jurídica preventiva",
      "Negociação e cobrança"
+    ],
+    "slug": "direito-empresarial",
+    "seo_titulo": "Advogada de Direito Empresarial em Maringá - PR | Ramos Ribeiro Advocacia",
+    "seo_descricao": "Direito Empresarial em Maringá: contratos, sociedades, consultoria preventiva e cobrança. Atendimento presencial e on-line. Fale pelo WhatsApp.",
+    "h1": "Direito Empresarial em *Maringá*: segurança jurídica para decidir e crescer.",
+    "intro": "Contratos bem feitos, sócios alinhados e decisões tomadas com orientação jurídica evitam a maior parte dos problemas de uma empresa. A Ramos Ribeiro Advocacia orienta empresários de Maringá e região com linguagem simples, antes e depois que o problema aparece.",
+    "situacoes": [
+     "Vai assinar um contrato importante e quer entender cada cláusula",
+     "Está abrindo uma empresa ou mudando a sociedade",
+     "Tem clientes inadimplentes e precisa cobrar",
+     "Surgiu um desentendimento entre sócios",
+     "Quer prevenir riscos antes de tomar uma decisão",
+     "Recebeu uma notificação ou um processo contra a empresa"
+    ],
+    "servicos": [
+     {
+      "titulo": "Elaboração e revisão de contratos",
+      "texto": "Contratos de prestação de serviço, fornecimento, parceria e outros, escritos para proteger a sua empresa e evitar brechas."
+     },
+     {
+      "titulo": "Constituição e alteração de sociedades",
+      "texto": "Abertura de empresa, contrato social, entrada e saída de sócios e regras claras para a convivência entre eles."
+     },
+     {
+      "titulo": "Consultoria jurídica preventiva",
+      "texto": "Orientação contínua para decisões do dia a dia, para que a empresa evite problemas em vez de remediá-los."
+     },
+     {
+      "titulo": "Negociação e cobrança",
+      "texto": "Tentativa de acordo e, quando necessário, as medidas judiciais para receber o que é devido à empresa."
+     }
+    ],
+    "faq": [
+     {
+      "pergunta": "Preciso de advogado para revisar um contrato simples?",
+      "resposta": "Não é obrigatório, mas uma revisão antes de assinar costuma custar muito menos do que resolver um problema causado por uma cláusula mal escrita."
+     },
+     {
+      "pergunta": "Vocês atendem empresas de fora de Maringá?",
+      "resposta": "Sim. O atendimento pode ser on-line, com reuniões por vídeo e documentos digitais."
+     },
+     {
+      "pergunta": "Como funciona a consultoria preventiva?",
+      "resposta": "O escritório acompanha a empresa e orienta as decisões conforme elas aparecem. O formato e os honorários são combinados por escrito antes de começar."
+     }
     ]
    },
    {
@@ -89,6 +134,51 @@
      "Guarda e convivência dos filhos",
      "Pensão alimentícia",
      "Partilha de bens"
+    ],
+    "slug": "direito-de-familia",
+    "seo_titulo": "Advogada de Direito de Família em Maringá - PR | Ramos Ribeiro Advocacia",
+    "seo_descricao": "Direito de Família em Maringá: divórcio, união estável, guarda, convivência, pensão alimentícia e partilha de bens. Atendimento acolhedor, presencial e on-line.",
+    "h1": "Direito de Família em *Maringá*: orientação e acolhimento nos momentos difíceis.",
+    "intro": "Separação, guarda dos filhos e pensão mexem com a vida inteira de uma família. Por isso o atendimento começa ouvindo com calma, explica cada caminho com clareza e acompanha você do início ao fim.",
+    "situacoes": [
+     "Quer se divorciar ou encerrar uma união estável",
+     "Precisa definir a guarda e a convivência com os filhos",
+     "Precisa pedir, revisar ou cobrar pensão alimentícia",
+     "Tem dúvidas sobre a divisão dos bens",
+     "Quer formalizar uma união estável",
+     "Não sabe por onde começar e precisa de orientação"
+    ],
+    "servicos": [
+     {
+      "titulo": "Divórcio e dissolução de união estável",
+      "texto": "Consensual ou litigioso, no cartório ou na Justiça, conforme o caso. Explicamos qual caminho se aplica a você."
+     },
+     {
+      "titulo": "Guarda e convivência dos filhos",
+      "texto": "Definição de guarda, rotina de convivência e ajustes quando a realidade da família muda, sempre pensando no bem-estar das crianças."
+     },
+     {
+      "titulo": "Pensão alimentícia",
+      "texto": "Pedido, revisão e cobrança de pensão, com orientação sobre o que é considerado no valor."
+     },
+     {
+      "titulo": "Partilha de bens",
+      "texto": "Levantamento e divisão do patrimônio de forma organizada, conforme o regime de bens do casal."
+     }
+    ],
+    "faq": [
+     {
+      "pergunta": "O divórcio pode ser feito em cartório?",
+      "resposta": "Em alguns casos, sim, por exemplo quando há acordo entre as partes. A lei tem requisitos específicos, e na primeira conversa explicamos se o seu caso se encaixa."
+     },
+     {
+      "pergunta": "Quanto tempo demora um processo de família?",
+      "resposta": "Depende de haver acordo e da situação de cada família. Casos consensuais costumam ser mais rápidos. Na conversa inicial explicamos o que esperar no seu caso."
+     },
+     {
+      "pergunta": "O atendimento é sigiloso?",
+      "resposta": "Sim. Tudo o que você conta ao escritório é protegido pelo sigilo profissional da advocacia."
+     }
     ]
    },
    {
@@ -99,6 +189,47 @@
      "Orientação para pessoas e empresas",
      "Atendimento on-line em todo o Brasil",
      "Acompanhamento de processos"
+    ],
+    "slug": "consultoria-juridica",
+    "seo_titulo": "Consultoria Jurídica em Maringá - PR | Ramos Ribeiro Advocacia",
+    "seo_descricao": "Consultoria jurídica em Maringá para pessoas e empresas: análise de documentos, orientação antes de decidir e acompanhamento de processos. Atendimento on-line em todo o Brasil.",
+    "h1": "Consultoria Jurídica em *Maringá*: tire a dúvida antes de decidir.",
+    "intro": "Muitos problemas jurídicos começam com uma assinatura sem orientação ou uma decisão tomada no escuro. Uma conversa com o escritório ajuda você a entender os riscos e os caminhos antes de agir.",
+    "situacoes": [
+     "Recebeu um documento e não entendeu o que ele significa",
+     "Vai fazer uma compra, venda ou acordo importante",
+     "Quer saber se tem direito a algo antes de agir",
+     "Tem um processo em andamento e quer acompanhamento",
+     "Mora longe e precisa de orientação on-line",
+     "Quer uma segunda opinião sobre o seu caso"
+    ],
+    "servicos": [
+     {
+      "titulo": "Análise de documentos",
+      "texto": "Leitura e explicação de contratos, notificações e outros documentos, com os pontos de atenção destacados."
+     },
+     {
+      "titulo": "Orientação para pessoas e empresas",
+      "texto": "Uma conversa para entender a situação e explicar os caminhos possíveis, com linguagem simples."
+     },
+     {
+      "titulo": "Atendimento on-line em todo o Brasil",
+      "texto": "Reunião por vídeo, envio de documentos digitais e assinatura eletrônica, sem precisar sair de casa."
+     },
+     {
+      "titulo": "Acompanhamento de processos",
+      "texto": "Você recebe notícias do andamento e tem a quem perguntar sempre que surgir uma dúvida."
+     }
+    ],
+    "faq": [
+     {
+      "pergunta": "A consulta precisa ser presencial?",
+      "resposta": "Não. Pode ser presencial, no Jardim Alvorada, ou on-line, por chamada de vídeo."
+     },
+     {
+      "pergunta": "Como são cobrados os honorários da consultoria?",
+      "resposta": "Os honorários são apresentados e combinados por escrito antes do início do trabalho, conforme o tipo de orientação."
+     }
     ]
    }
   ]

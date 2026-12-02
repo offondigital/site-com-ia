@@ -4,7 +4,9 @@
 Uso:
   python3 _sites-src/modelo-site/gerar_site.py _sites-src/modelo-site/clientes/ramos-ribeiro.json
 
-Saída: sites/<slug>/index.html (+ fotos copiadas da pasta clientes/fotos/<slug>/).
+Saída: sites/<slug>/index.html (página inicial, home.html)
+       sites/<slug>/<area>/index.html (uma página por área, area.html, com formulário que envia ao WhatsApp)
+       + fotos copiadas da pasta clientes/fotos/<slug>/.
 Endereço publicado: https://inovaseo.com.br/sites/<slug>/
 
 Como fazer o site de um cliente novo:
@@ -78,24 +80,42 @@ def main():
     env = Environment(loader=FileSystemLoader(str(AQUI)), autoescape=select_autoescape(["html"]))
     env.filters["destaque"] = destaque
     env.filters["destaque_b"] = destaque_b
-    pagina = env.get_template("modelo.html").render(
+    comum = dict(
         c=c,
         css=Markup((AQUI / "estilo.css").read_text(encoding="utf-8")),
         schema=schema,
         endereco_linha=endereco_linha,
         avaliacoes_json=Markup(av_json),
         ano=datetime.date.today().year,
+        wa="https://wa.me/" + c["whatsapp"] + "?text=",
     )
 
     destino = RAIZ / "sites" / slug
     destino.mkdir(parents=True, exist_ok=True)
-    (destino / "index.html").write_text(pagina, encoding="utf-8")
+    (destino / "index.html").write_text(env.get_template("home.html").render(raiz="", **comum), encoding="utf-8")
+    geradas = ["index.html"]
+    for a in c["areas"]["itens"]:
+        if not re.fullmatch(r"[a-z0-9-]+", a.get("slug", "")):
+            sys.exit(f'Área "{a.get("titulo")}" sem slug válido')
+        faq_schema = {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [{"@type": "Question", "name": f["pergunta"],
+                            "acceptedAnswer": {"@type": "Answer", "text": f["resposta"]}} for f in a.get("faq", [])],
+        }
+        pasta = destino / a["slug"]
+        pasta.mkdir(exist_ok=True)
+        (pasta / "index.html").write_text(
+            env.get_template("area.html").render(raiz="../", a=a, faq_schema=faq_schema, **comum), encoding="utf-8")
+        geradas.append(f'{a["slug"]}/index.html')
+
     fotos = AQUI / "clientes" / "fotos" / slug
     if fotos.is_dir():
         for f in fotos.iterdir():
             if f.is_file():
                 shutil.copy2(f, destino / f.name)
-    print(f"OK: sites/{slug}/index.html")
+    for g in geradas:
+        print(f"OK: sites/{slug}/{g}")
     print(f"Link: https://inovaseo.com.br/sites/{slug}/")
 
 

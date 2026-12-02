@@ -206,3 +206,43 @@ footer a:hover{color:var(--tx)}
 @keyframes mB-subir{to{transform:translateY(-50%)}}
 @media(max-width:900px){.mB{grid-template-columns:1fr 1fr}.mB .col:nth-child(3){display:none}}
 @media(max-width:560px){.mB{grid-template-columns:1fr;height:560px}.mB .col:nth-child(2){display:none}}
+
+/* ===== Página de área ===== */
+.area-hero{padding:140px 0 70px;background:radial-gradient(ellipse 70% 60% at 85% 10%,rgba(201,162,126,.16),transparent 70%),var(--bg)}
+.trilha{font-size:13px;color:var(--mut);margin-bottom:22px}
+.trilha a:hover{color:var(--tx)}
+.trilha span{margin:0 8px;color:var(--line)}
+.area-hero h1{font-size:clamp(38px,5.6vw,66px);margin:6px 0 20px;max-width:880px}
+.sit-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin-top:36px}
+.sit{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;font-size:15.5px;display:flex;gap:14px}
+.sit::before{content:"";flex:none;width:8px;height:8px;margin-top:.55em;border-radius:50%;background:var(--acc)}
+.serv-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:36px}
+.serv{border-top:1px solid var(--acc);padding-top:18px}
+.serv h3{font-size:26px;margin-bottom:6px}
+.serv p{color:var(--mut);font-size:15px}
+@media(max-width:760px){.serv-grid{grid-template-columns:1fr}}
+.form-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:start}
+@media(max-width:860px){.form-grid{grid-template-columns:1fr}}
+.form-lista{list-style:none;display:grid;gap:12px;margin-top:22px;color:var(--mut)}
+.form-lista li{padding-left:28px;position:relative}
+.form-lista li::before{content:"✓";position:absolute;left:0;color:var(--acc2);font-weight:700}
+.formulario{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:30px;display:grid;gap:16px}
+.formulario .duas{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:560px){.formulario .duas{grid-template-columns:1fr}}
+.formulario label{display:grid;gap:6px;font-size:13.5px;font-weight:600;color:var(--tx)}
+.formulario input,.formulario select,.formulario textarea{font:inherit;font-size:15px;font-weight:400;color:var(--tx);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px 14px;width:100%}
+.formulario textarea{min-height:120px;resize:vertical}
+.formulario input:focus,.formulario select:focus,.formulario textarea:focus{outline:2px solid var(--acc);outline-offset:1px;border-color:transparent}
+.formulario .opcoes{display:flex;flex-wrap:wrap;gap:10px}
+.formulario .opcoes label{display:flex;align-items:center;gap:8px;font-weight:500;border:1px solid var(--line);border-radius:999px;padding:8px 14px;cursor:pointer}
+.formulario .opcoes input{width:auto}
+.formulario .aceite{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:13px;color:var(--mut)}
+.formulario .aceite input{width:auto;margin-top:3px}
+.formulario button{border:0;cursor:pointer;justify-content:center;font:inherit;font-weight:700;font-size:16px}
+.formulario .nota-form{font-size:12.5px;color:var(--mut);text-align:center}
+.formulario .erro{color:#ff9a8a;font-size:13px;min-height:1em}
+.outras{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:30px}
+.outras a{display:flex;justify-content:space-between;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;font-family:"Cormorant Garamond",serif;font-size:24px;transition:border-color .2s}
+.outras a:hover{border-color:var(--acc)}
+.outras a::after{content:"→";font-family:Inter,sans-serif;color:var(--acc)}
+.area h3 a:hover{color:var(--acc2)}

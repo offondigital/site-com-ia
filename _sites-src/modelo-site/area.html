@@ -1,0 +1,158 @@
+{% extends "base.html" %}
+{#- Página de uma área de atuação. Dados em c.areas.itens[] (campos: slug, titulo, seo_titulo, seo_descricao, h1, intro, situacoes, servicos, faq). -#}
+{% block titulo %}{{ a.seo_titulo }}{% endblock %}
+{% block descricao %}{{ a.seo_descricao }}{% endblock %}
+{% block head_extra %}<script type="application/ld+json">{{ faq_schema | tojson }}</script>{% endblock %}
+
+{% block conteudo %}
+<main>
+
+<section class="area-hero">
+  <div class="wrap">
+    <nav class="trilha" aria-label="Você está em"><a href="{{ raiz }}">Início</a><span>/</span><a href="{{ raiz }}#areas">Áreas</a><span>/</span>{{ a.titulo }}</nav>
+    <span class="eyebrow">Área de atuação · {{ c.endereco.cidade }} - {{ c.endereco.uf }}</span>
+    <h1>{{ a.h1 | destaque }}</h1>
+    <p class="lead">{{ a.intro }}</p>
+    <div class="ctas" style="margin-top:30px">
+      <a class="btn btn-acc" href="#formulario">Contar o meu caso</a>
+      <a class="btn btn-out" href="{{ wa ~ (('Olá, vim pelo site e gostaria de falar sobre ' ~ a.titulo ~ '.') | urlencode) }}" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Falar pelo WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<section class="metodo">
+  <div class="wrap">
+    <span class="eyebrow reveal">Quando procurar</span>
+    <h2 class="reveal">Situações em que <em>vale conversar com a gente.</em></h2>
+    <div class="sit-grid">
+      {% for s in a.situacoes %}<div class="sit reveal">{{ s }}</div>{% endfor %}
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <span class="eyebrow reveal">Como podemos ajudar</span>
+    <h2 class="reveal">{{ a.titulo }}: <em>o que fazemos.</em></h2>
+    <div class="serv-grid">
+      {% for s in a.servicos %}<div class="serv reveal"><h3>{{ s.titulo }}</h3><p>{{ s.texto }}</p></div>{% endfor %}
+    </div>
+  </div>
+</section>
+
+<section id="formulario" class="contato">
+  <div class="wrap form-grid">
+    <div>
+      <span class="eyebrow reveal">Formulário</span>
+      <h2 class="reveal">Conte o seu caso <em>em poucos minutos.</em></h2>
+      <p class="lead reveal">Preencha os campos e toque em enviar. As suas respostas chegam direto no WhatsApp do escritório, e o retorno vem por lá.</p>
+      <ul class="form-lista reveal">
+        <li>Sem compromisso de contratar</li>
+        <li>Atendimento presencial ou on-line</li>
+        <li>{{ c.horario.texto }}</li>
+      </ul>
+    </div>
+    <form class="formulario reveal" id="form-area" novalidate data-area="{{ a.titulo }}">
+      <div class="duas">
+        <label>Nome<input name="nome" autocomplete="name" required></label>
+        <label>WhatsApp<input name="telefone" type="tel" inputmode="tel" autocomplete="tel" placeholder="(00) 00000-0000" required></label>
+      </div>
+      <div class="duas">
+        <label>Cidade<input name="cidade" autocomplete="address-level2" placeholder="{{ c.endereco.cidade }}"></label>
+        <label>Assunto
+          <select name="assunto" required>
+            <option value="">Escolha</option>
+            {% for s in a.servicos %}<option>{{ s.titulo }}</option>{% endfor %}
+            <option>Outro assunto</option>
+          </select>
+        </label>
+      </div>
+      <div>
+        <label style="margin-bottom:8px">Como prefere ser atendido?</label>
+        <div class="opcoes">
+          <label><input type="radio" name="atendimento" value="Presencial" checked>Presencial</label>
+          <label><input type="radio" name="atendimento" value="On-line">On-line</label>
+          <label><input type="radio" name="atendimento" value="Tanto faz">Tanto faz</label>
+        </div>
+      </div>
+      <label>Conte brevemente a sua situação<textarea name="mensagem" required placeholder="Ex.: o que aconteceu e o que você precisa resolver"></textarea></label>
+      <label class="aceite"><input type="checkbox" name="aceite" required>Concordo em enviar estes dados ao escritório pelo WhatsApp para receber o retorno.</label>
+      <p class="erro" id="form-erro" role="alert"></p>
+      <button type="submit" class="btn btn-acc"><svg><use href="#i-wa"/></svg>Enviar pelo WhatsApp</button>
+      <p class="nota-form">Ao enviar, o WhatsApp abre com a mensagem pronta. É só tocar em enviar.</p>
+    </form>
+  </div>
+</section>
+
+<section class="metodo" style="background:var(--bg)">
+  <div class="wrap">
+    <span class="eyebrow reveal">Como trabalhamos</span>
+    <h2 class="reveal">{{ c.metodo.titulo | destaque }}</h2>
+    <div class="passos">
+      {% for p in c.metodo.passos %}<div class="passo reveal"><h3>{{ p.titulo }}</h3><p>{{ p.texto }}</p></div>{% endfor %}
+    </div>
+  </div>
+</section>
+
+{% if a.faq %}
+<section id="faq" class="metodo">
+  <div class="wrap">
+    <span class="eyebrow reveal">Perguntas frequentes</span>
+    <h2 class="reveal">Dúvidas sobre <em>{{ a.titulo }}.</em></h2>
+    <div class="faq">
+      {% for f in a.faq %}<details><summary>{{ f.pergunta }}</summary><p>{{ f.resposta }}</p></details>{% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
+<section>
+  <div class="wrap">
+    <span class="eyebrow reveal">Outras áreas</span>
+    <h2 class="reveal">Também podemos <em>ajudar com:</em></h2>
+    <div class="outras">
+      {% for o in c.areas.itens if o.slug != a.slug %}<a class="reveal" href="{{ raiz }}{{ o.slug }}/">{{ o.titulo }}</a>{% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <span class="eyebrow">{{ c.nome }}</span>
+    <h2>{{ c.final.titulo | destaque }}</h2>
+    <p class="lead">{{ c.final.lead }}</p>
+    <a class="btn btn-acc" href="#formulario">Preencher o formulário</a>
+  </div>
+</section>
+
+</main>
+{% endblock %}
+
+{% block scripts_extra %}
+<script>
+(function(){
+  var f=document.getElementById("form-area");if(!f)return;
+  var NUM="{{ c.whatsapp }}",AREA=f.getAttribute("data-area"),erro=document.getElementById("form-erro");
+  f.addEventListener("submit",function(e){
+    e.preventDefault();erro.textContent="";
+    var d=new FormData(f);
+    function v(k){return String(d.get(k)||"").trim()}
+    var tel=v("telefone").replace(/\D/g,"");
+    if(!v("nome")){erro.textContent="Preencha o seu nome.";return}
+    if(tel.length<10){erro.textContent="Informe um WhatsApp com DDD.";return}
+    if(!v("assunto")){erro.textContent="Escolha o assunto.";return}
+    if(!v("mensagem")){erro.textContent="Conte brevemente a sua situação.";return}
+    if(!d.get("aceite")){erro.textContent="Marque a caixa de concordância para enviar.";return}
+    var msg="*Novo contato pelo site: "+AREA+"*\n\n"+
+      "*Nome:* "+v("nome")+"\n"+
+      "*WhatsApp:* "+v("telefone")+"\n"+
+      (v("cidade")?"*Cidade:* "+v("cidade")+"\n":"")+
+      "*Assunto:* "+v("assunto")+"\n"+
+      "*Atendimento:* "+v("atendimento")+"\n\n"+
+      "*Situação:*\n"+v("mensagem");
+    try{window.dataLayer=window.dataLayer||[];dataLayer.push({event:"formulario_area_enviado",area:AREA,assunto:v("assunto")})}catch(_){}
+    window.location.href="https://wa.me/"+NUM+"?text="+encodeURIComponent(msg);
+  });
+})();
+</script>
+{% endblock %}
