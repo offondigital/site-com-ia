@@ -23,8 +23,7 @@ body{font:500 14px/1.35 Inter,system-ui,sans-serif;color:var(--tinta);display:fl
 .seg button:focus-visible{outline:2px solid var(--tinta);outline-offset:2px}
 .so-pc{display:inline}
 .palco{flex:1;display:grid;grid-template-columns:1fr 1fr;gap:2px;background:var(--linha);overflow:hidden}
-.palco[data-modo="atual"]{grid-template-columns:1fr 0fr}
-.palco[data-modo="novo"]{grid-template-columns:0fr 1fr}
+.palco[data-modo="atual"],.palco[data-modo="novo"]{grid-template-columns:minmax(0,1fr)}
 .painel{position:relative;background:#fff;overflow:hidden;display:flex;flex-direction:column}
 .palco[data-modo="atual"] .p-novo,.palco[data-modo="novo"] .p-atual{display:none}
 .rotulo{flex:none;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 14px;font-size:12.5px;font-weight:600;background:#1c1916;color:#e3c6a4;border-bottom:1px solid var(--linha)}
@@ -83,7 +82,7 @@ body{font:500 14px/1.35 Inter,system-ui,sans-serif;color:var(--tinta);display:fl
     const w = moldura.clientWidth, h = moldura.clientHeight;
     if (!w || !h) return;
     // No computador, o site novo é mostrado como num monitor de 1280px, reduzido para caber na metade da tela.
-    const base = celular() ? w : 1280;
+    const base = (celular() || w >= 1280) ? w : 1280;
     const esc = Math.min(1, w / base);
     ifr.style.width = base + "px";
     ifr.style.height = (h / esc) + "px";
