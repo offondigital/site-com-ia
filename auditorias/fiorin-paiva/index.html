@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Auditoria parcial – Fiorin &amp; Paiva</title>
+<!-- Modo dono: depois que o Cezar entra com a senha dele uma vez neste navegador, GTM e GA4 não carregam mais aqui (mesma marca "prop_dono" das propostas). -->
+<script>var DONO=false;try{DONO=localStorage.getItem("prop_dono")==="1";}catch(e){}if(DONO){window["ga-disable-G-CDGVGTPP75"]=true;}</script>
+<!-- GTM do Cezar (Inova SEO / Off Digital) -->
+<script>if(!DONO)(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-TVDF63GF');</script>
+<!-- GA4 direto (G-CDGVGTPP75). Se o contêiner GTM-TVDF63GF já tiver uma tag de configuração do GA4 para esta propriedade, remova este bloco para não contar cada visita duas vezes. -->
+<script>if(!DONO){var g=document.createElement("script");g.async=true;g.src="https://www.googletagmanager.com/gtag/js?id=G-CDGVGTPP75";document.head.appendChild(g);}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}if(!DONO){gtag('js',new Date());gtag('config','G-CDGVGTPP75');}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* Cores: o site fiorinepaiva.adv.br não traz theme-color nem variáveis de tema. As únicas cores próprias
+   encontradas no HTML são #D68728 e #B56A1E (âmbar); o resto é a paleta padrão do WordPress.
+   Usado âmbar como detalhe sobre marrom escuro. Botão #7A4512 (contraste 7,8:1 com branco). */
+:root{--bg:#F5F2EC;--surface:#ffffff;--fg:#241b12;--muted:#5a4c3e;--line:#e2dad0;
+  --brand:#2A1F14;--brand-2:#16100A;--brand-fg:#ffffff;--btn:#7A4512;--btn-fg:#ffffff;--accent:#D68728}
+@media (prefers-color-scheme:dark){:root{--bg:#121009;--surface:#1d1811;--fg:#f1ece4;--muted:#b9ac9c;--line:#352c21;--btn:#D68728;--btn-fg:#1a1206;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 "Open Sans",system-ui,"Segoe UI",sans-serif;
+  padding-left:env(safe-area-inset-left,0px);padding-right:env(safe-area-inset-right,0px)}
+h1{font-family:"Open Sans",system-ui,sans-serif;font-weight:800;letter-spacing:-.01em;font-size:clamp(1.7rem,5.5vw,2.4rem);line-height:1.15;margin:0}
+h2{font-size:1.1rem;margin:0}
+p{margin:0}
+.hero{position:relative;overflow:hidden;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:var(--brand-fg);border-bottom:4px solid var(--accent)}
+.hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero-shade{position:absolute;inset:0;background:linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.62))}
+.hero.sem-img .hero-shade{display:none}
+.hero-txt{position:relative;max-width:720px;margin:0 auto;padding:56px 16px;display:flex;flex-direction:column;gap:10px}
+.data{font-size:.85rem;opacity:.9}
+main{max-width:720px;margin:0 auto;padding:24px 16px 64px;display:flex;flex-direction:column;gap:18px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:18px;display:flex;flex-direction:column;gap:8px}
+.card.prob{border-left:4px solid var(--brand)}
+@media (prefers-color-scheme:dark){.card.prob{border-left-color:var(--accent)}}
+.lead{color:var(--muted);font-size:.95rem}
+.btn{background:var(--btn);color:var(--btn-fg);border:0;border-radius:5px;padding:12px 18px;font:inherit;font-weight:600;text-decoration:none;display:inline-block;width:fit-content;cursor:pointer}
+.btn:focus-visible,input:focus-visible{outline:2px solid var(--fg);outline-offset:2px}
+.aviso{color:var(--muted);font-size:.9rem}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--brand);z-index:30}
+.prazo{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--brand);color:var(--brand-fg);padding:8px 16px;display:flex;flex-wrap:wrap;gap:2px 14px;align-items:center;justify-content:center;font-size:.85rem;text-align:center}
+.prazo strong{font-variant-numeric:tabular-nums}
+.centro{max-width:360px;margin:15vh auto 0;padding:0 16px}
+#gate .card{gap:10px}
+input{font:inherit;padding:10px 12px;border-radius:5px;border:1px solid var(--line);background:var(--bg);color:var(--fg);width:100%}
+[hidden]{display:none!important}
+.hero h1 em{font-style:normal;color:#F0C97F}
+.hero .lead-hero{font-size:1.05rem;opacity:.95}
+.soco{border-left:4px solid var(--accent);background:rgba(0,0,0,.28);padding:10px 14px;border-radius:0 6px 6px 0;font-weight:600}
+.card ul,.card ol{margin:4px 0 0;padding-left:20px;display:flex;flex-direction:column;gap:6px}
+.card h3{font-size:1rem;margin:8px 0 0}
+.destaque{border-left:4px solid var(--accent);background:var(--bg);padding:10px 14px;border-radius:0 6px 6px 0}
+</style>
+</head>
+<body>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TVDF63GF" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+<div id="expirada" class="centro" hidden>
+  <div class="card">
+    <h1 style="font-size:1.6rem">Esta auditoria expirou</h1>
+    <p>O prazo para ver esta análise terminou. Se ainda fizer sentido para você, peça a reativação e eu envio um novo prazo.</p>
+    <a class="btn" id="reativar" href="https://wa.me/5545988195137?text=Ol%C3%A1%2C%20a%20auditoria%20parcial%20da%20Fiorin%20%26%20Paiva%20expirou%20e%20gostaria%20de%20pedir%20a%20reativa%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer">Pedir reativação pelo WhatsApp</a>
+  </div>
+</div>
+
+<form id="gate" class="centro">
+  <div class="card">
+    <h1 style="font-size:1.6rem">Auditoria parcial</h1>
+    <label for="pw" class="aviso">Digite a senha que enviamos junto com o link.</label>
+    <input id="pw" type="password" inputmode="numeric" autocomplete="off" required>
+    <button class="btn" type="submit">Entrar</button>
+    <p id="msg" class="aviso" role="alert"></p>
+  </div>
+</form>
+
+<div id="conteudo" hidden>
+  <div class="prazo" role="timer" aria-live="off">
+    <span>Disponível até <strong id="prazo-data"></strong></span>
+    <span id="prazo-resta"></span>
+  </div>
+  <header class="hero" id="hero">
+    <!-- Para usar uma imagem: salve como hero.jpg nesta pasta. Sem o arquivo, a hero fica só com a cor. -->
+    <img class="hero-img" src="hero.jpg" alt="" onerror="this.parentNode.classList.add('sem-img');this.remove()">
+    <span class="hero-shade"></span>
+    <div class="hero-txt">
+      <p class="data">Auditoria parcial · 04/12/2026 · fiorinepaiva.adv.br</p>
+      <h1>Fiorin &amp; Paiva: agora mesmo alguém em Maringá abriu a carta de negativa do INSS e está procurando um advogado no celular. <em>E não vai encontrar vocês.</em></h1>
+      <p class="lead-hero">Quem recebe uma negativa do INSS não pede indicação e não espera. Pega o telefone, digita o nome do benefício, abre os primeiros resultados e manda mensagem para um deles. São dezoito anos de escritório contra quinze segundos de busca. Hoje a busca está ganhando.</p>
+      <p class="soco">O site mostra quatro telefones na tela e, na prática, tem um único caminho de contato que realmente chega até vocês. Os outros levam a números e a um e-mail que não são do escritório.</p>
+      <p class="data">Abaixo, o que observamos nas páginas públicas do site e numa busca feita como um cliente faria. O passo a passo de como corrigir cada ponto fica para a conversa.</p>
+      <p class="data" id="prazo-motivo"></p>
+    </div>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>O que já funciona</h2>
+      <p>Vocês têm o que a maioria dos escritórios não tem: foco. Dezoito anos em Maringá e <strong>só previdenciário</strong>, enquanto quase todo concorrente da região anuncia seis áreas diferentes. O endereço completo está visível, o site abre bem no celular, há quatro depoimentos reais de clientes assinados com nome e sete artigos já escritos sobre os temas certos.</p>
+      <p>E há um diferencial que praticamente nenhum escritório previdenciário do Paraná tem: <strong>atendimento em espanhol e BPC/LOAS para estrangeiros</strong>. Isso é um nicho nacional, com procura real e quase nenhuma disputa. Hoje ele está invisível.</p>
+      <p>Ou seja: o escritório é bom. Quem chega até vocês fecha. O problema é quanta gente chega.</p>
+    </section>
+
+    <section class="card prob">
+      <h2>1. Há um advogado que não existe se apresentando como fundador</h2>
+      <p>Em páginas internas do site ficaram sobras do modelo que nunca foram substituídas. A mais grave: onde o escritório apresenta a equipe, quem aparece como fundador é um nome fictício, em inglês, repetido três vezes, acompanhado de texto de preenchimento em latim e fotos de banco de imagens. Nenhum advogado real é nomeado, e o número da OAB não aparece em lugar nenhum do site.</p>
+      <p>O cliente previdenciário está decidindo em quem confiar a aposentadoria dele. Ele procura um nome, um rosto e um registro. Encontra um estranho e um texto que não é português. Quem percebe isso não liga — e não avisa por quê. Não é o único resto de modelo no site: encontramos outros.</p>
+    </section>
+
+    <section class="card prob">
+      <h2>2. Os caminhos de contato não chegam ao escritório</h2>
+      <p>Todos os telefones que aparecem na tela, em todas as páginas, estão ligados a um número de demonstração que não é de vocês. O link do e-mail aponta para um endereço que não pertence ao escritório. E, dos dois botões de WhatsApp da página, um tem o número errado e não cai no atendimento.</p>
+      <p>No celular, a pessoa toca no telefone esperando ligar e não acontece nada de útil. Não existe formulário no site. Então, de quatro telefones, um e-mail e dois botões, há um caminho que funciona — e o visitante precisa adivinhar qual é. Inclusive quem chega pela linha de espanhol.</p>
+    </section>
+
+    <section class="card prob">
+      <h2>3. Dez benefícios do INSS e uma página só para todos</h2>
+      <p>O escritório atende dez situações diferentes: BPC/LOAS, BPC para estrangeiros, pensão por morte, salário-maternidade, auxílio-doença, auxílio-acidente, aposentadoria por idade, rural, híbrida e planejamento previdenciário. Todas as dez estão descritas numa única página, e nenhuma tem página própria. O blog existe, com sete artigos, mas está parado desde fevereiro do ano passado.</p>
+      <p>Quem teve o auxílio-doença negado não pesquisa "escritório de advocacia". Pesquisa o nome do benefício e o problema dele. São dez pessoas diferentes, com dez dúvidas diferentes e dinheiro pronto para contratar. O Google tem uma página só para oferecer a dez perguntas, então acaba não oferecendo nenhuma. Pesquisamos "advogado previdenciário Maringá" em 04/12/2026: a Fiorin &amp; Paiva não apareceu entre os primeiros resultados. Aparecem diretórios de advogados e um escritório que mantém uma página dedicada por benefício e por cidade.</p>
+    </section>
+
+    <section class="card prob">
+      <h2>4. Nada no site está sendo medido</h2>
+      <p>Não há nenhuma ferramenta de medição instalada no site. Nenhuma. Também não há, no código, a identificação que diz ao Google que ali existe um escritório de advocacia com endereço e telefone em Maringá.</p>
+      <p>Isso significa que hoje é impossível responder a perguntas simples: quantas pessoas entraram no site este mês, quantas vieram do Google, quais benefícios elas procuravam e quantas clicaram no WhatsApp. Os clientes que vocês perderam nos itens acima não aparecem em relatório nenhum. O prejuízo é invisível, e é por isso que ele continua.</p>
+    </section>
+
+    <section class="card">
+      <p class="destaque">O ponto não é "ter um site mais bonito". É deixar de ser invisível exatamente no momento em que alguém em Maringá está com a negativa do INSS na mão, assustado, e disposto a contratar hoje.</p>
+    </section>
+
+    <section class="card">
+      <h2>O que vamos construir para a Fiorin &amp; Paiva</h2>
+      <h3>1. Site novo, do zero, em domínio próprio</h3>
+      <ul>
+        <li>Site profissional com a identidade do escritório, rápido e pensado primeiro para celular.</li>
+        <li>Nenhuma sobra de modelo: os advogados reais, com nome, foto e OAB, conforme vocês autorizarem.</li>
+        <li>Botão de WhatsApp sempre visível, telefone que liga com um toque e formulário que chega direto no WhatsApp do escritório.</li>
+      </ul>
+      <h3>2. Estrutura para ser encontrado em Maringá e na região</h3>
+      <ul>
+        <li>Uma página para cada benefício que o escritório atende, respondendo ao que a pessoa realmente digita.</li>
+        <li>SEO local aplicado em toda a estrutura, com foco em Maringá e cidades vizinhas.</li>
+        <li>Espaço próprio para a linha de atendimento em espanhol e para o BPC de estrangeiros.</li>
+        <li>Conteúdo informativo, sem promessa de resultado, dentro do Provimento 205/2021 da OAB.</li>
+      </ul>
+      <h3>3. Blog reorganizado e alimentado</h3>
+      <ul>
+        <li>Os sete artigos que já existem migrados, reorganizados e com os endereços arrumados.</li>
+        <li>Dois artigos novos por mês, sobre as dúvidas que levam alguém a procurar advogado.</li>
+        <li>Todo texto aprovado por um advogado do escritório antes de publicar.</li>
+      </ul>
+      <h3>4. Medição e acompanhamento mensal</h3>
+      <ul>
+        <li>Medição de visitas e de cliques no WhatsApp e no telefone (Google Analytics e Tag Manager).</li>
+        <li>Manutenção mensal para uso das Inteligências Artificiais.</li>
+        <li>Relatório mensal: quantas pessoas chegaram, de onde vieram, qual benefício procuravam e quantas chamaram o escritório.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Do "sim" ao site no ar</h2>
+      <ol>
+        <li><strong>Reunião de 12 a 21 minutos.</strong> Mostramos onde estão as falhas, uma por uma, e definimos quais benefícios ganham página primeiro.</li>
+        <li><strong>Construção.</strong> Montamos o site, as páginas de cada benefício, o blog e a medição. O escritório aprova todo o conteúdo antes de qualquer publicação.</li>
+        <li><strong>Publicação.</strong> O site vai ao ar no domínio próprio, já com SEO local, WhatsApp e medição funcionando.</li>
+        <li><strong>Acompanhamento.</strong> Todo mês vocês recebem o relatório com o que aconteceu e o que ajustamos.</li>
+      </ol>
+      <p class="destaque">Não prometemos posição no Google, e ninguém sério promete. O que garantimos é a estrutura certa para o Google ter motivo de mostrar o escritório, e a medição para vocês verem o que está acontecendo.</p>
+    </section>
+
+    <section class="card">
+      <h2>Próximo passo</h2>
+      <p>Os valores, com uma condição especial de Black Friday por tempo limitado, estão na proposta.</p>
+      <!-- Funil: auditoria → proposta → WhatsApp -->
+      <a class="btn" id="cta" href="/propostas/fiorin-paiva-04-12-2026-dd611a.html">Consultar proposta</a>
+      <p class="lead">Off Digital · Inova SEO</p>
+    </section>
+  </main>
+</div>
+
+<script>
+/* Senha: SHA-256 (hex) da senha única. Gerar no terminal: printf '%s' 'SUASENHA' | sha256sum
+   Atenção: esta tela é uma barreira simples no navegador; quem abrir o código-fonte vê o conteúdo.
+   Para proteção de verdade, hospede atrás de um serviço com autenticação. */
+const PASSWORD_SHA256 = "13011edcc87bc0496e9cdb79a7724edf2407e6699acba0e32bb1f99bf1c8c9ca"; /* perfil: prospecto = WhatsApp do botão do site, só dígitos com DDD: (44) 98401-6488 */
+const OWNER_SHA256 = "8fb8a865a1dfa42cb06d69e93a87a3d8ec0272006e84ec7b8c586fb31e6d0763"; /* perfil: dono (acesso do Cezar, não gera aviso) */
+const AVISO_URL = "https://script.google.com/macros/s/AKfycbxcoFgihWxI51tOExb75D3I3rE8UBhin-Z_xa5PfwPd4Elz5tx2bXYJy83WP3UrG5G1/exec"; /* URL do Apps Script que avisa no Telegram; vazio = sem aviso */
+const CLIENTE = "fiorin-paiva";
+function dispositivo(){const u=navigator.userAgent;if(/iPad|Tablet/i.test(u)||(/Android/i.test(u)&&!/Mobile/i.test(u)))return "tablet";return /Mobi|iPhone|Android/i.test(u)?"mobile":"desktop";}
+function avisar(d){if(!AVISO_URL)return;try{fetch(AVISO_URL,{method:"POST",mode:"no-cors",keepalive:true,headers:{"Content-Type":"text/plain"},body:JSON.stringify(d)});}catch(e){}}
+async function sha(t){const b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(t));return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,"0")).join("");}
+window.dataLayer=window.dataLayer||[];
+document.getElementById("gate").addEventListener("submit",async e=>{
+  e.preventDefault();
+  if(expirou()){mostrarExpirada();return;}
+  const msg=document.getElementById("msg");
+  if(!PASSWORD_SHA256){msg.textContent="Senha ainda não configurada nesta página.";return;}
+  const bruto=document.getElementById("pw").value.trim();
+  const perfil=(await sha(normTel(bruto)))===PASSWORD_SHA256?"prospecto":((await sha(bruto))===OWNER_SHA256?"dono":null);
+  if(perfil){
+    document.getElementById("gate").hidden=true;document.getElementById("conteudo").hidden=false;
+    if(perfil==="dono"){
+      /* Acesso do Cezar: marca o navegador como dono e não registra nada (nem GA4, nem aviso). */
+      DONO=true;window["ga-disable-G-CDGVGTPP75"]=true;try{localStorage.setItem("prop_dono","1");}catch(e){}
+      return;
+    }
+    if(DONO)return;
+    const info={cliente:CLIENTE,perfil_acesso:perfil,dispositivo:dispositivo(),data_hora:new Date().toLocaleString("pt-BR",{timeZone:"America/Sao_Paulo"})};
+    dataLayer.push(Object.assign({event:"auditoria_parcial_aberta"},info));
+    avisar(info);
+  } else msg.textContent="Senha incorreta.";
+});
+/* Aceita o número com ou sem parênteses, espaços, traço ou +55. */
+function normTel(t){let d=String(t).replace(/\D/g,"");if((d.length===12||d.length===13)&&d.startsWith("55"))d=d.slice(2);return d;}
+/* Ao ir para a proposta, deixa a senha dela na sessão desta aba: a proposta abre sozinha, sem pedir senha. */
+const PROPOSTA_SLUG = "fiorin-paiva-04-12-2026-dd611a";
+const PROPOSTA_SENHA = "44984016488";
+document.getElementById("cta").addEventListener("click",()=>{
+  try{sessionStorage.setItem("prop_"+PROPOSTA_SLUG,PROPOSTA_SENHA);}catch(e){}
+  if(DONO)return;
+  dataLayer.push({event:"auditoria_parcial_cta",cliente:CLIENTE,destino:"proposta"});avisar({cliente:"Fiorin & Paiva · auditoria: clicou em Consultar proposta",perfil_acesso:"prospecto",evento:"auditoria_cta_proposta",empresa:"Fiorin & Paiva",dispositivo:dispositivo(),data_hora:new Date().toLocaleString("pt-BR",{timeZone:"America/Sao_Paulo"})});});
+
+/* PRAZO: data e hora fixas, gravadas no arquivo. Ajuste esta linha no dia do envio (envio + 48 horas), fuso -03:00.
+   O relógio não reinicia a cada abertura. É uma barreira no navegador: para expirar de verdade, apague a pasta no GitHub. */
+const EXPIRA_EM = new Date("2026-12-06T19:00:00-03:00");
+const MOTIVO = "Os dados desta análise (as páginas públicas do site e uma busca no Google) são de 04/12/2026. Depois do prazo, a análise precisa ser refeita.";
+function expirou(){return Date.now()>=EXPIRA_EM.getTime();}
+let jaExpirou=false;
+function mostrarExpirada(){
+  document.getElementById("gate").hidden=true;
+  document.getElementById("conteudo").hidden=true;
+  document.getElementById("expirada").hidden=false;
+  if(!jaExpirou&&!DONO){jaExpirou=true;dataLayer.push({event:"auditoria_expirada",cliente:CLIENTE});}
+}
+function atualizarPrazo(){
+  const ms=EXPIRA_EM.getTime()-Date.now();
+  if(ms<=0){mostrarExpirada();return;}
+  const t=Math.floor(ms/1000),hh=Math.floor(t/3600),mm=Math.floor(t%3600/60),ss=t%60;
+  document.getElementById("prazo-resta").textContent="Restam "+hh+"h "+String(mm).padStart(2,"0")+"min "+String(ss).padStart(2,"0")+"s";
+}
+document.getElementById("prazo-data").textContent=EXPIRA_EM.toLocaleString("pt-BR",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit",timeZone:"America/Sao_Paulo"});
+document.getElementById("prazo-motivo").textContent=MOTIVO;
+document.getElementById("reativar").addEventListener("click",()=>{if(DONO)return;dataLayer.push({event:"auditoria_reativacao_clique",cliente:CLIENTE});});
+if(expirou()){mostrarExpirada();}else{atualizarPrazo();setInterval(atualizarPrazo,1000);}
+</script>
+</body>
+</html>
