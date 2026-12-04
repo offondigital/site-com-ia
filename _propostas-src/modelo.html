@@ -140,6 +140,40 @@ td.def{color:var(--muted);font-style:italic}
 .btn-wa svg{width:20px;height:20px;flex:none}
 .cta .assin{margin-top:22px;font-size:.92rem;opacity:.9}
 footer{text-align:center;color:var(--muted);font-size:.82rem;padding:8px 16px 40px}
+
+/* Seleção de serviços ([data-escolha]): o cliente marca o que quer, o resumo e a mensagem do WhatsApp se montam sozinhos.
+   Cada opção é um <label class="opcao"> com um <input data-item data-unico data-mensal data-msg>. Ver o modelo de conteúdo no doc do Projeto. */
+[data-escolha]{display:grid;grid-template-columns:minmax(0,1fr);gap:20px;min-width:0}
+.grupo{margin-top:26px}
+.rot-grupo{display:block;font-size:.8rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:12px}
+.opcoes{display:grid;gap:12px}
+@media (min-width:640px){.opcoes.duas{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.opcao{position:relative;display:flex;gap:14px;align-items:flex-start;border:2px solid var(--line);border-radius:16px;padding:16px;background:var(--bg);cursor:pointer;transition:border-color .15s,background .15s}
+.opcao:hover{border-color:var(--primary)}
+.opcao input{position:absolute;opacity:0;width:1px;height:1px}
+.opcao .caixa{flex:none;width:24px;height:24px;border-radius:50%;border:2px solid var(--muted);margin-top:1px;display:grid;place-items:center}
+.opcao input[type=checkbox]~.caixa{border-radius:7px}
+.opcao.on{border-color:var(--primary-strong);background:var(--soft)}
+.opcao.on .caixa{border-color:var(--primary-strong);background:var(--primary-strong)}
+.opcao.on .caixa::after{content:"";width:9px;height:9px;border-radius:50%;background:var(--card)}
+.opcao input:focus-visible~.caixa{outline:3px solid var(--primary);outline-offset:2px}
+.opcao .txt{display:flex;flex-direction:column;gap:3px;min-width:0}
+.opcao b{font-size:1.02rem;line-height:1.3}
+.opcao .preco-op{font-weight:800;font-size:1.2rem;letter-spacing:-.01em;line-height:1.25}
+.opcao .preco-op small{font-weight:600;color:var(--muted);font-size:.85rem}
+.opcao .preco-op s{color:var(--muted);font-weight:600;font-size:.95rem;margin-right:6px}
+.opcao .desc{font-size:.9rem;color:var(--muted)}
+.opcao.fixa{cursor:default}
+.opcao.fixa:hover{border-color:var(--primary-strong)}
+.selo-op{position:absolute;top:-11px;right:14px;background:var(--primary-strong);color:var(--card);font-size:.68rem;font-weight:800;text-transform:uppercase;letter-spacing:.07em;padding:3px 10px;border-radius:999px}
+.cta .resumo{margin-top:16px;border-radius:16px;padding:16px 18px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28)}
+.cta .resumo ul{list-style:none;display:grid;gap:8px;font-size:.95rem}
+.cta .resumo li{padding-left:24px;position:relative;color:#fff}
+.cta .resumo li::before{content:"\2713";position:absolute;left:0;font-weight:800}
+.totais{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:14px}
+.totais div{background:rgba(0,0,0,.2);border-radius:12px;padding:12px 14px}
+.totais span{display:block;font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.07em;color:#fff;opacity:.88}
+.totais strong{display:block;color:#fff;font-size:clamp(1.15rem,4.5vw,1.45rem);letter-spacing:-.02em;font-variant-numeric:tabular-nums;white-space:nowrap}
 @media print{#gate{display:none!important}.topo{-webkit-print-color-adjust:exact;print-color-adjust:exact}section{box-shadow:none;break-inside:avoid}.btn-wa{display:none}}
 </style>
 </head>
@@ -179,14 +213,48 @@ footer{text-align:center;color:var(--muted);font-size:.82rem;padding:8px 16px 40
   if(DONO){window["ga-disable-{{GA4_ID}}"]=true;}
 
   function once(chave){try{var k="av_"+CFG.slug+"_"+chave;if(sessionStorage.getItem(k))return false;sessionStorage.setItem(k,"1");return true;}catch(e){return true;}}
-  var ROTULO={aberta:"proposta VISUALIZADA",rolou50:"proposta: lendo (50%)",rolou100:"proposta: leu at\u00e9 o fim",cta:"proposta: clicou em Agendar reuni\u00e3o"};
+  var ROTULO={aberta:"proposta VISUALIZADA",rolou50:"proposta: lendo (50%)",rolou100:"proposta: leu at\u00e9 o fim",cta:"proposta: clicou em Agendar reuni\u00e3o",fechar:"proposta: clicou em FECHAR"};
   function dispositivo(){var u=navigator.userAgent;if(/iPad|Tablet/i.test(u)||(/Android/i.test(u)&&!/Mobile/i.test(u)))return "tablet";return /Mobi|iPhone|Android/i.test(u)?"mobile":"desktop";}
   // Mesmo Apps Script das auditorias (POST text/plain, sem CORS). O texto vai no campo "cliente".
-  function avisar(evento){
+  function avisar(evento,extra){
     if(DONO||!CFG.aviso||!once("tg_"+evento))return;
     try{fetch(CFG.aviso,{method:"POST",mode:"no-cors",keepalive:true,headers:{"Content-Type":"text/plain"},
-      body:JSON.stringify({cliente:(CFG.cliente+" \u00b7 "+ROTULO[evento]).slice(0,60),perfil_acesso:"prospecto",proposta:CFG.slug,evento:evento,empresa:CFG.cliente,dispositivo:dispositivo(),
-        data_hora:new Date().toLocaleString("pt-BR",{timeZone:"America/Sao_Paulo"})})});}catch(e){}
+      body:JSON.stringify(Object.assign({cliente:(CFG.cliente+" \u00b7 "+ROTULO[evento]).slice(0,60),perfil_acesso:"prospecto",proposta:CFG.slug,evento:evento,empresa:CFG.cliente,dispositivo:dispositivo(),
+        data_hora:new Date().toLocaleString("pt-BR",{timeZone:"America/Sao_Paulo"})},extra||{}))});}catch(e){}
+  }
+
+  // Sele\u00e7\u00e3o de servi\u00e7os: [data-escolha] envolve as op\u00e7\u00f5es e o CTA. Cada <input data-item> marcado soma
+  // data-unico (pago uma vez) e data-mensal, e entra na mensagem pelo data-msg. Com data-ate (ISO), depois
+  // da data valem data-unico-depois e data-msg-depois (fim de oferta com a p\u00e1gina aberta).
+  var ESCOLHA=null;
+  function brl(v){return v.toLocaleString("pt-BR",{style:"currency",currency:"BRL"});}
+  function escolhas(){
+    var box=document.querySelector("#proposta [data-escolha]");if(!box)return;
+    var cta=box.querySelector("a[data-cta]");
+    function atualizar(){
+      var unico=0,mensal=0,linhas=[];
+      box.querySelectorAll("input[data-item]").forEach(function(inp){
+        var card=inp.closest(".opcao");if(card)card.classList.toggle("on",inp.checked);
+        if(!inp.checked)return;
+        var ate=inp.getAttribute("data-ate"),depois=!!ate&&Date.now()>new Date(ate).getTime();
+        var u=parseFloat(inp.getAttribute(depois&&inp.hasAttribute("data-unico-depois")?"data-unico-depois":"data-unico"))||0;
+        unico+=u;mensal+=parseFloat(inp.getAttribute("data-mensal"))||0;
+        var m=inp.getAttribute(depois&&inp.hasAttribute("data-msg-depois")?"data-msg-depois":"data-msg");
+        if(m)linhas.push(m);
+      });
+      box.querySelectorAll("[data-total=unico]").forEach(function(x){x.textContent=brl(unico);});
+      box.querySelectorAll("[data-total=mensal]").forEach(function(x){x.textContent=brl(mensal);});
+      var lista=box.querySelector("[data-resumo]");
+      if(lista){lista.innerHTML="";linhas.forEach(function(t){var li=document.createElement("li");li.textContent=t.replace(/\*/g,"");lista.appendChild(li);});}
+      var txt=(box.getAttribute("data-cabecalho")||"Ol\u00e1! Vi a proposta e quero fechar com esta escolha:")+"\n\n"
+        +linhas.map(function(l){return "\u2022 "+l;}).join("\n")
+        +"\n\n*Entrada:* "+brl(unico)+"\n*Por m\u00eas:* "+brl(mensal)
+        +(box.getAttribute("data-rodape")?"\n\n"+box.getAttribute("data-rodape"):"");
+      ESCOLHA={texto:txt,resumo:linhas.join(" | ").replace(/\*/g,"").slice(0,240),entrada:unico,mensal:mensal};
+      if(cta)cta.href="https://wa.me/"+(box.getAttribute("data-whatsapp")||"{{WHATSAPP}}")+"?text="+encodeURIComponent(txt);
+    }
+    box.addEventListener("change",atualizar);atualizar();
+    setInterval(atualizar,30000); // se a oferta vencer com a p\u00e1gina aberta, o pre\u00e7o e a mensagem viram sozinhos
   }
 
   // Rolagem (25/50/75/100%), tempo de leitura com a aba visível e seções vistas.
@@ -281,10 +349,15 @@ footer{text-align:center;color:var(--muted);font-size:.82rem;padding:8px 16px 40
     document.getElementById("gate").remove();
     alvo.style.display="block";
     prazos();
+    escolhas();
     window.scrollTo(0,0);
     alvo.addEventListener("click",function(e){
       var a=e.target.closest("[data-cta]");
-      if(a){ev("proposta_cta_whatsapp");px("track","Contact");avisar("cta");}
+      if(!a)return;
+      if(ESCOLHA){
+        var ex={escolha:ESCOLHA.resumo,entrada:brl(ESCOLHA.entrada),mensal:brl(ESCOLHA.mensal)};
+        ev("proposta_cta_whatsapp",ex);px("track","Contact");avisar("fechar",ex);
+      } else {ev("proposta_cta_whatsapp");px("track","Contact");avisar("cta");}
     });
   }
 

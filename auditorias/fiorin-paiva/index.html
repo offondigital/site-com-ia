@@ -175,9 +175,9 @@ input{font:inherit;padding:10px 12px;border-radius:5px;border:1px solid var(--li
 
     <section class="card">
       <h2>Próximo passo</h2>
-      <p>Os valores, com uma condição especial de Black Friday por tempo limitado, estão na proposta.</p>
+      <p>Na proposta você escolhe o que faz sentido para o escritório e vê os valores na hora, com uma condição especial de Black Friday por tempo limitado.</p>
       <!-- Funil: auditoria → proposta → WhatsApp -->
-      <a class="btn" id="cta" href="/propostas/fiorin-paiva-04-12-2026-dd611a.html">Consultar proposta</a>
+      <a class="btn" id="cta" href="/propostas/fiorin-paiva-04-12-2026-a4d974.html">Consultar proposta</a>
       <p class="lead">Off Digital · Inova SEO</p>
     </section>
   </main>
@@ -218,7 +218,7 @@ document.getElementById("gate").addEventListener("submit",async e=>{
 /* Aceita o número com ou sem parênteses, espaços, traço ou +55. */
 function normTel(t){let d=String(t).replace(/\D/g,"");if((d.length===12||d.length===13)&&d.startsWith("55"))d=d.slice(2);return d;}
 /* Ao ir para a proposta, deixa a senha dela na sessão desta aba: a proposta abre sozinha, sem pedir senha. */
-const PROPOSTA_SLUG = "fiorin-paiva-04-12-2026-dd611a";
+const PROPOSTA_SLUG = "fiorin-paiva-04-12-2026-a4d974";
 const PROPOSTA_SENHA = "44984016488";
 document.getElementById("cta").addEventListener("click",()=>{
   try{sessionStorage.setItem("prop_"+PROPOSTA_SLUG,PROPOSTA_SENHA);}catch(e){}
