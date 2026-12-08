@@ -225,7 +225,7 @@ footer{text-align:center;color:var(--muted);font-size:.82rem;padding:8px 16px 40
 
   // Sele\u00e7\u00e3o de servi\u00e7os: [data-escolha] envolve as op\u00e7\u00f5es e o CTA. Cada <input data-item> marcado soma
   // data-unico (pago uma vez) e data-mensal, e entra na mensagem pelo data-msg. Com data-ate (ISO), depois
-  // da data valem data-unico-depois e data-msg-depois (fim de oferta com a p\u00e1gina aberta).
+  // da data valem data-unico-depois, data-mensal-depois e data-msg-depois (fim de oferta com a p\u00e1gina aberta).
   var ESCOLHA=null;
   function brl(v){return v.toLocaleString("pt-BR",{style:"currency",currency:"BRL"});}
   function escolhas(){
@@ -238,7 +238,7 @@ footer{text-align:center;color:var(--muted);font-size:.82rem;padding:8px 16px 40
         if(!inp.checked)return;
         var ate=inp.getAttribute("data-ate"),depois=!!ate&&Date.now()>new Date(ate).getTime();
         var u=parseFloat(inp.getAttribute(depois&&inp.hasAttribute("data-unico-depois")?"data-unico-depois":"data-unico"))||0;
-        unico+=u;mensal+=parseFloat(inp.getAttribute("data-mensal"))||0;
+        unico+=u;mensal+=parseFloat(inp.getAttribute(depois&&inp.hasAttribute("data-mensal-depois")?"data-mensal-depois":"data-mensal"))||0;
         var m=inp.getAttribute(depois&&inp.hasAttribute("data-msg-depois")?"data-msg-depois":"data-msg");
         if(m)linhas.push(m);
       });
