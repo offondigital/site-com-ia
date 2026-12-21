@@ -193,6 +193,10 @@ def ld(obj):
     return '<script type="application/ld+json">\n' + json.dumps(obj, ensure_ascii=False, indent=2) + "\n</script>"
 
 
+_ICONE_WA = '<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9 3 3.4 8.6 3.4 15.5c0 2.3.6 4.4 1.7 6.3L3 29l7.4-2c1.8 1 3.8 1.5 5.9 1.5 6.9 0 12.5-5.6 12.5-12.5S22.9 3 16 3zm6.3 17.6c-.3.8-1.6 1.5-2.2 1.6-.6.1-1.3.1-2.1-.1-.5-.2-1.1-.4-1.9-.7-3.3-1.4-5.4-4.7-5.6-4.9-.2-.2-1.3-1.7-1.3-3.2s.8-2.3 1.1-2.6c.3-.3.6-.4.8-.4h.6c.2 0 .5-.1.7.5.3.6.9 2.1 1 2.3.1.1.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.7-.1.3.1 1.8.9 2.1 1 .3.2.5.2.6.4.1.1.1.8-.2 1.5z"/></svg>'
+BOTAO_FLUTUANTE = (f'<a class="cta-flutuante" href="https://wa.me/{TEL}?text=' + quote("Olá! Vim pelo blog da InovaSEO e quero saber como vocês podem ajudar o meu negócio.") +
+                   f'" target="_blank" rel="noopener noreferrer" data-cta="whatsapp" data-pos="botao-flutuante" data-post="blog" aria-label="Chamar no WhatsApp">{_ICONE_WA}<span>WhatsApp</span></a>')
+
 MODELO = (ROOT / "agencia-de-seo" / "index.html").read_text(encoding="utf-8")
 HEADER = MODELO[MODELO.find("<header"):MODELO.find("</header>") + 9]
 FOOTER = MODELO[MODELO.find("<footer"):MODELO.find("</footer>") + 9]
@@ -271,6 +275,7 @@ def pagina(titulo, desc, canon, og_img, tipo_og, ld_blocos, miolo, preload="", a
 </main>
     {menu_com_links(FOOTER)}
     <script src="{BASE}/script.js?v=2"></script>
+{BOTAO_FLUTUANTE}
 {RASTREIO_CTA}
 </body>
 </html>
@@ -479,6 +484,7 @@ def main():
         <nav class="breadcrumb" aria-label="Breadcrumb"><a href="{BASE}/">Início</a><span aria-hidden="true">›</span><a href="{BASE}/blog/">Blog</a><span aria-hidden="true">›</span><span>{html.escape(GRUPOS.get(p.get("cluster",""), "Blog"))}</span></nav>
         <h1>{html.escape(p["title"])}</h1>
         <p class="post-meta">Por {AUTOR_NOME}, InovaSEO · <time datetime="{p["date"]}">{data_pt(d)}</time> · {minutos} min de leitura</p>
+        <div class="post-cta-btns" style="margin-top:1.2rem">{wa_btn(p, "hero", "Falar com especialista")}<a class="btn-cta-secondary" href="{BASE}/#planos" data-cta="pagina" data-pos="hero-planos" data-post="{slug}">Ver planos</a></div>
     </div>
 </section>
 <div class="post-capa"><img src="{BASE}/assets/blog/{slug}.webp" width="1200" height="630" alt="{html.escape(p["title"])}" fetchpriority="high" decoding="async"></div>

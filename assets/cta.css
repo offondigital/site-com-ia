@@ -1,0 +1,27 @@
+/* CTAs estratégicos da InovaSEO (v1.6): hero, faixa no meio da página e botão flutuante.
+   Arquivo independente: funciona nas páginas com CSS inline e nas que usam style.css. */
+.cta-hero{display:flex;flex-wrap:wrap;gap:.8rem 1rem;align-items:center;margin-top:1.6rem}
+.cta-hero a{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;padding:.9rem 1.7rem;border-radius:60px;font-weight:700;font-size:1.05rem;text-decoration:none;line-height:1.2;transition:transform .2s,background .2s}
+.cta-hero .cta-primario{background:#fff;color:hsl(226,71%,33%);box-shadow:0 8px 24px rgba(15,23,42,.25)}
+.cta-hero .cta-primario:hover{background:hsl(214,100%,97%);transform:translateY(-1px)}
+.cta-hero .cta-secundario{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.8);font-weight:600}
+.cta-hero .cta-secundario:hover{background:rgba(255,255,255,.12);border-color:#fff}
+.cta-hero .cta-hero-nota{flex:0 0 100%;max-width:none!important;margin:.2rem 0 0!important;font-size:.92rem;opacity:.9}
+.cta-faixa{padding:2.2rem 0;background:linear-gradient(145deg,hsl(226,71%,25%),hsl(221,83%,45%));color:#fff}
+.cta-faixa .container{display:flex;flex-wrap:wrap;gap:1rem 2rem;align-items:center;justify-content:space-between}
+.cta-faixa-txt{flex:1 1 320px}
+.cta-faixa-txt strong{display:block;font-size:1.35rem;line-height:1.25;margin-bottom:.3rem}
+.cta-faixa-txt span{opacity:.92;font-size:1rem}
+.cta-faixa a{display:inline-flex;align-items:center;gap:.5rem;background:#fff;color:hsl(226,71%,33%);padding:.9rem 1.7rem;border-radius:60px;font-weight:700;text-decoration:none;box-shadow:0 8px 24px rgba(15,23,42,.25)}
+.cta-faixa a:hover{background:hsl(214,100%,97%)}
+.cta-flutuante{position:fixed;right:16px;bottom:16px;z-index:9990;display:inline-flex;align-items:center;gap:.5rem;background:#25d366;color:#fff;border-radius:60px;padding:.75rem 1.1rem .75rem .9rem;font:700 .95rem/1 Inter,system-ui,sans-serif;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.3)}
+.cta-flutuante:hover{background:#1fb855}
+.cta-flutuante svg{width:22px;height:22px;fill:#fff;flex:none}
+@media (max-width:520px){
+  .cta-hero{flex-direction:column;align-items:stretch}
+  .cta-hero a{width:100%}
+  .cta-faixa a{width:100%;justify-content:center}
+  .cta-flutuante span{display:none}
+  .cta-flutuante{padding:.85rem;right:12px;bottom:12px}
+}
+@media print{.cta-flutuante{display:none}}
