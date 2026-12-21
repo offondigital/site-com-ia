@@ -34,7 +34,7 @@ AUTOR_NOME = "Cezar Dias"
 AUTOR = {"@type": "Person", "@id": SITE + "/#cezar-dias", "name": AUTOR_NOME,
          "jobTitle": "Especialista em SEO local", "worksFor": {"@id": SITE + "/#organization"}}
 GRUPOS = {"c1": "Google e Maps", "c2": "SEO", "c3": "SEO para IA", "c4": "Sites", "c5": "Tráfego pago",
-          "c6": "Marketing por segmento", "c7": "Contratar agência", "pilar": "Guia"}
+          "c6": "Marketing por segmento", "c7": "Contratar agência", "c8": "IA para empresas", "pilar": "Guia"}
 
 # pagina de servico -> posts que ela deve linkar (bloco "Para entender antes de decidir")
 REVERSO = {

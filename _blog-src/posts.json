@@ -349,7 +349,7 @@
   "desc": "Como pequenas empresas podem usar IA no atendimento, no marketing, no site e na rotina, quais ferramentas usar e o que não delegar à máquina.",
   "kw": "ia para pequenas empresas, melhor ia para pequenas empresas, inteligência artificial para empresas",
   "page": "marketing-digital-para-pequenas-empresas",
-  "cluster": "c3",
+  "cluster": "c8",
   "to": [
    "como-aparecer-no-chatgpt",
    "criar-site-com-ia",
@@ -665,6 +665,96 @@
   "to": [
    "o-que-faz-agencia-de-marketing-digital",
    "como-contratar-agencia-de-marketing"
+  ]
+ },
+ {
+  "slug": "automacao-com-ia-para-empresas",
+  "date": "2027-03-26",
+  "title": "Automação com IA para empresas: o que dá para automatizar hoje",
+  "cover": "Automação com IA para empresas: por onde começar",
+  "desc": "O que é automação com IA, quais processos da sua empresa ela assume, o que não automatizar e como começar com um piloto de poucas semanas.",
+  "kw": "automação com ia para empresas, automação de processos com ia, inteligência artificial para empresas",
+  "page": "marketing-digital-para-pequenas-empresas",
+  "cluster": "c8",
+  "to": [
+   "processos-manuais-que-a-ia-pode-automatizar",
+   "agente-de-ia-whatsapp-para-empresas",
+   "quanto-custa-automacao-com-ia"
+  ]
+ },
+ {
+  "slug": "processos-manuais-que-a-ia-pode-automatizar",
+  "date": "2027-03-30",
+  "title": "10 processos manuais da sua empresa que a IA pode assumir",
+  "cover": "10 processos manuais que a IA pode assumir",
+  "desc": "Atendimento, cadastro de clientes, orçamento, agenda, cobrança e relatórios: veja 10 tarefas manuais que a IA automatiza e como escolher a primeira.",
+  "kw": "processos manuais empresa ia, automatizar processos empresa, melhorar processos com ia",
+  "page": "marketing-digital-para-pequenas-empresas",
+  "cluster": "c8",
+  "to": [
+   "automacao-com-ia-para-empresas",
+   "automatizar-orcamento-agendamento-cobranca-com-ia",
+   "ia-para-pequenas-empresas"
+  ]
+ },
+ {
+  "slug": "agente-de-ia-whatsapp-para-empresas",
+  "date": "2027-04-02",
+  "title": "Agente de IA no WhatsApp para empresas: como funciona e quando usar",
+  "cover": "Agente de IA no WhatsApp: como funciona e quando usar",
+  "desc": "Como um agente de IA atende no WhatsApp, o que ele resolve, o que preparar antes, como é cobrado e quando é melhor passar para uma pessoa.",
+  "kw": "agente de ia whatsapp, chatbot ia whatsapp empresa, atendimento automático whatsapp",
+  "page": "marketing-digital-para-pequenas-empresas",
+  "cluster": "c8",
+  "to": [
+   "automacao-com-ia-para-empresas",
+   "quanto-custa-automacao-com-ia",
+   "ia-para-pequenas-empresas"
+  ]
+ },
+ {
+  "slug": "quanto-custa-automacao-com-ia",
+  "date": "2027-04-06",
+  "title": "Quanto custa automatizar uma empresa com IA",
+  "cover": "Quanto custa automatizar uma empresa com IA",
+  "desc": "O custo de automatizar com IA tem 3 partes: ferramenta, implantação e manutenção. Veja o que muda o preço, como não gastar à toa e como calcular o retorno.",
+  "kw": "quanto custa automação com ia, preço agente de ia whatsapp, custo automação de processos",
+  "page": "marketing-digital-para-pequenas-empresas",
+  "cluster": "c8",
+  "to": [
+   "automacao-com-ia-para-empresas",
+   "como-escolher-empresa-de-automacao-com-ia",
+   "agente-de-ia-whatsapp-para-empresas"
+  ]
+ },
+ {
+  "slug": "como-escolher-empresa-de-automacao-com-ia",
+  "date": "2027-04-09",
+  "title": "Como escolher uma empresa de automação com IA: 7 perguntas antes de contratar",
+  "cover": "Como escolher uma empresa de automação com IA",
+  "desc": "7 perguntas para fazer antes de contratar uma empresa de IA para o seu negócio, sinais de alerta e por que começar por um piloto pequeno.",
+  "kw": "empresa de automação com ia, empresa de ia para empresas, contratar automação com ia",
+  "page": "marketing-digital-para-pequenas-empresas",
+  "cluster": "c8",
+  "to": [
+   "automacao-com-ia-para-empresas",
+   "quanto-custa-automacao-com-ia",
+   "como-contratar-agencia-de-marketing"
+  ]
+ },
+ {
+  "slug": "automatizar-orcamento-agendamento-cobranca-com-ia",
+  "date": "2027-04-13",
+  "title": "Como automatizar orçamento, agendamento e cobrança com IA",
+  "cover": "Automatizar orçamento, agenda e cobrança com IA",
+  "desc": "Veja como a IA monta orçamento, marca horário e cobra cliente sozinha, o que precisa existir antes e quais casos devem ir para uma pessoa.",
+  "kw": "automatizar orçamento com ia, agendamento automático com ia, cobrança automática",
+  "page": "marketing-digital-para-pequenas-empresas",
+  "cluster": "c8",
+  "to": [
+   "processos-manuais-que-a-ia-pode-automatizar",
+   "automacao-com-ia-para-empresas",
+   "agente-de-ia-whatsapp-para-empresas"
   ]
  }
 ]
