@@ -25,3 +25,11 @@
   .cta-flutuante{padding:.85rem;right:12px;bottom:12px}
 }
 @media print{.cta-flutuante{display:none}}
+/* CTAs em fundo claro (v2.0): secao de automacao com IA na home */
+.cta-claro{display:flex;flex-wrap:wrap;gap:.8rem 1rem;align-items:center;margin-top:2rem}
+.cta-claro a{display:inline-flex;align-items:center;justify-content:center;padding:.95rem 1.8rem;border-radius:60px;font-weight:700;font-size:1.05rem;text-decoration:none;line-height:1.2;transition:transform .2s,background .2s}
+.cta-claro .cta-claro-1{background:hsl(221,83%,45%);color:#fff;box-shadow:0 8px 22px rgba(37,99,235,.28)}
+.cta-claro .cta-claro-1:hover{background:hsl(226,71%,33%);transform:translateY(-1px)}
+.cta-claro .cta-claro-2{border:2px solid hsl(221,83%,45%);color:hsl(221,83%,45%);font-weight:600}
+.cta-claro .cta-claro-2:hover{background:hsl(214,100%,97%)}
+@media (max-width:520px){.cta-claro{flex-direction:column;align-items:stretch}.cta-claro a{width:100%}}
