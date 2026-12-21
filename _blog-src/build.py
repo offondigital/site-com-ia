@@ -43,6 +43,7 @@ REVERSO = {
     "sites": ["quanto-custa-um-site", "criar-site-com-ia", "landing-page-o-que-e", "empresa-precisa-de-site"],
     "trafego": ["quanto-custa-google-ads", "quanto-cobra-agencia-de-trafego-pago", "trafego-pago-como-funciona", "seo-ou-google-ads"],
     "marketing": ["quanto-custa-agencia-de-marketing", "como-contratar-agencia-de-marketing", PILAR, "como-ganhar-clientes-pela-internet"],
+    "ia": ["automacao-com-ia-para-empresas", "processos-manuais-que-a-ia-pode-automatizar", "agente-de-ia-whatsapp-para-empresas", "quanto-custa-automacao-com-ia"],
     "consultoria": ["como-escolher-agencia-de-seo", "seo-vale-a-pena", "seo-ou-google-ads"],
     "pequenas": ["marketing-digital-vale-a-pena", "como-ganhar-clientes-pela-internet", "como-colocar-minha-empresa-no-google"],
     "seo-cidade": ["seo-local", "como-aparecer-no-google-maps", "como-conseguir-avaliacoes-no-google"],
@@ -56,7 +57,8 @@ def tipo_pagina(pasta):
     """Tipo da pagina de servico pelo nome da pasta (ou 'index' para a home)."""
     fixos = {"": "index", "agencia-de-seo": "seo", "agencia-de-criacao-de-sites": "sites",
              "agencia-de-trafego-pago": "trafego", "agencia-de-marketing-digital": "marketing",
-             "consultoria-de-marketing": "consultoria", "marketing-digital-para-pequenas-empresas": "pequenas"}
+             "consultoria-de-marketing": "consultoria", "marketing-digital-para-pequenas-empresas": "pequenas",
+             "automacao-com-ia-para-empresas": "ia"}
     if pasta in fixos:
         return fixos[pasta]
     for pref, t in (("agencia-de-seo-em-", "seo-cidade"), ("agencia-de-criacao-de-sites-em-", "sites-cidade"),

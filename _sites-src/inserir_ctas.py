@@ -26,8 +26,8 @@ def wa(h1, onde):
 
 def processa(f, dry):
     t = f.read_text(encoding="utf-8")
-    if MARCA in t or "</head>" not in t or "<main" not in t:
-        return None
+    if MARCA in t or "</head>" not in t or "<main" not in t or "/blog/blog.css" in t:
+        return None  # paginas geradas por _blog-src/build.py ja saem com os CTAs
     h1 = re.search(r"<h1[^>]*>(.*?)</h1>", t, re.S)
     if not h1:
         return None
