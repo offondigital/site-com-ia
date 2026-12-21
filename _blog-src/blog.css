@@ -55,3 +55,12 @@
 .post-fig{margin:1.6rem 0}
 .post-fig img{width:100%;height:auto;border-radius:12px;border:1px solid var(--border,#e2e8f0)}
 .post-fig figcaption{font-size:.85rem;color:var(--muted-foreground,#64748b);margin-top:.5rem;text-align:center}
+
+/* CTAs fortes (v1.7): consultoria gratis para quem nao tem site */
+.btn-cta-forte{display:inline-flex;align-items:center;gap:.5rem;background:#facc15;color:#1e293b!important;border:none;padding:1rem 1.9rem;border-radius:60px;font-weight:800;font-size:1.1rem;text-decoration:none!important;box-shadow:0 8px 24px rgba(0,0,0,.3);transition:.2s}
+.btn-cta-forte:hover{background:#fde047;transform:scale(1.04)}
+.post-cta--forte{border:3px solid #facc15;background:linear-gradient(145deg,hsl(226,71%,22%) 0%,hsl(221,83%,40%) 100%);padding:2.2rem 1.8rem;text-align:center}
+.post-cta--forte .post-cta-tit{font-size:1.65rem;font-weight:900;line-height:1.2}
+.post-cta--forte p{font-size:1.05rem}
+.hero-sem-site{margin:1.1rem 0 0!important;font-weight:700;font-size:1.05rem;color:#fde047!important}
+@media(max-width:600px){.post-cta--forte .post-cta-tit{font-size:1.35rem}.btn-cta-forte{width:100%;justify-content:center;white-space:normal;text-align:center}}

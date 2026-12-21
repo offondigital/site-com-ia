@@ -89,6 +89,29 @@ def link_post(slug):
     return f"{BASE}/{OUT_NAME}/{slug}/"
 
 
+def ctas_fortes(corpo, p):
+    """CTAs diretos para quem ainda nao tem site: consultoria gratis no WhatsApp.
+    Um antes do primeiro <h2> (logo depois da introducao) e outro mais adiante (cerca de 2/3 do texto)."""
+    def bloco(pos, tit, txt, btn):
+        return (f'<aside class="post-cta post-cta--forte"><p class="post-cta-tit">{html.escape(tit)}</p><p>{html.escape(txt)}</p>'
+                f'{wa_btn(p, "cta-" + pos, btn, "btn-cta-forte")}</aside>')
+    a = bloco("sem-site-intro", "Ainda não tem site? Ganhe a primeira consultoria grátis",
+              "Enquanto o seu negócio não aparece no Google, o concorrente que aparece fica com o cliente. Chame no WhatsApp, conte o que você vende e saia da conversa com um plano.",
+              "Quero minha consultoria grátis")
+    b = bloco("sem-site-meio", "Seu concorrente já está no Google. E você?",
+              "A primeira consultoria é grátis: a gente olha o seu caso e mostra o que fazer primeiro. Mande um oi no WhatsApp agora.",
+              "Chamar agora no WhatsApp")
+    pos = [m.start() for m in re.finditer(r"<h2\b", corpo)]
+    if not pos:
+        return corpo
+    inserir = [(pos[0], a)]
+    if len(pos) >= 4:
+        inserir.append((pos[(len(pos) * 2) // 3], b))
+    for i, blk in sorted(inserir, reverse=True):
+        corpo = corpo[:i] + blk + corpo[i:]
+    return corpo
+
+
 def expandir(corpo, p, pub_slugs, por_slug):
     slug = p["slug"]
 
@@ -195,7 +218,7 @@ def ld(obj):
 
 _ICONE_WA = '<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9 3 3.4 8.6 3.4 15.5c0 2.3.6 4.4 1.7 6.3L3 29l7.4-2c1.8 1 3.8 1.5 5.9 1.5 6.9 0 12.5-5.6 12.5-12.5S22.9 3 16 3zm6.3 17.6c-.3.8-1.6 1.5-2.2 1.6-.6.1-1.3.1-2.1-.1-.5-.2-1.1-.4-1.9-.7-3.3-1.4-5.4-4.7-5.6-4.9-.2-.2-1.3-1.7-1.3-3.2s.8-2.3 1.1-2.6c.3-.3.6-.4.8-.4h.6c.2 0 .5-.1.7.5.3.6.9 2.1 1 2.3.1.1.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.7-.1.3.1 1.8.9 2.1 1 .3.2.5.2.6.4.1.1.1.8-.2 1.5z"/></svg>'
 BOTAO_FLUTUANTE = (f'<a class="cta-flutuante" href="https://wa.me/{TEL}?text=' + quote("Olá! Vim pelo blog da InovaSEO e quero saber como vocês podem ajudar o meu negócio.") +
-                   f'" target="_blank" rel="noopener noreferrer" data-cta="whatsapp" data-pos="botao-flutuante" data-post="blog" aria-label="Chamar no WhatsApp">{_ICONE_WA}<span>WhatsApp</span></a>')
+                   f'" target="_blank" rel="noopener noreferrer" data-cta="whatsapp" data-pos="botao-flutuante" data-post="blog" aria-label="Consultoria grátis no WhatsApp">{_ICONE_WA}<span>Consultoria grátis</span></a>')
 
 MODELO = (ROOT / "agencia-de-seo" / "index.html").read_text(encoding="utf-8")
 HEADER = MODELO[MODELO.find("<header"):MODELO.find("</header>") + 9]
@@ -263,7 +286,7 @@ def pagina(titulo, desc, canon, og_img, tipo_og, ld_blocos, miolo, preload="", a
     {preload}
     <style>@font-face{{font-family:"Inter";font-style:normal;font-weight:100 900;font-display:swap;src:url({BASE}/assets/inter-latin.woff2) format("woff2")}}</style>
     <link rel="stylesheet" href="{BASE}/style.css?v=2">
-    <link rel="stylesheet" href="{BASE}/{OUT_NAME}/blog.css?v=3">
+    <link rel="stylesheet" href="{BASE}/{OUT_NAME}/blog.css?v=4">
 {chr(10).join(ld_blocos)}
     {RASTREIO_HEAD}
 </head>
@@ -468,6 +491,7 @@ def main():
         capa(p)
         d = date.fromisoformat(p["date"])
         corpo = expandir((SRC / "posts" / f"{slug}.html").read_text(encoding="utf-8"), p, pub_slugs, por_slug)
+        corpo = ctas_fortes(corpo, p)
         if "—" in corpo or "–" in corpo:
             raise SystemExit(f"travessao no post {slug}")
         palavras = len(re.sub(r"<[^>]+>", " ", corpo).split())
@@ -484,7 +508,8 @@ def main():
         <nav class="breadcrumb" aria-label="Breadcrumb"><a href="{BASE}/">Início</a><span aria-hidden="true">›</span><a href="{BASE}/blog/">Blog</a><span aria-hidden="true">›</span><span>{html.escape(GRUPOS.get(p.get("cluster",""), "Blog"))}</span></nav>
         <h1>{html.escape(p["title"])}</h1>
         <p class="post-meta">Por {AUTOR_NOME}, InovaSEO · <time datetime="{p["date"]}">{data_pt(d)}</time> · {minutos} min de leitura</p>
-        <div class="post-cta-btns" style="margin-top:1.2rem">{wa_btn(p, "hero", "Falar com especialista")}<a class="btn-cta-secondary" href="{BASE}/#planos" data-cta="pagina" data-pos="hero-planos" data-post="{slug}">Ver planos</a></div>
+        <p class="hero-sem-site">Ainda não tem site? Chame no WhatsApp.</p>
+        <div class="post-cta-btns" style="margin-top:.6rem">{wa_btn(p, "hero", "Ganhe a 1ª consultoria grátis", "btn-cta-forte")}<a class="btn-cta-secondary" href="{BASE}/#planos" data-cta="pagina" data-pos="hero-planos" data-post="{slug}">Ver planos</a></div>
     </div>
 </section>
 <div class="post-capa"><img src="{BASE}/assets/blog/{slug}.webp" width="1200" height="630" alt="{html.escape(p["title"])}" fetchpriority="high" decoding="async"></div>
