@@ -9,6 +9,7 @@ Cada post vive em _blog-src/posts/<slug>.html (corpo) + entrada em posts.json.
 Atalhos usados no corpo:
   [[cta-wa posicao | Titulo | Texto | Botao]]     botao de WhatsApp com UTMs
   [[cta-link posicao | Titulo | Texto | Botao]]   botao para a pagina de servico do post (+ WhatsApp)
+  [[cta-forte posicao | Titulo | Texto | Botao]]  bloco amarelo agressivo de WhatsApp no meio da explicacao
   [[post slug | ancora]]                          link para outro post (vira texto puro ate o post ser publicado)
   [[pagina caminho | ancora]]                     link para uma pagina do site (ex.: agencia-de-seo)
 """
@@ -91,24 +92,83 @@ def link_post(slug):
     return f"{BASE}/{OUT_NAME}/{slug}/"
 
 
+# CTA forte por intencao (cluster): quem chegou pesquisando X ouve uma chamada sobre X.
+# Regra (v2.1): o post ensina a resolver o problema, mas nao conta tudo; nos pontos dificeis entra a chamada
+# para deixar com quem faz isso todo dia. Sem escassez inventada, sem numeros inventados.
+# Cada cluster tem dois blocos: "intro" (antes do 1o h2) e "meio" (cerca de 2/3 do texto).
+CTA_INTENCAO = {
+    "pilar": (("Cada dia fora do Google é cliente ligando para o concorrente",
+               "Você pode passar os próximos meses testando sozinho, ou pode chamar quem coloca empresa no Google todo dia. A primeira consultoria é grátis.",
+               "Quero aparecer no Google"),
+              ("Já entendeu o caminho. Agora deixe a gente andar por você",
+               "Perfil, site, avaliações e anúncios: a InovaSEO faz o trabalho pesado e você fica com o telefone tocando. Chame no WhatsApp e mande o nome da sua empresa.",
+               "Fazer contrato com a InovaSEO")),
+    "c1": (("Seu concorrente está no mapa. Você está onde?",
+            "Categoria errada, verificação travada, perfil duplicado: é isso que esconde a sua empresa. A gente encontra o problema e conserta. A primeira análise é grátis.",
+            "Analisar meu perfil grátis"),
+           ("Pode continuar tentando sozinho. Ou pode deixar com quem faz isso todo dia",
+            "Enquanto você aprende a mexer no perfil, o cliente liga para quem já aparece. Chame a InovaSEO e saia do escuro.",
+            "Resolver isso agora")),
+    "c2": (("SEO errado não dá erro. Dá silêncio",
+            "O site fica no ar, ninguém liga e você nem sabe por quê. Mande o endereço do seu site no WhatsApp e a gente diz o que está travando, sem custo.",
+            "Quero a análise do meu site"),
+           ("Você vai gastar meses aprendendo o que a gente faz em semanas",
+            "Dá para fazer sozinho, mas cada mês errando é um mês sem cliente vindo do Google. Deixe o SEO com a InovaSEO e cuide do seu negócio.",
+            "Deixar o SEO com a InovaSEO")),
+    "c3": (("O ChatGPT já está indicando alguém da sua cidade. É você?",
+            "As IAs recomendam quem elas conseguem ler e confirmar. A gente prepara o seu site e o seu perfil para entrar nessas respostas. A primeira conversa é grátis.",
+            "Quero aparecer nas IAs"),
+           ("Quem chega primeiro nas respostas da IA fica lá",
+            "Enquanto o assunto ainda é novo, a vaga está aberta. Daqui a pouco não vai estar. Chame a InovaSEO agora.",
+            "Chamar no WhatsApp")),
+    "c4": (("Site que não aparece no Google é cartão de visita guardado na gaveta",
+            "A InovaSEO faz site rápido, pensado para o Google e para o cliente ligar. Conte o que você vende e receba um plano na primeira conversa, grátis.",
+            "Quero um site que vende"),
+           ("Pare de pagar por site que só fica bonito",
+            "Se o seu site não traz cliente, ele está custando dinheiro. Deixe a gente refazer do jeito certo.",
+            "Falar com a InovaSEO")),
+    "c5": (("No Google Ads, quem aprende sozinho paga a aula com o próprio dinheiro",
+            "Palavra errada, cidade errada, anúncio rodando de madrugada: cada clique perdido sai do seu bolso. Deixe a campanha com quem já sabe onde o dinheiro escorre.",
+            "Quero anúncios que vendem"),
+           ("Seu anúncio está no ar. Está trazendo cliente ou só clique?",
+            "Colocar no ar é a parte fácil. Fazer o anúncio dar lucro é o nosso trabalho. Chame a InovaSEO e a gente olha a sua conta ou monta a primeira campanha.",
+            "Deixar meus anúncios com a InovaSEO")),
+    "c6": (("Seu concorrente não é melhor que você. Ele só aparece primeiro",
+            "A InovaSEO coloca o seu negócio na frente de quem já está procurando o que você vende. A primeira consultoria é grátis.",
+            "Quero mais clientes"),
+           ("Você cuida do cliente. A gente traz o cliente",
+            "Marketing feito pela metade não enche agenda. Chame no WhatsApp e veja o que dá para fazer no seu caso.",
+            "Chamar a InovaSEO agora")),
+    "c7": (("Se você está pesquisando agência, fale com uma",
+            "Sem pacote mágico e sem promessa de primeiro lugar. A gente mostra o que faria no seu caso, o prazo e o custo. A primeira conversa é grátis.",
+            "Conversar com a InovaSEO"),
+           ("Pesquisar agência não traz cliente. Contratar a certa traz",
+            "Mande o nome da sua empresa e a cidade. Em uma conversa você descobre se a InovaSEO é a agência certa para você.",
+            "Quero uma proposta")),
+    "c8": (("Enquanto você responde WhatsApp na mão, o dia vai embora",
+            "A InovaSEO monta a automação com IA que responde, agenda e cobra por você. Conte qual tarefa mais te prende e receba um plano grátis.",
+            "Quero automatizar"),
+           ("Cada hora em tarefa repetida é hora a menos vendendo",
+            "Deixe a IA com quem sabe configurar sem estragar o atendimento. Chame a InovaSEO.",
+            "Falar com a InovaSEO")),
+}
+
+
+def bloco_forte(p, pos, tit, txt, btn):
+    return (f'<aside class="post-cta post-cta--forte"><p class="post-cta-tit">{html.escape(tit)}</p><p>{html.escape(txt)}</p>'
+            f'{wa_btn(p, "cta-" + pos, btn, "btn-cta-forte")}</aside>')
+
+
 def ctas_fortes(corpo, p):
-    """CTAs diretos para quem ainda nao tem site: consultoria gratis no WhatsApp.
-    Um antes do primeiro <h2> (logo depois da introducao) e outro mais adiante (cerca de 2/3 do texto)."""
-    def bloco(pos, tit, txt, btn):
-        return (f'<aside class="post-cta post-cta--forte"><p class="post-cta-tit">{html.escape(tit)}</p><p>{html.escape(txt)}</p>'
-                f'{wa_btn(p, "cta-" + pos, btn, "btn-cta-forte")}</aside>')
-    a = bloco("sem-site-intro", "Ainda não tem site? Ganhe a primeira consultoria grátis",
-              "Enquanto o seu negócio não aparece no Google, o concorrente que aparece fica com o cliente. Chame no WhatsApp, conte o que você vende e saia da conversa com um plano.",
-              "Quero minha consultoria grátis")
-    b = bloco("sem-site-meio", "Seu concorrente já está no Google. E você?",
-              "A primeira consultoria é grátis: a gente olha o seu caso e mostra o que fazer primeiro. Mande um oi no WhatsApp agora.",
-              "Chamar agora no WhatsApp")
+    """CTAs fortes por intencao: um antes do primeiro <h2> e outro em cerca de 2/3 do texto.
+    Se o post ja tem um [[cta-forte]] manual no meio, so entra o da introducao."""
+    a, b = CTA_INTENCAO.get(p.get("cluster", ""), CTA_INTENCAO["pilar"])
     pos = [m.start() for m in re.finditer(r"<h2\b", corpo)]
     if not pos:
         return corpo
-    inserir = [(pos[0], a)]
-    if len(pos) >= 4:
-        inserir.append((pos[(len(pos) * 2) // 3], b))
+    inserir = [(pos[0], bloco_forte(p, "forte-intro", *a))]
+    if len(pos) >= 4 and 'data-pos="cta-forte-' not in corpo:
+        inserir.append((pos[(len(pos) * 2) // 3], bloco_forte(p, "forte-meio", *b)))
     for i, blk in sorted(inserir, reverse=True):
         corpo = corpo[:i] + blk + corpo[i:]
     return corpo
@@ -146,6 +206,12 @@ def expandir(corpo, p, pub_slugs, por_slug):
     corpo = re.sub(r"\[\[post ([^\]]+)\]\]", f_post, corpo)
     corpo = re.sub(r"\[\[pagina ([^\]]*)\]\]", f_pagina, corpo)
     corpo = re.sub(r"\[\[cta-wa ([^\]]+)\]\]", f_cta_wa, corpo)
+
+    def f_cta_forte(m):
+        pos, tit, txt, btn = [x.strip() for x in m.group(1).split("|", 3)]
+        return bloco_forte(p, "forte-" + pos, tit, txt, btn)
+
+    corpo = re.sub(r"\[\[cta-forte ([^\]]+)\]\]", f_cta_forte, corpo)
 
     itens = []
     if slug != PILAR and PILAR in pub_slugs:

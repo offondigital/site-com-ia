@@ -2,17 +2,19 @@
  {
   "slug": "como-aparecer-no-google",
   "date": "2026-10-23",
-  "title": "Como aparecer no Google: guia para empresas locais",
+  "title": "Como aparecer nas pesquisas do Google: guia para empresas",
   "cover": "Como aparecer no Google de graça e em primeiro lugar",
-  "desc": "Como sua empresa aparece no Google, no Maps e nas IAs: perfil da empresa, site, SEO local, avaliações e anúncios. Guia para negócios do Oeste do PR.",
-  "kw": "como aparecer no google, como aparecer no google em primeiro lugar, como aparecer no google de graça, como aparecer no google como empresa",
+  "desc": "Como aparecer nas pesquisas e buscas do Google: perfil da empresa, site, avaliações, primeiro lugar e anúncios. Guia prático para negócios locais.",
+  "kw": "como aparecer nas pesquisas do google, como aparecer no google, como aparecer nas buscas do google, aparecer no google, como aparecer em primeiro no google",
   "page": "agencia-de-seo",
   "cluster": "pilar",
   "to": [
    "como-colocar-minha-empresa-no-google",
-   "seo-local",
-   "o-que-e-seo"
-  ]
+   "como-fazer-meu-site-aparecer-no-google",
+   "como-divulgar-no-google",
+   "seo-local"
+  ],
+  "updated": "2026-12-28"
  },
  {
   "slug": "como-colocar-minha-empresa-no-google",
@@ -755,6 +757,36 @@
    "processos-manuais-que-a-ia-pode-automatizar",
    "automacao-com-ia-para-empresas",
    "agente-de-ia-whatsapp-para-empresas"
+  ]
+ },
+ {
+  "slug": "como-divulgar-no-google",
+  "date": "2027-04-16",
+  "title": "Como divulgar no Google: do grátis ao primeiro anúncio",
+  "cover": "Como divulgar sua empresa no Google",
+  "desc": "Como divulgar sua empresa no Google de graça e com anúncio: o passo a passo para colocar a primeira campanha do Google Ads no ar.",
+  "kw": "como divulgar no google, divulgar empresa no google, como anunciar no google, primeiro anúncio google ads",
+  "page": "agencia-de-trafego-pago",
+  "cluster": "c5",
+  "to": [
+   "quanto-custa-google-ads",
+   "trafego-pago-como-funciona",
+   "seo-ou-google-ads"
+  ]
+ },
+ {
+  "slug": "como-fazer-meu-site-aparecer-no-google",
+  "date": "2027-04-20",
+  "title": "Como fazer meu site aparecer no Google: passo a passo",
+  "cover": "Como fazer meu site aparecer no Google",
+  "desc": "Seu site não aparece no Google? Veja como conferir, desbloquear, cadastrar no Search Console e fazer o site aparecer para quem procura seu serviço.",
+  "kw": "como fazer meu site aparecer no google, fazer meu site aparecer no google, site não aparece no google, colocar site no google",
+  "page": "agencia-de-seo",
+  "cluster": "c2",
+  "to": [
+   "como-fazer-seo-no-site",
+   "site-lento-como-resolver",
+   "o-que-e-seo"
   ]
  }
 ]
